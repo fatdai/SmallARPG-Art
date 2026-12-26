@@ -5,7 +5,7 @@ Source scenes, meshes, UVs, materials, references, FBX and validation manifest.
 """
 from pathlib import Path
 import bpy, bmesh, math, random, json, hashlib, sys
-from mathutils import Vector
+from mathutils import Vector, Matrix
 ROOT=Path(__file__).resolve().parents[2]
 P=ROOT/'Preview'; OUT=ROOT/'Export'/'FBX'; MAN=ROOT/'Manifest'
 for p in [P,OUT,MAN]: p.mkdir(parents=True,exist_ok=True)
@@ -230,9 +230,27 @@ def pine_tier(name,z,r,h,offset,seed):
             tone=rr.choice(['pine_mid','pine_dark'] if j==0 else ['pine_mid','pine_mid','pine_mid','pine_lite','pine_dark'])
             colors.extend([tone,tone])
     faces.append(tuple(range((len(specs)-1)*n,len(specs)*n)));colors.append('pine_lite')
-    return custom(col,name,verts,faces,colors)
+    ob=custom(col,name,verts,faces,colors)
+    # Resolve cap n-gons here, instead of letting FBX importers choose:
+    # Each cap has a radial simple XY boundary but intentional Z variation.
+    # Blender's deterministic ear clipping preserves all 16 valid triangles
+    # per 18-sided cap. No discarded/reduced manifest geometry.
+    me=ob.data;me.calc_loop_triangles()
+    for p in me.polygons:
+        if len(p.vertices) != n: continue
+        def area_xy(ids):
+            vv=[me.vertices[i].co for i in ids]
+            return .5*sum(a.x*b.y-a.y*b.x for a,b in zip(vv,vv[1:]+vv[:1]))
+        a=area_xy(p.vertices)
+        ts=[area_xy(t.vertices) for t in me.loop_triangles if t.polygon_index==p.index]
+        assert len(ts)==n-2 and all(t*a>0 for t in ts) and abs(sum(ts)-a)<1e-6
+    bm=bmesh.new();bm.from_mesh(me)
+    bmesh.ops.triangulate(bm,faces=[f for f in bm.faces if len(f.verts)>3],quad_method='SHORT_EDGE',ngon_method='EAR_CLIP')
+    bm.to_mesh(me);bm.free();me.update()
+    assert all(len(p.vertices)==3 and p.area>1e-9 for p in me.polygons)
+    return ob
 canopy=[]
-for i,(z,r,h) in enumerate([(1.45,1.18,1.25),(2.10,1.02,1.22),(2.76,.76,1.10),(3.33,.49,.82)]):
+for i,(z,r,h) in enumerate([(2.10,1.18,1.05),(2.68,1.02,.96),(3.15,.76,.87),(3.60,.49,.72)]):
     canopy.append(pine_tier('NeedlesTier%d'%i,z,r,h,i*.18,90+i))
 add_join(a,canopy,'Canopy')
 # Mossy asymmetrical rock, one broad main boulder and a small contacting side rock.
@@ -297,15 +315,46 @@ for a in assets:
     if 'Tree_' in a['name']:
         tlo,thi=bounds([a['mesh'][0]])
         assert all(abs(x)<=.5+1e-6 for x in (tlo[0],tlo[1],thi[0],thi[1]))
+        clo,chi=bounds([a['mesh'][1]])
+        assert clo[2]>=1.90 and 3.5<=hi[2]<=4.5,(clo,hi)
     if 'Rock_' in a['name']:assert low[0]>=-.50001 and high[0]<=1.50001 and low[2]>=-.50001 and high[2]<=.50001,(low,high)
     bpy.ops.object.select_all(action='DESELECT')
     for ob in [a['root']]+a['mesh']:ob.select_set(True)
     bpy.context.view_layer.objects.active=a['root']
     path=OUT/(a['name']+'.fbx')
-    bpy.ops.export_scene.fbx(filepath=str(path),use_selection=True,object_types={'MESH','EMPTY'},apply_unit_scale=True,global_scale=1.0,apply_scale_options='FBX_SCALE_NONE',axis_forward='-Z',axis_up='Y',bake_space_transform=False,add_leaf_bones=False,use_mesh_modifiers=True,mesh_smooth_type='FACE',path_mode='RELATIVE',embed_textures=False,bake_anim=False)
+    # Preserve editable design basis (Blender x,-logicalZ,logicalY).
+    # Unity v0.1 CI measured FBX import x,z,+y, not our logical x,z,-y.
+    # Correct handedness exactly once, in temporary export meshes + child pivots.
+    # Reflection has determinant -1: flip winding and recompute face normals.
+    reflection=Matrix.Diagonal((1,-1,1,1))
+    saved=[]
+    try:
+        for ob in a['mesh']:
+            original=ob.data; original_loc=ob.location.copy()
+            copied=original.copy();saved.append((ob,original,original_loc,copied))
+            ob.data=copied;ob.location=reflection@original_loc
+            # Tessellate in unchanged source coordinates, then reflect final triangles.
+            bm=bmesh.new();bm.from_mesh(copied)
+            bmesh.ops.triangulate(bm,faces=list(bm.faces),quad_method='SHORT_EDGE',ngon_method='EAR_CLIP')
+            bm.to_mesh(copied);bm.free();copied.update()
+            prev_normals=[p.normal.copy() for p in copied.polygons]
+            prev_coords=[v.co.copy() for v in copied.vertices]
+            copied.transform(reflection);copied.flip_normals();copied.update()
+            assert all((v.co-reflection@p).length<1e-6 for v,p in zip(copied.vertices,prev_coords))
+            assert all(p.normal.dot(reflection.to_3x3()@q)>.999 for p,q in zip(copied.polygons,prev_normals))
+            assert all(len(p.vertices)==3 and p.area>1e-9 for p in copied.polygons)
+            assert len(copied.polygons)==next(p['triangles'] for p in parts if p['name']==ob.name)
+            assert all(math.isfinite(v) and -1e-5<=v<=1.00001 for uv in copied.uv_layers.active.data for v in uv.uv)
+        bpy.context.view_layer.update()
+        bpy.ops.export_scene.fbx(filepath=str(path),use_selection=True,object_types={'MESH','EMPTY'},apply_unit_scale=True,global_scale=1.0,apply_scale_options='FBX_SCALE_NONE',axis_forward='-Z',axis_up='Y',bake_space_transform=False,add_leaf_bones=False,use_mesh_modifiers=True,mesh_smooth_type='FACE',path_mode='RELATIVE',embed_textures=False,bake_anim=False)
+    finally:
+        for ob,original,loc,copied in saved:
+            ob.data=original;ob.location=loc;bpy.data.meshes.remove(copied)
+        bpy.context.view_layer.update()
     rec={'assetId':a['id'],'model':'Export/FBX/'+path.name,'source':'Source/Blender/MapKit01.blend','sourceScene':scene.name,'anchor':'center_of_first_cell','rootPivotXYZ':[0,0,0],'allowedYawDegrees':[0,90,180,270],'moduleExtentXZ':a['extent'],'staticFootprint':a['static'],'dynamicFootprint':a['dynamic'],'visualBoundsXYZ':{'min':low,'max':high,'size':[round(h-l,6) for l,h in zip(low,high)]},'triangles':tris,'parts':parts,'textures':['Export/Textures/T_M01_Atlas_BaseColor.png']+(['Export/Textures/T_M01_Floor_Stone_BaseColor.png'] if 'Floor_' in a['name'] else []),'provenance':'Original procedural editable Blender geometry and original deterministic base-color textures, no external model assets','sha256':hashlib.sha256(path.read_bytes()).hexdigest()}
+    if 'Tree_' in a['name']:rec['canopyMinimumHeightMeters']=round(clo[2],6)
     records.append(rec);print('VALID ASSET',a['name'],low,high,'tris',tris,flush=True)
-(MAN/'mapkit01.json').write_text(json.dumps({'schemaVersion':1,'unitMeters':1,'unityAxes':'XYZ, Y-up; logical XZ; Blender native map grid x,-z','notes':'This is asset handoff metadata, not runtime MapData schema; real Unity import and placement still required. FBX axis and scale verified via Blender roundtrip.','assets':records},ensure_ascii=False,indent=2))
+(MAN/'mapkit01.json').write_text(json.dumps({'schemaVersion':1,'kitVersion':'0.2','unitMeters':1,'unityAxes':'XYZ Y-up logical XZ, intended Unity +X/+Z; editable Blender (x,-z,y), export copy mirrored in Blender Y, FBX roundtrip Blender (x,+z,y), no negative root scale','exportTopology':'Explicit triangles only; source canopy cap ear clipping; reflected outward winding; Unity actual verification pending','notes':'This is asset handoff metadata, not runtime MapData schema. Unity v0.1 CI reported reversed Z and discarded canopy polygon; v0.2 corrects both in exports. Actual Unity v0.2 import still required.','assets':records},ensure_ascii=False,indent=2))
 # Assembled scene is a visual seam and scale-check fixture, not a final playable Unity scene.
 use_scene(assembly)
 def instance(a,name,x,z,angle=0,scene=assembly):

@@ -1,8 +1,10 @@
 {
   "schemaVersion": 1,
+  "kitVersion": "0.2",
   "unitMeters": 1,
-  "unityAxes": "XYZ, Y-up; logical XZ; Blender native map grid x,-z",
-  "notes": "This is asset handoff metadata, not runtime MapData schema; real Unity import and placement still required. FBX axis and scale verified via Blender roundtrip.",
+  "unityAxes": "XYZ Y-up logical XZ, intended Unity +X/+Z; editable Blender (x,-z,y), export copy mirrored in Blender Y, FBX roundtrip Blender (x,+z,y), no negative root scale",
+  "exportTopology": "Explicit triangles only; source canopy cap ear clipping; reflected outward winding; Unity actual verification pending",
+  "notes": "This is asset handoff metadata, not runtime MapData schema. Unity v0.1 CI reported reversed Z and discarded canopy polygon; v0.2 corrects both in exports. Actual Unity v0.2 import still required.",
   "assets": [
     {
       "assetId": "env.mapkit01.floor.stone01",
@@ -62,7 +64,7 @@
         "Export/Textures/T_M01_Floor_Stone_BaseColor.png"
       ],
       "provenance": "Original procedural editable Blender geometry and original deterministic base-color textures, no external model assets",
-      "sha256": "c4dd8f2b914fb15dd774250692b6a01ea78673f91a82ef85c37c8a180dcdaf28"
+      "sha256": "1493c624cf74c3f47e6ea8d564bbfacacc461879ba9a983075966dd861f0e715"
     },
     {
       "assetId": "env.mapkit01.wall.straight01",
@@ -130,7 +132,7 @@
         "Export/Textures/T_M01_Atlas_BaseColor.png"
       ],
       "provenance": "Original procedural editable Blender geometry and original deterministic base-color textures, no external model assets",
-      "sha256": "93f093c1cf0ccb4657a75f5fdfbb0eaadd3c7208eae3a2571fb0beeade399c21"
+      "sha256": "21b9cc5a657cd3a6c1ee7264b3cf294761cfb13b614903f039675eb5c8f41b54"
     },
     {
       "assetId": "env.mapkit01.wall.corner01",
@@ -202,7 +204,7 @@
         "Export/Textures/T_M01_Atlas_BaseColor.png"
       ],
       "provenance": "Original procedural editable Blender geometry and original deterministic base-color textures, no external model assets",
-      "sha256": "0787b8e80bc5792ef9d152a6916e46f50309f782191caefd1685e65ba90af3ad"
+      "sha256": "412d545e3fd51774da7e4f2da0c4b42b580800011f83c17d8a00842bab610a25"
     },
     {
       "assetId": "env.mapkit01.gate.wood01",
@@ -295,7 +297,7 @@
         "Export/Textures/T_M01_Atlas_BaseColor.png"
       ],
       "provenance": "Original procedural editable Blender geometry and original deterministic base-color textures, no external model assets",
-      "sha256": "40f06ec955a77972254bce1b030d781ecc31a545e208b6101928142b61196177"
+      "sha256": "68567cfdccbc5c7533961646f5de0de646f3c41b70c9950f51726b4bf6375ccd"
     },
     {
       "assetId": "env.mapkit01.tree.pine01",
@@ -333,12 +335,12 @@
         ],
         "max": [
           1.335783,
-          4.173997,
+          4.343997,
           1.295093
         ],
         "size": [
           2.606227,
-          4.173997,
+          4.343997,
           2.573455
         ]
       },
@@ -369,7 +371,8 @@
         "Export/Textures/T_M01_Atlas_BaseColor.png"
       ],
       "provenance": "Original procedural editable Blender geometry and original deterministic base-color textures, no external model assets",
-      "sha256": "087cc1f370dc4241035db549123858271b61528dba3fb82be2119d72e2b43f8b"
+      "sha256": "5b83139023f054904d35ec57501d520491bdeb7ba8a882ca0f3ce391923afde2",
+      "canopyMinimumHeightMeters": 1.929783
     },
     {
       "assetId": "env.mapkit01.rock.moss01",
@@ -437,7 +440,7 @@
         "Export/Textures/T_M01_Atlas_BaseColor.png"
       ],
       "provenance": "Original procedural editable Blender geometry and original deterministic base-color textures, no external model assets",
-      "sha256": "7bb4cfd86fe20bea82dd1feb855a33ac2d22b8c4f5563df937aec4af6bda7f4f"
+      "sha256": "201b6907a4cecb1be8d41c76e09033cb4230e5dd267dbb394627f244bec2c62a"
     }
   ]
 }

@@ -18,7 +18,7 @@
       "pivotXYZ": [
         0.0,
         0.0,
-        -0.0
+        0.0
       ],
       "parts": [
         "Floor"
@@ -27,6 +27,8 @@
         "T_M01_Atlas_BaseColor.png",
         "T_M01_Floor_Stone_BaseColor.png"
       ],
+      "allFacesTriangles": true,
+      "sourceGeometryMatched": true,
       "passed": true
     },
     {
@@ -45,7 +47,7 @@
       "pivotXYZ": [
         0.0,
         0.0,
-        -0.0
+        0.0
       ],
       "parts": [
         "Wall"
@@ -53,6 +55,8 @@
       "textures": [
         "T_M01_Atlas_BaseColor.png"
       ],
+      "allFacesTriangles": true,
+      "sourceGeometryMatched": true,
       "passed": true
     },
     {
@@ -71,7 +75,7 @@
       "pivotXYZ": [
         0.0,
         0.0,
-        -0.0
+        0.0
       ],
       "parts": [
         "CornerWall"
@@ -79,6 +83,8 @@
       "textures": [
         "T_M01_Atlas_BaseColor.png"
       ],
+      "allFacesTriangles": true,
+      "sourceGeometryMatched": true,
       "passed": true
     },
     {
@@ -97,7 +103,7 @@
       "pivotXYZ": [
         0.0,
         0.0,
-        -0.0
+        0.0
       ],
       "parts": [
         "DoorLeaf_L",
@@ -107,6 +113,8 @@
       "textures": [
         "T_M01_Atlas_BaseColor.png"
       ],
+      "allFacesTriangles": true,
+      "sourceGeometryMatched": true,
       "passed": true
     },
     {
@@ -115,17 +123,17 @@
       "boundsMinXYZ": [
         -1.270444,
         -0.0,
-        -1.278362
+        -1.278361
       ],
       "boundsMaxXYZ": [
         1.335783,
-        4.173997,
-        1.295092
+        4.343997,
+        1.295093
       ],
       "pivotXYZ": [
         0.0,
         0.0,
-        -0.0
+        0.0
       ],
       "parts": [
         "Canopy",
@@ -134,6 +142,8 @@
       "textures": [
         "T_M01_Atlas_BaseColor.png"
       ],
+      "allFacesTriangles": true,
+      "sourceGeometryMatched": true,
       "passed": true
     },
     {
@@ -152,7 +162,7 @@
       "pivotXYZ": [
         0.0,
         0.0,
-        -0.0
+        0.0
       ],
       "parts": [
         "MossRock"
@@ -160,24 +170,26 @@
       "textures": [
         "T_M01_Atlas_BaseColor.png"
       ],
+      "allFacesTriangles": true,
+      "sourceGeometryMatched": true,
       "passed": true
     }
   ],
   "checks": [
     {
-      "test": "six real FBX roundtrip dimensions, triangles, UV, materials and pivots",
+      "test": "six real FBX roundtrip dimensions, explicit triangles, UV, materials, pivots, source/export coordinates and signed volume",
       "passed": true
     },
     {
-      "test": "straight wall end planes and L corner span at exact cell boundaries",
+      "test": "straight wall end planes and L corner +Z geometry all four rotations",
       "passed": true
     },
     {
-      "test": "door independent hinge pivots and no central static pillar geometry below 2.16m",
+      "test": "door independent hinge pivots, opposite yaw opens both to one side and preserves central clear strip; no static geometry below 2.16m",
       "passed": true
     },
     {
-      "test": "tree trunk enclosed within anchor cell; canopy separate",
+      "test": "tree trunk enclosed within anchor cell; entire separate canopy >=1.90m, no discarded faces (Blender)",
       "passed": true
     },
     {

@@ -33,7 +33,7 @@ def footprint(d,rec,x,y,sz=40):
     d.text((x+nx*sz+7,y+1),'+Z ↑',font=FONT_TINY,fill=MUTED)
 def footer(c,d):
     d.line((30,c.height-49,c.width-30,c.height-49),fill=LINE,width=1)
-    d.text((35,c.height-42),'SMALLARPG  •  MAP KIT 01 / v0.1    |    Blender 实际网格渲染 · 非 AI 概念图',font=FONT_TINY,fill=MUTED)
+    d.text((35,c.height-42),'SMALLARPG  •  MAP KIT 01 / v0.2    |    Blender 实际网格渲染 · 非 AI 概念图',font=FONT_TINY,fill=MUTED)
 for i,rec in enumerate(data,1):
     c=Image.new('RGB',(1152,1152),BG);d=ImageDraw.Draw(c)
     d.text((30,18),f'{i:02d}  {names[i-1]}  /  {short[i-1]}',font=FONT_TITLE,fill=TEXT)
@@ -70,6 +70,6 @@ png_save(c,OUT/'Gate_Closed_Open.png')
 # Actual assembled seam fixture; preserve full resolution before efficient palette conversion.
 c=Image.new('RGB',(1440,1095),BG);d=ImageDraw.Draw(c)
 d.text((34,18),'MAP KIT 01  |  拼接与视觉尺度验证',font=FONT_TITLE,fill=TEXT)
-d.text((35,67),'11×7 单层拼接地面 · 两段直墙 · 动态门 · L 转角 · 树 / 岩石 · 1.75m 青绿参照体',font=FONT_SUB,fill=GOLD)
+d.text((35,67),'11×7 单层拼接地面 · 两段直墙 · 动态门 · L 转角 · 树 / 岩石 · 1.75m 青绿参照体（含树冠净空）',font=FONT_SUB,fill=GOLD)
 paste_fit(c,img('Assembly_Orthographic.png'),(12,105,1416,934));footer(c,d);png_save(c,OUT/'Assembly_Review.png')
 print('Review boards:',len(list(OUT.glob('*.png'))))
