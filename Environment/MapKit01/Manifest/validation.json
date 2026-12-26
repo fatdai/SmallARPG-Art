@@ -1,0 +1,188 @@
+{
+  "blenderVersion": "4.3.2",
+  "verification": "FBX reimport / exact source bounds / UV / triangles / pivot / connection rules; not Unity",
+  "models": [
+    {
+      "assetId": "env.mapkit01.floor.stone01",
+      "reimportTriangles": 12,
+      "boundsMinXYZ": [
+        -0.5,
+        -0.12,
+        -0.5
+      ],
+      "boundsMaxXYZ": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "pivotXYZ": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "parts": [
+        "Floor"
+      ],
+      "textures": [
+        "T_M01_Atlas_BaseColor.png",
+        "T_M01_Floor_Stone_BaseColor.png"
+      ],
+      "passed": true
+    },
+    {
+      "assetId": "env.mapkit01.wall.straight01",
+      "reimportTriangles": 772,
+      "boundsMinXYZ": [
+        -0.5,
+        -0.0,
+        -0.375
+      ],
+      "boundsMaxXYZ": [
+        1.5,
+        1.3,
+        0.375
+      ],
+      "pivotXYZ": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "parts": [
+        "Wall"
+      ],
+      "textures": [
+        "T_M01_Atlas_BaseColor.png"
+      ],
+      "passed": true
+    },
+    {
+      "assetId": "env.mapkit01.wall.corner01",
+      "reimportTriangles": 1192,
+      "boundsMinXYZ": [
+        -0.5,
+        -0.0,
+        -0.375
+      ],
+      "boundsMaxXYZ": [
+        1.5,
+        1.3,
+        1.5
+      ],
+      "pivotXYZ": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "parts": [
+        "CornerWall"
+      ],
+      "textures": [
+        "T_M01_Atlas_BaseColor.png"
+      ],
+      "passed": true
+    },
+    {
+      "assetId": "env.mapkit01.gate.wood01",
+      "reimportTriangles": 1548,
+      "boundsMinXYZ": [
+        -0.5,
+        -0.0,
+        -0.415
+      ],
+      "boundsMaxXYZ": [
+        2.5,
+        2.48,
+        0.415
+      ],
+      "pivotXYZ": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "parts": [
+        "DoorLeaf_L",
+        "DoorLeaf_R",
+        "Frame"
+      ],
+      "textures": [
+        "T_M01_Atlas_BaseColor.png"
+      ],
+      "passed": true
+    },
+    {
+      "assetId": "env.mapkit01.tree.pine01",
+      "reimportTriangles": 820,
+      "boundsMinXYZ": [
+        -1.270444,
+        -0.0,
+        -1.278362
+      ],
+      "boundsMaxXYZ": [
+        1.335783,
+        4.173997,
+        1.295092
+      ],
+      "pivotXYZ": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "parts": [
+        "Canopy",
+        "Trunk"
+      ],
+      "textures": [
+        "T_M01_Atlas_BaseColor.png"
+      ],
+      "passed": true
+    },
+    {
+      "assetId": "env.mapkit01.rock.moss01",
+      "reimportTriangles": 136,
+      "boundsMinXYZ": [
+        -0.381075,
+        -0.0,
+        -0.475763
+      ],
+      "boundsMaxXYZ": [
+        1.415299,
+        1.087661,
+        0.378809
+      ],
+      "pivotXYZ": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "parts": [
+        "MossRock"
+      ],
+      "textures": [
+        "T_M01_Atlas_BaseColor.png"
+      ],
+      "passed": true
+    }
+  ],
+  "checks": [
+    {
+      "test": "six real FBX roundtrip dimensions, triangles, UV, materials and pivots",
+      "passed": true
+    },
+    {
+      "test": "straight wall end planes and L corner span at exact cell boundaries",
+      "passed": true
+    },
+    {
+      "test": "door independent hinge pivots and no central static pillar geometry below 2.16m",
+      "passed": true
+    },
+    {
+      "test": "tree trunk enclosed within anchor cell; canopy separate",
+      "passed": true
+    },
+    {
+      "test": "assembly placement disjoint and within 11x7; gate dynamic center (5,5)",
+      "passed": true
+    }
+  ]
+}

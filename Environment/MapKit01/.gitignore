@@ -1,0 +1,4 @@
+# Blender backups/intermediate raw renders; review boards stay tracked.
+*.blend1
+*.blend2
+Preview/*.png

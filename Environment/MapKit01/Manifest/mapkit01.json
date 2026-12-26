@@ -1,0 +1,443 @@
+{
+  "schemaVersion": 1,
+  "unitMeters": 1,
+  "unityAxes": "XYZ, Y-up; logical XZ; Blender native map grid x,-z",
+  "notes": "This is asset handoff metadata, not runtime MapData schema; real Unity import and placement still required. FBX axis and scale verified via Blender roundtrip.",
+  "assets": [
+    {
+      "assetId": "env.mapkit01.floor.stone01",
+      "model": "Export/FBX/SM_M01_Floor_Stone_1x1.fbx",
+      "source": "Source/Blender/MapKit01.blend",
+      "sourceScene": "SM_M01_Floor_Stone_1x1",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        1,
+        1
+      ],
+      "staticFootprint": [],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.5,
+          -0.12,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          0.0,
+          0.5
+        ],
+        "size": [
+          1.0,
+          0.12,
+          1.0
+        ]
+      },
+      "triangles": 12,
+      "parts": [
+        {
+          "name": "Floor",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 12,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M01_Atlas_BaseColor.png",
+        "Export/Textures/T_M01_Floor_Stone_BaseColor.png"
+      ],
+      "provenance": "Original procedural editable Blender geometry and original deterministic base-color textures, no external model assets",
+      "sha256": "c4dd8f2b914fb15dd774250692b6a01ea78673f91a82ef85c37c8a180dcdaf28"
+    },
+    {
+      "assetId": "env.mapkit01.wall.straight01",
+      "model": "Export/FBX/SM_M01_Wall_Straight_2x1.fbx",
+      "source": "Source/Blender/MapKit01.blend",
+      "sourceScene": "SM_M01_Wall_Straight_2x1",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        2,
+        1
+      ],
+      "staticFootprint": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.375
+        ],
+        "max": [
+          1.5,
+          1.3,
+          0.375
+        ],
+        "size": [
+          2.0,
+          1.3,
+          0.75
+        ]
+      },
+      "triangles": 772,
+      "parts": [
+        {
+          "name": "Wall",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 772,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M01_Atlas_BaseColor.png"
+      ],
+      "provenance": "Original procedural editable Blender geometry and original deterministic base-color textures, no external model assets",
+      "sha256": "93f093c1cf0ccb4657a75f5fdfbb0eaadd3c7208eae3a2571fb0beeade399c21"
+    },
+    {
+      "assetId": "env.mapkit01.wall.corner01",
+      "model": "Export/FBX/SM_M01_Wall_Corner_L_2x2.fbx",
+      "source": "Source/Blender/MapKit01.blend",
+      "sourceScene": "SM_M01_Wall_Corner_L_2x2",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        2,
+        2
+      ],
+      "staticFootprint": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.375
+        ],
+        "max": [
+          1.5,
+          1.3,
+          1.5
+        ],
+        "size": [
+          2.0,
+          1.3,
+          1.875
+        ]
+      },
+      "triangles": 1192,
+      "parts": [
+        {
+          "name": "CornerWall",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 1192,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M01_Atlas_BaseColor.png"
+      ],
+      "provenance": "Original procedural editable Blender geometry and original deterministic base-color textures, no external model assets",
+      "sha256": "0787b8e80bc5792ef9d152a6916e46f50309f782191caefd1685e65ba90af3ad"
+    },
+    {
+      "assetId": "env.mapkit01.gate.wood01",
+      "model": "Export/FBX/SM_M01_Gate_Wood_3x1.fbx",
+      "source": "Source/Blender/MapKit01.blend",
+      "sourceScene": "SM_M01_Gate_Wood_3x1",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        3,
+        1
+      ],
+      "staticFootprint": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "dynamicFootprint": [
+        [
+          1,
+          0
+        ]
+      ],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.415
+        ],
+        "max": [
+          2.5,
+          2.48,
+          0.415
+        ],
+        "size": [
+          3.0,
+          2.48,
+          0.83
+        ]
+      },
+      "triangles": 1548,
+      "parts": [
+        {
+          "name": "Frame",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 804,
+          "uvLayers": 1
+        },
+        {
+          "name": "DoorLeaf_L",
+          "pivotXYZ": [
+            0.5,
+            0.0,
+            -0.0
+          ],
+          "triangles": 372,
+          "uvLayers": 1
+        },
+        {
+          "name": "DoorLeaf_R",
+          "pivotXYZ": [
+            1.5,
+            0.0,
+            -0.0
+          ],
+          "triangles": 372,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M01_Atlas_BaseColor.png"
+      ],
+      "provenance": "Original procedural editable Blender geometry and original deterministic base-color textures, no external model assets",
+      "sha256": "40f06ec955a77972254bce1b030d781ecc31a545e208b6101928142b61196177"
+    },
+    {
+      "assetId": "env.mapkit01.tree.pine01",
+      "model": "Export/FBX/SM_M01_Tree_Pine.fbx",
+      "source": "Source/Blender/MapKit01.blend",
+      "sourceScene": "SM_M01_Tree_Pine",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        1,
+        1
+      ],
+      "staticFootprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -1.270444,
+          0.0,
+          -1.278362
+        ],
+        "max": [
+          1.335783,
+          4.173997,
+          1.295093
+        ],
+        "size": [
+          2.606227,
+          4.173997,
+          2.573455
+        ]
+      },
+      "triangles": 820,
+      "parts": [
+        {
+          "name": "Trunk",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 116,
+          "uvLayers": 1
+        },
+        {
+          "name": "Canopy",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 704,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M01_Atlas_BaseColor.png"
+      ],
+      "provenance": "Original procedural editable Blender geometry and original deterministic base-color textures, no external model assets",
+      "sha256": "087cc1f370dc4241035db549123858271b61528dba3fb82be2119d72e2b43f8b"
+    },
+    {
+      "assetId": "env.mapkit01.rock.moss01",
+      "model": "Export/FBX/SM_M01_Rock_Moss.fbx",
+      "source": "Source/Blender/MapKit01.blend",
+      "sourceScene": "SM_M01_Rock_Moss",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        2,
+        1
+      ],
+      "staticFootprint": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.381075,
+          0.0,
+          -0.475763
+        ],
+        "max": [
+          1.415299,
+          1.087661,
+          0.378809
+        ],
+        "size": [
+          1.796374,
+          1.087661,
+          0.854572
+        ]
+      },
+      "triangles": 136,
+      "parts": [
+        {
+          "name": "MossRock",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 136,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M01_Atlas_BaseColor.png"
+      ],
+      "provenance": "Original procedural editable Blender geometry and original deterministic base-color textures, no external model assets",
+      "sha256": "7bb4cfd86fe20bea82dd1feb855a33ac2d22b8c4f5563df937aec4af6bda7f4f"
+    }
+  ]
+}
