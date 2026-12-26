@@ -1,0 +1,14 @@
+{
+  "iconCount": 11,
+  "vfxCount": 4,
+  "audioCount": 9,
+  "totalRenderableAndAudioAssets": 24,
+  "checks": [
+    "All 15 PNG real RGBA, 256×256, nonempty alpha and transparent outside border",
+    "All 9 WAV PCM16 mono 44100Hz, short effects, no clipping, fades and DC verified",
+    "Exact SHA256 for 24 exports",
+    "Original ImageGen source and deterministic VFX/SFX script retained",
+    "No external material or music"
+  ],
+  "unityImport": "Pending actual Unity importer verification and gameplay test."
+}

@@ -1,0 +1,670 @@
+{
+  "schemaVersion": 1,
+  "kitVersion": "Stage23-v01",
+  "description": "Original game-ready presentation sprites, VFX alpha masks and short non-musical audio effects. Unity importer and gameplay validation pending.",
+  "icons": [
+    {
+      "path": "Export/Icons/Icon_IronSword.png",
+      "bytes": 34070,
+      "sha256": "442f5c38021c3c18fe48104fa665fe7565f2bf75c71099efa013d377496ef14c",
+      "assetId": "eq.weapon.iron_sword01",
+      "displayName": "Iron Sword",
+      "category": "equipment",
+      "width": 256,
+      "height": 256,
+      "rgba": true,
+      "spritePivot": [
+        0.5,
+        0.5
+      ],
+      "alphaCoverage": 0.16011,
+      "sourceCell": [
+        0,
+        0
+      ],
+      "alphaProcessing": "ImageGen true alpha remapped 168..238 to erase pale presentation haze/grid; retained substantial separated components",
+      "importHints": {
+        "textureType": "Sprite",
+        "spriteMode": "Single",
+        "alphaIsTransparency": true,
+        "mipMap": false,
+        "filterMode": "Bilinear",
+        "wrapMode": "Clamp",
+        "spritePixelsPerUnit": 100
+      }
+    },
+    {
+      "path": "Export/Icons/Icon_RustCleaver.png",
+      "bytes": 45602,
+      "sha256": "5d17c79ef96b5a20d556559bd89d747abc57eef3e4a7df3181564164b7d85302",
+      "assetId": "eq.weapon.rust_cleaver01",
+      "displayName": "Rust Cleaver",
+      "category": "equipment",
+      "width": 256,
+      "height": 256,
+      "rgba": true,
+      "spritePivot": [
+        0.5,
+        0.5
+      ],
+      "alphaCoverage": 0.23695,
+      "sourceCell": [
+        1,
+        0
+      ],
+      "alphaProcessing": "ImageGen true alpha remapped 168..238 to erase pale presentation haze/grid; retained substantial separated components",
+      "importHints": {
+        "textureType": "Sprite",
+        "spriteMode": "Single",
+        "alphaIsTransparency": true,
+        "mipMap": false,
+        "filterMode": "Bilinear",
+        "wrapMode": "Clamp",
+        "spritePixelsPerUnit": 100
+      }
+    },
+    {
+      "path": "Export/Icons/Icon_LeatherArmor.png",
+      "bytes": 76856,
+      "sha256": "12297e88a16dfab968f7fab6e63b0cabff504e7fedbf6aaed827d5c04b74d1aa",
+      "assetId": "eq.armor.leather01",
+      "displayName": "Leather Armor",
+      "category": "equipment",
+      "width": 256,
+      "height": 256,
+      "rgba": true,
+      "spritePivot": [
+        0.5,
+        0.5
+      ],
+      "alphaCoverage": 0.46973,
+      "sourceCell": [
+        2,
+        0
+      ],
+      "alphaProcessing": "ImageGen true alpha remapped 168..238 to erase pale presentation haze/grid; retained substantial separated components",
+      "importHints": {
+        "textureType": "Sprite",
+        "spriteMode": "Single",
+        "alphaIsTransparency": true,
+        "mipMap": false,
+        "filterMode": "Bilinear",
+        "wrapMode": "Clamp",
+        "spritePixelsPerUnit": 100
+      }
+    },
+    {
+      "path": "Export/Icons/Icon_BronzeArmor.png",
+      "bytes": 82470,
+      "sha256": "b9558f52dd83c8d530a4f822821f2232710917c0d68b36e15f42cfae889dd57d",
+      "assetId": "eq.armor.bronze01",
+      "displayName": "Bronze Armor",
+      "category": "equipment",
+      "width": 256,
+      "height": 256,
+      "rgba": true,
+      "spritePivot": [
+        0.5,
+        0.5
+      ],
+      "alphaCoverage": 0.48502,
+      "sourceCell": [
+        3,
+        0
+      ],
+      "alphaProcessing": "ImageGen true alpha remapped 168..238 to erase pale presentation haze/grid; retained substantial separated components",
+      "importHints": {
+        "textureType": "Sprite",
+        "spriteMode": "Single",
+        "alphaIsTransparency": true,
+        "mipMap": false,
+        "filterMode": "Bilinear",
+        "wrapMode": "Clamp",
+        "spritePixelsPerUnit": 100
+      }
+    },
+    {
+      "path": "Export/Icons/Icon_CopperAmulet.png",
+      "bytes": 46280,
+      "sha256": "15a5733378a786cb43e4818806de418e61466ec6f3edfe64e221e25cbbd80943",
+      "assetId": "eq.accessory.copper_amulet01",
+      "displayName": "Copper Amulet",
+      "category": "equipment",
+      "width": 256,
+      "height": 256,
+      "rgba": true,
+      "spritePivot": [
+        0.5,
+        0.5
+      ],
+      "alphaCoverage": 0.20509,
+      "sourceCell": [
+        0,
+        1
+      ],
+      "alphaProcessing": "ImageGen true alpha remapped 168..238 to erase pale presentation haze/grid; retained substantial separated components",
+      "importHints": {
+        "textureType": "Sprite",
+        "spriteMode": "Single",
+        "alphaIsTransparency": true,
+        "mipMap": false,
+        "filterMode": "Bilinear",
+        "wrapMode": "Clamp",
+        "spritePixelsPerUnit": 100
+      }
+    },
+    {
+      "path": "Export/Icons/Icon_JadeCharm.png",
+      "bytes": 68274,
+      "sha256": "a50242c4cc50ec8abbd05ad15e17a985c9995d6e4e7be7f391e8b8d346c1bf3c",
+      "assetId": "eq.accessory.jade_charm01",
+      "displayName": "Jade Charm",
+      "category": "equipment",
+      "width": 256,
+      "height": 256,
+      "rgba": true,
+      "spritePivot": [
+        0.5,
+        0.5
+      ],
+      "alphaCoverage": 0.35521,
+      "sourceCell": [
+        1,
+        1
+      ],
+      "alphaProcessing": "ImageGen true alpha remapped 168..238 to erase pale presentation haze/grid; retained substantial separated components",
+      "importHints": {
+        "textureType": "Sprite",
+        "spriteMode": "Single",
+        "alphaIsTransparency": true,
+        "mipMap": false,
+        "filterMode": "Bilinear",
+        "wrapMode": "Clamp",
+        "spritePixelsPerUnit": 100
+      }
+    },
+    {
+      "path": "Export/Icons/Icon_SkillStrike.png",
+      "bytes": 63798,
+      "sha256": "0311a80fa75dffb8654dc54960015865c8e524f96fdbb153edfa0ef7c90ed7e8",
+      "assetId": "skill.player.strike",
+      "displayName": "Q Strike",
+      "category": "skill",
+      "width": 256,
+      "height": 256,
+      "rgba": true,
+      "spritePivot": [
+        0.5,
+        0.5
+      ],
+      "alphaCoverage": 0.33467,
+      "sourceCell": [
+        2,
+        1
+      ],
+      "alphaProcessing": "ImageGen true alpha remapped 168..238 to erase pale presentation haze/grid; retained substantial separated components",
+      "importHints": {
+        "textureType": "Sprite",
+        "spriteMode": "Single",
+        "alphaIsTransparency": true,
+        "mipMap": false,
+        "filterMode": "Bilinear",
+        "wrapMode": "Clamp",
+        "spritePixelsPerUnit": 100
+      }
+    },
+    {
+      "path": "Export/Icons/Icon_SkillWhirl.png",
+      "bytes": 63184,
+      "sha256": "30ea45549021acf54402e3eb89b85dc74626b8cd96474af5af2846e548a0dc02",
+      "assetId": "skill.player.whirl",
+      "displayName": "E Whirl",
+      "category": "skill",
+      "width": 256,
+      "height": 256,
+      "rgba": true,
+      "spritePivot": [
+        0.5,
+        0.5
+      ],
+      "alphaCoverage": 0.32739,
+      "sourceCell": [
+        3,
+        1
+      ],
+      "alphaProcessing": "ImageGen true alpha remapped 168..238 to erase pale presentation haze/grid; retained substantial separated components",
+      "importHints": {
+        "textureType": "Sprite",
+        "spriteMode": "Single",
+        "alphaIsTransparency": true,
+        "mipMap": false,
+        "filterMode": "Bilinear",
+        "wrapMode": "Clamp",
+        "spritePixelsPerUnit": 100
+      }
+    },
+    {
+      "path": "Export/Icons/Icon_GoldPickup.png",
+      "bytes": 59816,
+      "sha256": "35edbf880ea289cd2ae5a850139712cd7c16b266b0cc77ef102a7b703dd962cc",
+      "assetId": "pickup.gold",
+      "displayName": "Gold",
+      "category": "pickup",
+      "width": 256,
+      "height": 256,
+      "rgba": true,
+      "spritePivot": [
+        0.5,
+        0.5
+      ],
+      "alphaCoverage": 0.37004,
+      "sourceCell": [
+        0,
+        2
+      ],
+      "alphaProcessing": "ImageGen true alpha remapped 168..238 to erase pale presentation haze/grid; retained substantial separated components",
+      "importHints": {
+        "textureType": "Sprite",
+        "spriteMode": "Single",
+        "alphaIsTransparency": true,
+        "mipMap": false,
+        "filterMode": "Bilinear",
+        "wrapMode": "Clamp",
+        "spritePixelsPerUnit": 100
+      }
+    },
+    {
+      "path": "Export/Icons/Icon_Experience.png",
+      "bytes": 50757,
+      "sha256": "14ff3e548bf9b2a219c677739013bf4ce5f04b392272a04cab566cd216c79d7e",
+      "assetId": "pickup.experience",
+      "displayName": "Experience",
+      "category": "pickup",
+      "width": 256,
+      "height": 256,
+      "rgba": true,
+      "spritePivot": [
+        0.5,
+        0.5
+      ],
+      "alphaCoverage": 0.28763,
+      "sourceCell": [
+        1,
+        2
+      ],
+      "alphaProcessing": "ImageGen true alpha remapped 168..238 to erase pale presentation haze/grid; retained substantial separated components",
+      "importHints": {
+        "textureType": "Sprite",
+        "spriteMode": "Single",
+        "alphaIsTransparency": true,
+        "mipMap": false,
+        "filterMode": "Bilinear",
+        "wrapMode": "Clamp",
+        "spritePixelsPerUnit": 100
+      }
+    },
+    {
+      "path": "Export/Icons/Icon_HealthPotion.png",
+      "bytes": 61063,
+      "sha256": "0377ae62f29ab2d2bcb89e8dc09798982eca8661490ad3227dbc37ee34151951",
+      "assetId": "pickup.health_potion",
+      "displayName": "Potion",
+      "category": "pickup",
+      "width": 256,
+      "height": 256,
+      "rgba": true,
+      "spritePivot": [
+        0.5,
+        0.5
+      ],
+      "alphaCoverage": 0.37952,
+      "sourceCell": [
+        2,
+        2
+      ],
+      "alphaProcessing": "ImageGen true alpha remapped 168..238 to erase pale presentation haze/grid; retained substantial separated components",
+      "importHints": {
+        "textureType": "Sprite",
+        "spriteMode": "Single",
+        "alphaIsTransparency": true,
+        "mipMap": false,
+        "filterMode": "Bilinear",
+        "wrapMode": "Clamp",
+        "spritePixelsPerUnit": 100
+      }
+    }
+  ],
+  "vfx": [
+    {
+      "path": "Export/VFX/VFX_ImpactFlash.png",
+      "bytes": 11509,
+      "sha256": "e979888b31911d4ef83d355acd2dd3d0a2bda406078bc64da7726b5f984fbcec",
+      "assetId": "vfx.impact.flash",
+      "displayName": "Impact Flash",
+      "width": 256,
+      "height": 256,
+      "rgba": true,
+      "mask": "white RGB, soft alpha",
+      "suggestedTint": "#FFE0A2",
+      "alphaCoverage": 0.16426,
+      "spritePivot": [
+        0.5,
+        0.5
+      ],
+      "importHints": {
+        "textureType": "Sprite",
+        "alphaIsTransparency": true,
+        "mipMap": false,
+        "filterMode": "Bilinear",
+        "wrapMode": "Clamp"
+      },
+      "durationSeconds": 0.16
+    },
+    {
+      "path": "Export/VFX/VFX_SlashArc.png",
+      "bytes": 8873,
+      "sha256": "c568789740490154736854af5ff1946e638559bb8e431c1280ae0744636f0ee9",
+      "assetId": "vfx.skill.strike.arc",
+      "displayName": "Slash Arc",
+      "width": 256,
+      "height": 256,
+      "rgba": true,
+      "mask": "white RGB, soft alpha",
+      "suggestedTint": "#FFC06A",
+      "alphaCoverage": 0.11179,
+      "spritePivot": [
+        0.5,
+        0.5
+      ],
+      "importHints": {
+        "textureType": "Sprite",
+        "alphaIsTransparency": true,
+        "mipMap": false,
+        "filterMode": "Bilinear",
+        "wrapMode": "Clamp"
+      },
+      "durationSeconds": 0.24,
+      "orientation": "crescent opens left, sweep tip +Y"
+    },
+    {
+      "path": "Export/VFX/VFX_WhirlSwirl.png",
+      "bytes": 17400,
+      "sha256": "05594a17bebaeeb5beb74e286dd7aa3d752c36f7ad75a59324618a57a2f0a206",
+      "assetId": "vfx.skill.whirl.swirl",
+      "displayName": "Whirl Swirl",
+      "width": 256,
+      "height": 256,
+      "rgba": true,
+      "mask": "white RGB, soft alpha",
+      "suggestedTint": "#70DCD6",
+      "alphaCoverage": 0.24454,
+      "spritePivot": [
+        0.5,
+        0.5
+      ],
+      "importHints": {
+        "textureType": "Sprite",
+        "alphaIsTransparency": true,
+        "mipMap": false,
+        "filterMode": "Bilinear",
+        "wrapMode": "Clamp"
+      },
+      "durationSeconds": 0.56,
+      "rotationHint": "clockwise or counterclockwise"
+    },
+    {
+      "path": "Export/VFX/VFX_BossWarningRing.png",
+      "bytes": 22038,
+      "sha256": "5b9837657ab15a948af5de622c6e8b19259be6592e30ee9cd248f9822006420c",
+      "assetId": "vfx.boss.warning.ring",
+      "displayName": "Boss Warning",
+      "width": 256,
+      "height": 256,
+      "rgba": true,
+      "mask": "white RGB, soft alpha",
+      "suggestedTint": "#FF7043",
+      "alphaCoverage": 0.24707,
+      "spritePivot": [
+        0.5,
+        0.5
+      ],
+      "importHints": {
+        "textureType": "Sprite",
+        "alphaIsTransparency": true,
+        "mipMap": false,
+        "filterMode": "Bilinear",
+        "wrapMode": "Clamp"
+      },
+      "diameterNormalized": 0.78,
+      "warningRadiusRule": "Texture square world size = 2*gameplay radius / 0.78; ring centerline matches gameplay radius. Set ground decal/quad centered in XZ; warning mask does not drive damage.",
+      "durationSeconds": 1.0
+    }
+  ],
+  "audio": [
+    {
+      "path": "Export/Audio/SFX_Footstep.wav",
+      "bytes": 15038,
+      "sha256": "636c6f83853e414d7d8b8a55e3ab514a201406c6c8183311cbd410956bf365b5",
+      "assetId": "sfx.character.footstep",
+      "displayName": "Footstep",
+      "purpose": "short dirt/stone-ground step",
+      "sampleRate": 44100,
+      "channels": 1,
+      "format": "PCM16 WAV",
+      "durationSeconds": 0.17,
+      "peakDbFS": -9.0,
+      "rmsDbFS": -25.98,
+      "dc": -0.0002767,
+      "clippedSamples": 0,
+      "originalSynthesized": true,
+      "loop": false,
+      "importHints": {
+        "loadType": "DecompressOnLoad",
+        "compressionFormat": "PCM",
+        "forceToMono": true,
+        "normalize": false,
+        "preloadAudioData": true
+      }
+    },
+    {
+      "path": "Export/Audio/SFX_SwordSwing.wav",
+      "bytes": 23858,
+      "sha256": "e3a2b450ad7930ad8f7643ade1949bdafc89ac193a84abf3b3c39996cadb09b7",
+      "assetId": "sfx.weapon.swing",
+      "displayName": "SwordSwing",
+      "purpose": "air-cut swing, no hit if missed",
+      "sampleRate": 44100,
+      "channels": 1,
+      "format": "PCM16 WAV",
+      "durationSeconds": 0.27,
+      "peakDbFS": -7.0,
+      "rmsDbFS": -22.92,
+      "dc": 2e-07,
+      "clippedSamples": 0,
+      "originalSynthesized": true,
+      "loop": false,
+      "importHints": {
+        "loadType": "DecompressOnLoad",
+        "compressionFormat": "PCM",
+        "forceToMono": true,
+        "normalize": false,
+        "preloadAudioData": true
+      }
+    },
+    {
+      "path": "Export/Audio/SFX_Hit.wav",
+      "bytes": 19448,
+      "sha256": "6e66b37e51fb8c2b132f29e533583c601989fa1fae8cc877d391e82efacb8ac6",
+      "assetId": "sfx.combat.hit",
+      "displayName": "Hit",
+      "purpose": "brief metal/impact contact",
+      "sampleRate": 44100,
+      "channels": 1,
+      "format": "PCM16 WAV",
+      "durationSeconds": 0.22,
+      "peakDbFS": -6.0,
+      "rmsDbFS": -24.65,
+      "dc": -8.55e-05,
+      "clippedSamples": 0,
+      "originalSynthesized": true,
+      "loop": false,
+      "importHints": {
+        "loadType": "DecompressOnLoad",
+        "compressionFormat": "PCM",
+        "forceToMono": true,
+        "normalize": false,
+        "preloadAudioData": true
+      }
+    },
+    {
+      "path": "Export/Audio/SFX_Death.wav",
+      "bytes": 45908,
+      "sha256": "a51b41c5d7fbb217e478fc68e4e25819d52875210122fbebfb7932a458d940a2",
+      "assetId": "sfx.character.death",
+      "displayName": "Death",
+      "purpose": "body slump and debris",
+      "sampleRate": 44100,
+      "channels": 1,
+      "format": "PCM16 WAV",
+      "durationSeconds": 0.52,
+      "peakDbFS": -8.0,
+      "rmsDbFS": -24.69,
+      "dc": 1.2e-06,
+      "clippedSamples": 0,
+      "originalSynthesized": true,
+      "loop": false,
+      "importHints": {
+        "loadType": "DecompressOnLoad",
+        "compressionFormat": "PCM",
+        "forceToMono": true,
+        "normalize": false,
+        "preloadAudioData": true
+      }
+    },
+    {
+      "path": "Export/Audio/SFX_SkillStrike.wav",
+      "bytes": 31796,
+      "sha256": "e260fbee412153c623e7225e224e82a6cb003bb20dfdc944d12c0b5718aa6bc7",
+      "assetId": "sfx.skill.strike",
+      "displayName": "SkillStrike",
+      "purpose": "heavy single strike",
+      "sampleRate": 44100,
+      "channels": 1,
+      "format": "PCM16 WAV",
+      "durationSeconds": 0.36,
+      "peakDbFS": -5.0,
+      "rmsDbFS": -21.02,
+      "dc": -3.8e-06,
+      "clippedSamples": 0,
+      "originalSynthesized": true,
+      "loop": false,
+      "importHints": {
+        "loadType": "DecompressOnLoad",
+        "compressionFormat": "PCM",
+        "forceToMono": true,
+        "normalize": false,
+        "preloadAudioData": true
+      }
+    },
+    {
+      "path": "Export/Audio/SFX_SkillWhirl.wav",
+      "bytes": 60902,
+      "sha256": "55f0a44a60c25efe586d4ddcfc172f117b169c6391652c019cab6bdaa20938b6",
+      "assetId": "sfx.skill.whirl",
+      "displayName": "SkillWhirl",
+      "purpose": "three rapid overlapping air swishes",
+      "sampleRate": 44100,
+      "channels": 1,
+      "format": "PCM16 WAV",
+      "durationSeconds": 0.69,
+      "peakDbFS": -7.0,
+      "rmsDbFS": -21.39,
+      "dc": -0.0,
+      "clippedSamples": 0,
+      "originalSynthesized": true,
+      "loop": false,
+      "importHints": {
+        "loadType": "DecompressOnLoad",
+        "compressionFormat": "PCM",
+        "forceToMono": true,
+        "normalize": false,
+        "preloadAudioData": true
+      }
+    },
+    {
+      "path": "Export/Audio/SFX_LootPickup.wav",
+      "bytes": 19448,
+      "sha256": "495b54a8f16cdfe498081a9cc8ba58f58b667b89fba8382c2afc4d5ed22ed594",
+      "assetId": "sfx.loot.pickup",
+      "displayName": "LootPickup",
+      "purpose": "coin clink feedback",
+      "sampleRate": 44100,
+      "channels": 1,
+      "format": "PCM16 WAV",
+      "durationSeconds": 0.22,
+      "peakDbFS": -8.0,
+      "rmsDbFS": -23.93,
+      "dc": -8.92e-05,
+      "clippedSamples": 0,
+      "originalSynthesized": true,
+      "loop": false,
+      "importHints": {
+        "loadType": "DecompressOnLoad",
+        "compressionFormat": "PCM",
+        "forceToMono": true,
+        "normalize": false,
+        "preloadAudioData": true
+      }
+    },
+    {
+      "path": "Export/Audio/SFX_BossTelegraph.wav",
+      "bytes": 77660,
+      "sha256": "6bd71bdb06e3431f0142602cd0930d66d886c2be7862b4990a706fc79a1c5ae4",
+      "assetId": "sfx.boss.telegraph",
+      "displayName": "BossTelegraph",
+      "purpose": "looming non-tonal rising warning",
+      "sampleRate": 44100,
+      "channels": 1,
+      "format": "PCM16 WAV",
+      "durationSeconds": 0.88,
+      "peakDbFS": -10.0,
+      "rmsDbFS": -25.23,
+      "dc": 1e-07,
+      "clippedSamples": 0,
+      "originalSynthesized": true,
+      "loop": false,
+      "importHints": {
+        "loadType": "DecompressOnLoad",
+        "compressionFormat": "PCM",
+        "forceToMono": true,
+        "normalize": false,
+        "preloadAudioData": true
+      }
+    },
+    {
+      "path": "Export/Audio/SFX_BossImpact.wav",
+      "bytes": 51200,
+      "sha256": "e8e95ac5b7768615a5738bd50db37badc7cde2e4f40f45d233cbfb3f01d880ea",
+      "assetId": "sfx.boss.impact",
+      "displayName": "BossImpact",
+      "purpose": "low heavy impact and gravel",
+      "sampleRate": 44100,
+      "channels": 1,
+      "format": "PCM16 WAV",
+      "durationSeconds": 0.58,
+      "peakDbFS": -4.0,
+      "rmsDbFS": -20.36,
+      "dc": -5.4e-05,
+      "clippedSamples": 0,
+      "originalSynthesized": true,
+      "loop": false,
+      "importHints": {
+        "loadType": "DecompressOnLoad",
+        "compressionFormat": "PCM",
+        "forceToMono": true,
+        "normalize": false,
+        "preloadAudioData": true
+      }
+    }
+  ]
+}
