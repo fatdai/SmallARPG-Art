@@ -1,0 +1,79 @@
+{
+  "blenderVersion": "4.3.2",
+  "verified": 3,
+  "models": [
+    {
+      "assetId": "eq.weapon.sentinel_spear01",
+      "triangles": 500,
+      "boundsXYZ": {
+        "min": [
+          -0.08500000089406967,
+          -0.4000000059604645,
+          -0.04599990323185921
+        ],
+        "max": [
+          0.08500000089406967,
+          0.949999988079071,
+          0.04600009694695473
+        ]
+      },
+      "rootIdentity": true,
+      "sourceGeometryExact": true,
+      "UVAndTexture": true,
+      "passed": true
+    },
+    {
+      "assetId": "eq.accessory.copper_amulet01",
+      "triangles": 1502,
+      "boundsXYZ": {
+        "min": [
+          -0.11110000312328339,
+          -0.09800000488758087,
+          0.003948609344661236
+        ],
+        "max": [
+          0.11110000312328339,
+          0.0937875360250473,
+          0.08399999141693115
+        ]
+      },
+      "rootIdentity": true,
+      "sourceGeometryExact": true,
+      "UVAndTexture": true,
+      "passed": true
+    },
+    {
+      "assetId": "eq.accessory.jade_charm01",
+      "triangles": 984,
+      "boundsXYZ": {
+        "min": [
+          -0.09215414524078369,
+          -0.10000000149011612,
+          0.006915647070854902
+        ],
+        "max": [
+          0.09139557927846909,
+          0.08715493232011795,
+          0.08329999446868896
+        ]
+      },
+      "rootIdentity": true,
+      "sourceGeometryExact": true,
+      "UVAndTexture": true,
+      "passed": true
+    }
+  ],
+  "mountTransformBlender": {
+    "referenceRig": "C1 Adventurer_Rig",
+    "bone": "Chest",
+    "rootAnchorXYZ": [
+      0,
+      1.4,
+      0.215
+    ],
+    "mountedPoseMotionMeters": 0.04999251074668414,
+    "restTransformRoundtrip": true,
+    "unityRuntimeTest": "pending"
+  },
+  "unityImport": "pending actual integration"
+}

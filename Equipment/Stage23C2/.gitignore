@@ -1,0 +1,5 @@
+*.log
+*.blend1
+*.blend2
+Preview/*_iso.png
+__pycache__/

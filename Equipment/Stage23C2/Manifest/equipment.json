@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "kitVersion": "C2-Equipment-1.0",
+  "unitMeters": 1,
+  "coordinate": "C1 verified Blender(x,+logicalZ,logicalY) -> Unity X,Y,Z, root identity, blade +Y",
+  "textureHashes": {
+    "Export/Textures/T_C2_EquipmentAtlas_BaseColor.png": "391434c991a77a0a0ee916139a89c9ce0e6302a7994da2f310d0f3806fd69cd5"
+  },
+  "assets": [
+    {
+      "assetId": "eq.weapon.sentinel_spear01",
+      "kind": "weapon",
+      "model": "Export/FBX/SM_C2_SentinelSpear.fbx",
+      "source": "Source/Blender/Stage23C2_Equipment.blend",
+      "triangleCount": 500,
+      "visualBoundsXYZ": {
+        "min": [
+          -0.08500000089406967,
+          -0.4000000059604645,
+          -0.04600000008940697
+        ],
+        "max": [
+          0.08500000089406967,
+          0.949999988079071,
+          0.04600000008940697
+        ]
+      },
+      "materials": [
+        {
+          "name": "MAT_C2_EquipmentAtlas",
+          "baseColor": "Export/Textures/T_C2_EquipmentAtlas_BaseColor.png"
+        }
+      ],
+      "sha256": "0b15fa8158b47ed87d8c420eefd64828e496e8b08ab1a62279499b0b27067301",
+      "socket": "WeaponSocket_R",
+      "gripPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "bladeAxisUnity": "+Y",
+      "gripExtentY": [
+        -0.14,
+        0.145
+      ],
+      "equipSlot": "weapon",
+      "forCharacter": "chr.enemy.undead01"
+    },
+    {
+      "assetId": "eq.accessory.copper_amulet01",
+      "kind": "accessory",
+      "model": "Export/FBX/SM_C2_CopperAmulet.fbx",
+      "source": "Source/Blender/Stage23C2_Equipment.blend",
+      "triangleCount": 1502,
+      "visualBoundsXYZ": {
+        "min": [
+          -0.11110000312328339,
+          -0.09799999743700027,
+          0.00394860003143549
+        ],
+        "max": [
+          0.11110000312328339,
+          0.0937875360250473,
+          0.08399999886751175
+        ]
+      },
+      "materials": [
+        {
+          "name": "MAT_C2_EquipmentAtlas",
+          "baseColor": "Export/Textures/T_C2_EquipmentAtlas_BaseColor.png"
+        }
+      ],
+      "sha256": "1f15fc92558d88c50060f8f438f1d1402f91f544797b4c85e2e5667a62504f83",
+      "socket": "Chest",
+      "mountRule": "derive local from character root/rest transform",
+      "mountAnchorRootXYZ": [
+        0,
+        1.4,
+        0.215
+      ],
+      "mountRotationRootQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "equipSlot": "accessory",
+      "forCharacter": "chr.player.adventurer01"
+    },
+    {
+      "assetId": "eq.accessory.jade_charm01",
+      "kind": "accessory",
+      "model": "Export/FBX/SM_C2_JadeCharm.fbx",
+      "source": "Source/Blender/Stage23C2_Equipment.blend",
+      "triangleCount": 984,
+      "visualBoundsXYZ": {
+        "min": [
+          -0.09215414524078369,
+          -0.09999999403953552,
+          0.00691563356667757
+        ],
+        "max": [
+          0.09139557927846909,
+          0.08715493232011795,
+          0.08330000191926956
+        ]
+      },
+      "materials": [
+        {
+          "name": "MAT_C2_EquipmentAtlas",
+          "baseColor": "Export/Textures/T_C2_EquipmentAtlas_BaseColor.png"
+        }
+      ],
+      "sha256": "e5f7defbc755fc024224c3b9592fb875cf3f4d5c885a08547c484822c90ee215",
+      "socket": "Chest",
+      "mountRule": "derive local from character root/rest transform",
+      "mountAnchorRootXYZ": [
+        0,
+        1.4,
+        0.215
+      ],
+      "mountRotationRootQuaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "equipSlot": "accessory",
+      "forCharacter": "chr.player.adventurer01"
+    }
+  ]
+}
