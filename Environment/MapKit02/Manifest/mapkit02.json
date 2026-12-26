@@ -1,0 +1,2022 @@
+{
+  "schemaVersion": 1,
+  "kitVersion": "1.0-candidate",
+  "unitMeters": 1,
+  "unityAxes": "v0.2 verified XZ,Y-up, source Blender(x,-z,y); export-copy reflected Blender Y and corrected winding",
+  "exportTopology": "explicit triangles",
+  "notes": "MapKit02 production candidates; independent Unity integration gate required. MapKit01 unchanged.",
+  "assets": [
+    {
+      "assetId": "env.mapkit02.floor.grass01",
+      "model": "Export/FBX/SM_M02_Ground_Grass_1x1.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Ground_Grass_1x1",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        1,
+        1
+      ],
+      "staticFootprint": [],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.5,
+          -0.12,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          0.0,
+          0.5
+        ],
+        "size": [
+          1.0,
+          0.12,
+          1.0
+        ]
+      },
+      "triangles": 12,
+      "parts": [
+        {
+          "name": "Ground",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 12,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png",
+        "Export/Textures/T_M02_Terrain_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png",
+        "MAT_M02_Terrain": "Export/Textures/T_M02_Terrain_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2",
+        "Export/Textures/T_M02_Terrain_BaseColor.png": "8c764d0c5f303fda5ad251b0bdd55eda72458084adb8ccf9c32f1c337f5b8146"
+      },
+      "sha256": "eecae6ceccecd2330f7920604c050572c2c0a57d246e97c438b5a54d0579a0c4",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "ground",
+      "connectorFamily": "terrain_1m",
+      "terrainCornerTypes": {
+        "northWest": "grass",
+        "northEast": "grass",
+        "southWest": "grass",
+        "southEast": "grass"
+      },
+      "connectorFaces": [
+        "-X",
+        "+X",
+        "-Z",
+        "+Z"
+      ]
+    },
+    {
+      "assetId": "env.mapkit02.floor.dirt01",
+      "model": "Export/FBX/SM_M02_Ground_Dirt_1x1.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Ground_Dirt_1x1",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        1,
+        1
+      ],
+      "staticFootprint": [],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.5,
+          -0.12,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          0.0,
+          0.5
+        ],
+        "size": [
+          1.0,
+          0.12,
+          1.0
+        ]
+      },
+      "triangles": 12,
+      "parts": [
+        {
+          "name": "Ground.001",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 12,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png",
+        "Export/Textures/T_M02_Terrain_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png",
+        "MAT_M02_Terrain": "Export/Textures/T_M02_Terrain_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2",
+        "Export/Textures/T_M02_Terrain_BaseColor.png": "8c764d0c5f303fda5ad251b0bdd55eda72458084adb8ccf9c32f1c337f5b8146"
+      },
+      "sha256": "a19c0a9446dd12c147b41a37bd9eda6643b1e650ddd108f1850dd6e65cedaec2",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "ground",
+      "connectorFamily": "terrain_1m",
+      "terrainCornerTypes": {
+        "northWest": "dirt",
+        "northEast": "dirt",
+        "southWest": "dirt",
+        "southEast": "dirt"
+      },
+      "connectorFaces": [
+        "-X",
+        "+X",
+        "-Z",
+        "+Z"
+      ]
+    },
+    {
+      "assetId": "env.mapkit02.floor.grassdirt_edge01",
+      "model": "Export/FBX/SM_M02_Ground_GrassDirt_Edge_1x1.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Ground_GrassDirt_Edge_1x1",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        1,
+        1
+      ],
+      "staticFootprint": [],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.5,
+          -0.12,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          0.0,
+          0.5
+        ],
+        "size": [
+          1.0,
+          0.12,
+          1.0
+        ]
+      },
+      "triangles": 12,
+      "parts": [
+        {
+          "name": "Ground.002",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 12,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png",
+        "Export/Textures/T_M02_Terrain_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png",
+        "MAT_M02_Terrain": "Export/Textures/T_M02_Terrain_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2",
+        "Export/Textures/T_M02_Terrain_BaseColor.png": "8c764d0c5f303fda5ad251b0bdd55eda72458084adb8ccf9c32f1c337f5b8146"
+      },
+      "sha256": "a5d17f4cb97eaf1ded0b40f1795c7e17dbaab89c4185ae652705f59d314195f7",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "ground",
+      "connectorFamily": "terrain_1m",
+      "terrainCornerTypes": {
+        "northWest": "grass",
+        "northEast": "grass",
+        "southWest": "dirt",
+        "southEast": "dirt"
+      },
+      "connectorFaces": [
+        "-X",
+        "+X",
+        "-Z",
+        "+Z"
+      ]
+    },
+    {
+      "assetId": "env.mapkit02.floor.grassdirt_outer01",
+      "model": "Export/FBX/SM_M02_Ground_GrassDirt_Outer_1x1.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Ground_GrassDirt_Outer_1x1",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        1,
+        1
+      ],
+      "staticFootprint": [],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.5,
+          -0.12,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          0.0,
+          0.5
+        ],
+        "size": [
+          1.0,
+          0.12,
+          1.0
+        ]
+      },
+      "triangles": 12,
+      "parts": [
+        {
+          "name": "Ground.003",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 12,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png",
+        "Export/Textures/T_M02_Terrain_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png",
+        "MAT_M02_Terrain": "Export/Textures/T_M02_Terrain_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2",
+        "Export/Textures/T_M02_Terrain_BaseColor.png": "8c764d0c5f303fda5ad251b0bdd55eda72458084adb8ccf9c32f1c337f5b8146"
+      },
+      "sha256": "3c9c17278714c56055a3736aaae3da54cc24cebe9a060f26ae0b3da10d950e2c",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "ground",
+      "connectorFamily": "terrain_1m",
+      "terrainCornerTypes": {
+        "northWest": "grass",
+        "northEast": "grass",
+        "southWest": "grass",
+        "southEast": "dirt"
+      },
+      "connectorFaces": [
+        "-X",
+        "+X",
+        "-Z",
+        "+Z"
+      ]
+    },
+    {
+      "assetId": "env.mapkit02.floor.grassdirt_inner01",
+      "model": "Export/FBX/SM_M02_Ground_GrassDirt_Inner_1x1.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Ground_GrassDirt_Inner_1x1",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        1,
+        1
+      ],
+      "staticFootprint": [],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.5,
+          -0.12,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          0.0,
+          0.5
+        ],
+        "size": [
+          1.0,
+          0.12,
+          1.0
+        ]
+      },
+      "triangles": 12,
+      "parts": [
+        {
+          "name": "Ground.004",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 12,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png",
+        "Export/Textures/T_M02_Terrain_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png",
+        "MAT_M02_Terrain": "Export/Textures/T_M02_Terrain_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2",
+        "Export/Textures/T_M02_Terrain_BaseColor.png": "8c764d0c5f303fda5ad251b0bdd55eda72458084adb8ccf9c32f1c337f5b8146"
+      },
+      "sha256": "e4f9cfb44d3b69975ffca007cf62b3250347174f59f5cdccd2d4d16cb25f7ff9",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "ground",
+      "connectorFamily": "terrain_1m",
+      "terrainCornerTypes": {
+        "northWest": "grass",
+        "northEast": "dirt",
+        "southWest": "dirt",
+        "southEast": "dirt"
+      },
+      "connectorFaces": [
+        "-X",
+        "+X",
+        "-Z",
+        "+Z"
+      ]
+    },
+    {
+      "assetId": "env.mapkit02.floor.stone_moss01",
+      "model": "Export/FBX/SM_M02_Ground_Stone_Moss_1x1.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Ground_Stone_Moss_1x1",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        1,
+        1
+      ],
+      "staticFootprint": [],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.5,
+          -0.12,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          0.0,
+          0.5
+        ],
+        "size": [
+          1.0,
+          0.12,
+          1.0
+        ]
+      },
+      "triangles": 12,
+      "parts": [
+        {
+          "name": "Ground.005",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 12,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png",
+        "Export/Textures/T_M02_Terrain_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png",
+        "MAT_M02_Terrain": "Export/Textures/T_M02_Terrain_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2",
+        "Export/Textures/T_M02_Terrain_BaseColor.png": "8c764d0c5f303fda5ad251b0bdd55eda72458084adb8ccf9c32f1c337f5b8146"
+      },
+      "sha256": "e4af63844e6720fa5568338cc8013765197019793179cf5e80e2cac4e2999920",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "ground",
+      "connectorFamily": "terrain_1m",
+      "terrainCornerTypes": {
+        "northWest": "stone",
+        "northEast": "stone",
+        "southWest": "stone",
+        "southEast": "stone"
+      },
+      "connectorFaces": [
+        "-X",
+        "+X",
+        "-Z",
+        "+Z"
+      ]
+    },
+    {
+      "assetId": "env.mapkit02.floor.stone_broken01",
+      "model": "Export/FBX/SM_M02_Ground_Stone_Broken_1x1.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Ground_Stone_Broken_1x1",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        1,
+        1
+      ],
+      "staticFootprint": [],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.5,
+          -0.12,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          0.0,
+          0.5
+        ],
+        "size": [
+          1.0,
+          0.12,
+          1.0
+        ]
+      },
+      "triangles": 12,
+      "parts": [
+        {
+          "name": "Ground.006",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 12,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png",
+        "Export/Textures/T_M02_Terrain_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png",
+        "MAT_M02_Terrain": "Export/Textures/T_M02_Terrain_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2",
+        "Export/Textures/T_M02_Terrain_BaseColor.png": "8c764d0c5f303fda5ad251b0bdd55eda72458084adb8ccf9c32f1c337f5b8146"
+      },
+      "sha256": "cf94914ee4c61166399976be5c3d3fd3ba75555fa6a6f45152af111886ea6f58",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "ground",
+      "connectorFamily": "terrain_1m",
+      "terrainCornerTypes": {
+        "northWest": "stone",
+        "northEast": "stone",
+        "southWest": "stone",
+        "southEast": "stone"
+      },
+      "connectorFaces": [
+        "-X",
+        "+X",
+        "-Z",
+        "+Z"
+      ]
+    },
+    {
+      "assetId": "env.mapkit02.floor.dirtstone_edge01",
+      "model": "Export/FBX/SM_M02_Ground_DirtStone_Edge_1x1.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Ground_DirtStone_Edge_1x1",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        1,
+        1
+      ],
+      "staticFootprint": [],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.5,
+          -0.12,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          0.0,
+          0.5
+        ],
+        "size": [
+          1.0,
+          0.12,
+          1.0
+        ]
+      },
+      "triangles": 12,
+      "parts": [
+        {
+          "name": "Ground.007",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 12,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png",
+        "Export/Textures/T_M02_Terrain_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png",
+        "MAT_M02_Terrain": "Export/Textures/T_M02_Terrain_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2",
+        "Export/Textures/T_M02_Terrain_BaseColor.png": "8c764d0c5f303fda5ad251b0bdd55eda72458084adb8ccf9c32f1c337f5b8146"
+      },
+      "sha256": "145db05c4d4a3e32b47c01d8525913165b045e2dfb0d4a983436ce641c145869",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "ground",
+      "connectorFamily": "terrain_1m",
+      "terrainCornerTypes": {
+        "northWest": "dirt",
+        "northEast": "dirt",
+        "southWest": "stone",
+        "southEast": "stone"
+      },
+      "connectorFaces": [
+        "-X",
+        "+X",
+        "-Z",
+        "+Z"
+      ]
+    },
+    {
+      "assetId": "env.mapkit02.wall.end01",
+      "model": "Export/FBX/SM_M02_Wall_End_1x1.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Wall_End_1x1",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        1,
+        1
+      ],
+      "staticFootprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.375
+        ],
+        "max": [
+          0.5,
+          1.3,
+          0.375
+        ],
+        "size": [
+          1.0,
+          1.3,
+          0.75
+        ]
+      },
+      "triangles": 464,
+      "parts": [
+        {
+          "name": "WallEnd",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 464,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2"
+      },
+      "sha256": "a4cf8cf97e25ce3fb1135dc986ce9e7d48b300a5ce28b124bd2caed666d7a507",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "structure",
+      "connectorFamily": "stone_wall_v01",
+      "connectorFaces": [
+        "-X"
+      ]
+    },
+    {
+      "assetId": "env.mapkit02.wall.broken01",
+      "model": "Export/FBX/SM_M02_Wall_Broken_2x1.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Wall_Broken_2x1",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        2,
+        1
+      ],
+      "staticFootprint": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.375
+        ],
+        "max": [
+          1.5,
+          1.3,
+          0.375
+        ],
+        "size": [
+          2.0,
+          1.3,
+          0.75
+        ]
+      },
+      "triangles": 632,
+      "parts": [
+        {
+          "name": "BrokenWall",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 632,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2"
+      },
+      "sha256": "7f87619d92001654ea05efb20dcc6468bc1353993158b34022b4b152a8870b20",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "structure",
+      "connectorFamily": "stone_wall_v01",
+      "connectorFaces": [
+        "-X",
+        "+X"
+      ]
+    },
+    {
+      "assetId": "env.mapkit02.fence.wood01",
+      "model": "Export/FBX/SM_M02_Fence_Wood_2x1.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Fence_Wood_2x1",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        2,
+        1
+      ],
+      "staticFootprint": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.1
+        ],
+        "max": [
+          1.5,
+          1.1,
+          0.1
+        ],
+        "size": [
+          2.0,
+          1.1,
+          0.2
+        ]
+      },
+      "triangles": 352,
+      "parts": [
+        {
+          "name": "Fence",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 352,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2"
+      },
+      "sha256": "97248b7e144e9eaa29ce06ffc0f9ed7d126f7ee325ba3ab75cee1cc5d4d75b33",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "structure",
+      "connectorFamily": "rail_fence_v02",
+      "connectorFaces": [
+        "-X",
+        "+X"
+      ]
+    },
+    {
+      "assetId": "env.mapkit02.fence.corner01",
+      "model": "Export/FBX/SM_M02_Fence_Corner_L_2x2.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Fence_Corner_L_2x2",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        2,
+        2
+      ],
+      "staticFootprint": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.1
+        ],
+        "max": [
+          1.5,
+          1.1,
+          1.5
+        ],
+        "size": [
+          2.0,
+          1.1,
+          1.6
+        ]
+      },
+      "triangles": 704,
+      "parts": [
+        {
+          "name": "FenceCorner",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 704,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2"
+      },
+      "sha256": "bac30d59bc8d4a240806715ea7b581f8130e5e84b0e156887ea95dd838869e66",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "structure",
+      "connectorFamily": "rail_fence_v02",
+      "connectorFaces": [
+        "+X",
+        "+Z"
+      ]
+    },
+    {
+      "assetId": "env.mapkit02.palisade.wood01",
+      "model": "Export/FBX/SM_M02_Palisade_2x1.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Palisade_2x1",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        2,
+        1
+      ],
+      "staticFootprint": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.111191
+        ],
+        "max": [
+          1.5,
+          1.426746,
+          0.125
+        ],
+        "size": [
+          2.0,
+          1.426746,
+          0.236191
+        ]
+      },
+      "triangles": 556,
+      "parts": [
+        {
+          "name": "Palisade",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 556,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2"
+      },
+      "sha256": "2f90c0c83438cafa2adc9999c1fa0b6d0ff5445775f2f89abf2ac6b36bd4ac85",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "structure",
+      "connectorFamily": "palisade_v02",
+      "connectorFaces": [
+        "-X",
+        "+X"
+      ]
+    },
+    {
+      "assetId": "env.mapkit02.gate.arch01",
+      "model": "Export/FBX/SM_M02_Gate_Arch_3x1.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Gate_Arch_3x1",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        3,
+        1
+      ],
+      "staticFootprint": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "dynamicFootprint": [
+        [
+          1,
+          0
+        ]
+      ],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.5,
+          0.0,
+          -0.375
+        ],
+        "max": [
+          2.5,
+          2.71,
+          0.382
+        ],
+        "size": [
+          3.0,
+          2.71,
+          0.757
+        ]
+      },
+      "triangles": 1368,
+      "parts": [
+        {
+          "name": "Frame",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 888,
+          "uvLayers": 1
+        },
+        {
+          "name": "DoorLeaf_L",
+          "pivotXYZ": [
+            0.5,
+            0.0,
+            -0.0
+          ],
+          "triangles": 240,
+          "uvLayers": 1
+        },
+        {
+          "name": "DoorLeaf_R",
+          "pivotXYZ": [
+            1.5,
+            0.0,
+            -0.0
+          ],
+          "triangles": 240,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2"
+      },
+      "sha256": "5adb209f7221c4fe90c8b04df9dd9983020a89cb78ca61f370b59e302177d805",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "structure",
+      "connectorFamily": "stone_wall_v01",
+      "connectorFaces": [
+        "-X",
+        "+X"
+      ],
+      "minimumPassageHeightMeters": 2.16
+    },
+    {
+      "assetId": "env.mapkit02.camp.tent01",
+      "model": "Export/FBX/SM_M02_Camp_Tent_2x2.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Camp_Tent_2x2",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        2,
+        2
+      ],
+      "staticFootprint": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.45,
+          0.0,
+          -0.45
+        ],
+        "max": [
+          1.45,
+          1.695,
+          1.45
+        ],
+        "size": [
+          1.9,
+          1.695,
+          1.9
+        ]
+      },
+      "triangles": 212,
+      "parts": [
+        {
+          "name": "Tent",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 212,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2"
+      },
+      "sha256": "8dc67f4c61176aa464eaec9c39468df5305b7868d5911492140fc0252ca0f387",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "structure",
+      "connectorFamily": null
+    },
+    {
+      "assetId": "env.mapkit02.camp.crate01",
+      "model": "Export/FBX/SM_M02_Camp_Crate_1x1.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Camp_Crate_1x1",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        1,
+        1
+      ],
+      "staticFootprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.39,
+          0.0,
+          -0.39
+        ],
+        "max": [
+          0.39,
+          0.73,
+          0.39
+        ],
+        "size": [
+          0.78,
+          0.73,
+          0.78
+        ]
+      },
+      "triangles": 616,
+      "parts": [
+        {
+          "name": "Crate",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 616,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2"
+      },
+      "sha256": "59e78474a88f0737baa59547e350e5ea21d1731d2bf25ffab7b8bc97e0d75402",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "structure",
+      "connectorFamily": null
+    },
+    {
+      "assetId": "env.mapkit02.camp.fire01",
+      "model": "Export/FBX/SM_M02_Camp_Fire_1x1.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Camp_Fire_1x1",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        1,
+        1
+      ],
+      "staticFootprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.427435,
+          0.0,
+          -0.425011
+        ],
+        "max": [
+          0.427892,
+          0.579606,
+          0.414623
+        ],
+        "size": [
+          0.855327,
+          0.579606,
+          0.839634
+        ]
+      },
+      "triangles": 748,
+      "parts": [
+        {
+          "name": "FirePit",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 616,
+          "uvLayers": 1
+        },
+        {
+          "name": "Flame",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 132,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2"
+      },
+      "sha256": "a9a3917ca47e1d590078cdf9e6a0522f82802627dae27f211e2f262d7eb8f177",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "structure",
+      "connectorFamily": null
+    },
+    {
+      "assetId": "env.mapkit02.tree.pine02",
+      "model": "Export/FBX/SM_M02_Tree_Pine02.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Tree_Pine02",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        1,
+        1
+      ],
+      "staticFootprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -1.321263,
+          0.0,
+          -1.335894
+        ],
+        "max": [
+          1.390908,
+          4.311541,
+          1.398805
+        ],
+        "size": [
+          2.712171,
+          4.311541,
+          2.734699
+        ]
+      },
+      "triangles": 820,
+      "parts": [
+        {
+          "name": "Trunk",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 116,
+          "uvLayers": 1
+        },
+        {
+          "name": "Canopy",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 704,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2"
+      },
+      "sha256": "eeba187762af3480ac35ad2df7b29c23165463c41e00b5f0c41604febbe78ea5",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "structure",
+      "connectorFamily": null,
+      "canopyMinimumHeightMeters": 1.930588
+    },
+    {
+      "assetId": "env.mapkit02.rock.moss02",
+      "model": "Export/FBX/SM_M02_Rock_Moss02.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Rock_Moss02",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        2,
+        1
+      ],
+      "staticFootprint": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.386224,
+          0.0,
+          -0.370783
+        ],
+        "max": [
+          1.335465,
+          0.943686,
+          0.364507
+        ],
+        "size": [
+          1.721689,
+          0.943686,
+          0.73529
+        ]
+      },
+      "triangles": 204,
+      "parts": [
+        {
+          "name": "Rock",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 204,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2"
+      },
+      "sha256": "43bc5e0a8f0455a9af09914710d731a7961343de080c8ac47a99d35b8ae6744a",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "structure",
+      "connectorFamily": null
+    },
+    {
+      "assetId": "env.mapkit02.vegetation.bush01",
+      "model": "Export/FBX/SM_M02_Vegetation_Bush01.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Vegetation_Bush01",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        1,
+        1
+      ],
+      "staticFootprint": [],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.38831,
+          0.0,
+          -0.321525
+        ],
+        "max": [
+          0.376547,
+          0.565003,
+          0.38967
+        ],
+        "size": [
+          0.764857,
+          0.565003,
+          0.711195
+        ]
+      },
+      "triangles": 240,
+      "parts": [
+        {
+          "name": "Bush",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 240,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2"
+      },
+      "sha256": "22a79224ecd0f7a447fe46c68aa44fd1d3d7cf236f5f3cd45fc749eda99f0ab2",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "decoration",
+      "connectorFamily": null
+    },
+    {
+      "assetId": "env.mapkit02.vegetation.grass01",
+      "model": "Export/FBX/SM_M02_Vegetation_Grass01.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Vegetation_Grass01",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        1,
+        1
+      ],
+      "staticFootprint": [],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.28824,
+          0.0,
+          -0.26382
+        ],
+        "max": [
+          0.298431,
+          0.336267,
+          0.362334
+        ],
+        "size": [
+          0.586671,
+          0.336267,
+          0.626154
+        ]
+      },
+      "triangles": 56,
+      "parts": [
+        {
+          "name": "Grass",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 56,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2"
+      },
+      "sha256": "df716113257ed6f34bd032670cc14630e9e2c7dc6d00c496391c71823c9d23ca",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "decoration",
+      "connectorFamily": null
+    },
+    {
+      "assetId": "env.mapkit02.prop.brazier01",
+      "model": "Export/FBX/SM_M02_Prop_Brazier01.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Prop_Brazier01",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        1,
+        1
+      ],
+      "staticFootprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.338775,
+          0.0,
+          -0.370763
+        ],
+        "max": [
+          0.393775,
+          1.565757,
+          0.38362
+        ],
+        "size": [
+          0.73255,
+          1.565757,
+          0.754383
+        ]
+      },
+      "triangles": 284,
+      "parts": [
+        {
+          "name": "Brazier",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 224,
+          "uvLayers": 1
+        },
+        {
+          "name": "Flame.001",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 60,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2"
+      },
+      "sha256": "9625fc782125e2e86f42ebb7bf862e2590d91e5502bf985d6175c35713fb058c",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "structure",
+      "connectorFamily": null
+    },
+    {
+      "assetId": "env.mapkit02.prop.chest01",
+      "model": "Export/FBX/SM_M02_Prop_Chest01.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Prop_Chest01",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        1,
+        1
+      ],
+      "staticFootprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.39,
+          0.0,
+          -0.326
+        ],
+        "max": [
+          0.39,
+          0.66,
+          0.332
+        ],
+        "size": [
+          0.78,
+          0.66,
+          0.658
+        ]
+      },
+      "triangles": 484,
+      "parts": [
+        {
+          "name": "ChestBase",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 352,
+          "uvLayers": 1
+        },
+        {
+          "name": "Lid",
+          "pivotXYZ": [
+            0.0,
+            0.48,
+            -0.29
+          ],
+          "triangles": 132,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2"
+      },
+      "sha256": "2fe8c0812ae6d3a37ee6e4f31d934eb7ab6f70f9adff80590b1d35d117360f58",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "structure",
+      "connectorFamily": null
+    },
+    {
+      "assetId": "env.mapkit02.prop.pillar01",
+      "model": "Export/FBX/SM_M02_Prop_Pillar01.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Prop_Pillar01",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        1,
+        1
+      ],
+      "staticFootprint": [
+        [
+          0,
+          0
+        ]
+      ],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.46,
+          0.0,
+          -0.46
+        ],
+        "max": [
+          0.46,
+          2.29,
+          0.46
+        ],
+        "size": [
+          0.92,
+          2.29,
+          0.92
+        ]
+      },
+      "triangles": 440,
+      "parts": [
+        {
+          "name": "Pillar",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 440,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2"
+      },
+      "sha256": "4c654d7c825a2808282d7d6c725c0f30a9e1d3bf640561fe626b9833f590d8ee",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "structure",
+      "connectorFamily": null
+    },
+    {
+      "assetId": "env.mapkit02.prop.altar01",
+      "model": "Export/FBX/SM_M02_Prop_Altar02.fbx",
+      "source": "Source/Blender/MapKit02.blend",
+      "sourceScene": "SM_M02_Prop_Altar02",
+      "anchor": "center_of_first_cell",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "allowedYawDegrees": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "moduleExtentXZ": [
+        2,
+        2
+      ],
+      "staticFootprint": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "dynamicFootprint": [],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.47,
+          0.0,
+          -0.47
+        ],
+        "max": [
+          1.47,
+          0.735597,
+          1.47
+        ],
+        "size": [
+          1.94,
+          0.735597,
+          1.94
+        ]
+      },
+      "triangles": 416,
+      "parts": [
+        {
+          "name": "Altar",
+          "pivotXYZ": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "triangles": 416,
+          "uvLayers": 1
+        }
+      ],
+      "textures": [
+        "Export/Textures/T_M02_Atlas_BaseColor.png"
+      ],
+      "materialBindings": {
+        "MAT_M02_Atlas": "Export/Textures/T_M02_Atlas_BaseColor.png"
+      },
+      "textureHashes": {
+        "Export/Textures/T_M02_Atlas_BaseColor.png": "7593b66866cb7990daf81d8c343a6c37a86bc40e48aeb0dd2675c44f304292a2"
+      },
+      "sha256": "362f09b080a1c2389f8e9151f03d4b7b47444b0a7e19912a49eebc22ceb0ceeb",
+      "provenance": "Original deterministic Blender geometry/UV/texture",
+      "placementLayer": "structure",
+      "connectorFamily": null
+    }
+  ]
+}

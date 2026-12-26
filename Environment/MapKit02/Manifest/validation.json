@@ -1,0 +1,512 @@
+{
+  "blenderVersion": "4.3.2",
+  "verified": 25,
+  "checks": [
+    "FBX actual reimport, exact source coordinates/pivots, explicit triangle count and signed volumes",
+    "UV/material textures load; signed local bounds; 4 rotations occupied cells",
+    "L corner concavity; arch independent hinges + center clear; canopy overhead >=1.9m"
+  ],
+  "unityImport": "pending real Unity CI",
+  "models": [
+    {
+      "assetId": "env.mapkit02.floor.grass01",
+      "triangles": 12,
+      "passed": true,
+      "meshParts": 1,
+      "boundsXYZ": {
+        "min": [
+          -0.5,
+          -0.12000007927417755,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          8.146033536604591e-08,
+          0.5
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.floor.dirt01",
+      "triangles": 12,
+      "passed": true,
+      "meshParts": 1,
+      "boundsXYZ": {
+        "min": [
+          -0.5,
+          -0.12000007927417755,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          8.146033536604591e-08,
+          0.5
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.floor.grassdirt_edge01",
+      "triangles": 12,
+      "passed": true,
+      "meshParts": 1,
+      "boundsXYZ": {
+        "min": [
+          -0.5,
+          -0.12000007927417755,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          8.146033536604591e-08,
+          0.5
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.floor.grassdirt_outer01",
+      "triangles": 12,
+      "passed": true,
+      "meshParts": 1,
+      "boundsXYZ": {
+        "min": [
+          -0.5,
+          -0.12000007927417755,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          8.146033536604591e-08,
+          0.5
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.floor.grassdirt_inner01",
+      "triangles": 12,
+      "passed": true,
+      "meshParts": 1,
+      "boundsXYZ": {
+        "min": [
+          -0.5,
+          -0.12000007927417755,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          8.146033536604591e-08,
+          0.5
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.floor.stone_moss01",
+      "triangles": 12,
+      "passed": true,
+      "meshParts": 1,
+      "boundsXYZ": {
+        "min": [
+          -0.5,
+          -0.12000007927417755,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          8.146033536604591e-08,
+          0.5
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.floor.stone_broken01",
+      "triangles": 12,
+      "passed": true,
+      "meshParts": 1,
+      "boundsXYZ": {
+        "min": [
+          -0.5,
+          -0.12000007927417755,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          8.146033536604591e-08,
+          0.5
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.floor.dirtstone_edge01",
+      "triangles": 12,
+      "passed": true,
+      "meshParts": 1,
+      "boundsXYZ": {
+        "min": [
+          -0.5,
+          -0.12000007927417755,
+          -0.5
+        ],
+        "max": [
+          0.5,
+          8.146033536604591e-08,
+          0.5
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.wall.end01",
+      "triangles": 464,
+      "passed": true,
+      "meshParts": 1,
+      "boundsXYZ": {
+        "min": [
+          -0.5,
+          -5.637055622287335e-08,
+          -0.3749998211860657
+        ],
+        "max": [
+          0.5,
+          1.2999999523162842,
+          0.3750002086162567
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.wall.broken01",
+      "triangles": 632,
+      "passed": true,
+      "meshParts": 1,
+      "boundsXYZ": {
+        "min": [
+          -0.5,
+          -5.637055622287335e-08,
+          -0.3749998211860657
+        ],
+        "max": [
+          1.5,
+          1.2999999523162842,
+          0.3750002086162567
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.fence.wood01",
+      "triangles": 352,
+      "passed": true,
+      "meshParts": 1,
+      "boundsXYZ": {
+        "min": [
+          -0.5,
+          -1.0101081748814522e-08,
+          -0.09999983012676239
+        ],
+        "max": [
+          1.5,
+          1.100000023841858,
+          0.10000018030405045
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.fence.corner01",
+      "triangles": 704,
+      "passed": true,
+      "meshParts": 1,
+      "boundsXYZ": {
+        "min": [
+          -0.5,
+          -2.3737541710033838e-07,
+          -0.09999983012676239
+        ],
+        "max": [
+          1.5,
+          1.100000023841858,
+          1.5000001192092896
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.palisade.wood01",
+      "triangles": 556,
+      "passed": true,
+      "meshParts": 1,
+      "boundsXYZ": {
+        "min": [
+          -0.5,
+          -1.8400919898908796e-08,
+          -0.11119066923856735
+        ],
+        "max": [
+          1.5,
+          1.4267464876174927,
+          0.12500014901161194
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.gate.arch01",
+      "triangles": 1368,
+      "passed": true,
+      "meshParts": 3,
+      "boundsXYZ": {
+        "min": [
+          -0.5,
+          -5.6696396910638214e-08,
+          -0.3749998211860657
+        ],
+        "max": [
+          2.5,
+          2.7100000381469727,
+          0.3820003271102905
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.camp.tent01",
+      "triangles": 212,
+      "passed": true,
+      "meshParts": 1,
+      "boundsXYZ": {
+        "min": [
+          -0.44999998807907104,
+          -2.3542035876289447e-07,
+          -0.44999998807907104
+        ],
+        "max": [
+          1.4500000476837158,
+          1.6950000524520874,
+          1.450000286102295
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.camp.crate01",
+      "triangles": 616,
+      "passed": true,
+      "meshParts": 1,
+      "boundsXYZ": {
+        "min": [
+          -0.38999998569488525,
+          -5.457842533473922e-08,
+          -0.3899998664855957
+        ],
+        "max": [
+          0.38999998569488525,
+          0.7300000786781311,
+          0.3900001049041748
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.camp.fire01",
+      "triangles": 748,
+      "passed": true,
+      "meshParts": 2,
+      "boundsXYZ": {
+        "min": [
+          -0.42743492126464844,
+          -6.595625734462374e-08,
+          -0.42501118779182434
+        ],
+        "max": [
+          0.42789244651794434,
+          0.5796056985855103,
+          0.4146226942539215
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.tree.pine02",
+      "triangles": 820,
+      "passed": true,
+      "meshParts": 2,
+      "boundsXYZ": {
+        "min": [
+          -1.3212629556655884,
+          -5.875602937521762e-08,
+          -1.335893154144287
+        ],
+        "max": [
+          1.3909075260162354,
+          4.311540603637695,
+          1.3988057374954224
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.rock.moss02",
+      "triangles": 204,
+      "passed": true,
+      "meshParts": 1,
+      "boundsXYZ": {
+        "min": [
+          -0.3862238824367523,
+          -5.5999624493097144e-08,
+          -0.37078332901000977
+        ],
+        "max": [
+          1.335465431213379,
+          0.9436860084533691,
+          0.3645072281360626
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.vegetation.bush01",
+      "triangles": 240,
+      "passed": true,
+      "meshParts": 1,
+      "boundsXYZ": {
+        "min": [
+          -0.3883098363876343,
+          -4.456243374306723e-08,
+          -0.3215247392654419
+        ],
+        "max": [
+          0.3765465319156647,
+          0.5650027394294739,
+          0.3896697163581848
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.vegetation.grass01",
+      "triangles": 56,
+      "passed": true,
+      "meshParts": 1,
+      "boundsXYZ": {
+        "min": [
+          -0.28823983669281006,
+          -3.816493787667241e-08,
+          -0.26382046937942505
+        ],
+        "max": [
+          0.29843080043792725,
+          0.33626681566238403,
+          0.36233416199684143
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.prop.brazier01",
+      "triangles": 284,
+      "passed": true,
+      "meshParts": 2,
+      "boundsXYZ": {
+        "min": [
+          -0.3387746214866638,
+          -4.816721599354423e-08,
+          -0.37076321244239807
+        ],
+        "max": [
+          0.39377498626708984,
+          1.5657570362091064,
+          0.38362008333206177
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.prop.chest01",
+      "triangles": 484,
+      "passed": true,
+      "meshParts": 2,
+      "boundsXYZ": {
+        "min": [
+          -0.38999998569488525,
+          -4.3173976393973135e-08,
+          -0.32600000500679016
+        ],
+        "max": [
+          0.38999998569488525,
+          0.6600000858306885,
+          0.3320000469684601
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.prop.pillar01",
+      "triangles": 440,
+      "passed": true,
+      "meshParts": 1,
+      "boundsXYZ": {
+        "min": [
+          -0.46000000834465027,
+          -6.924128825858133e-08,
+          -0.46000000834465027
+        ],
+        "max": [
+          0.46000000834465027,
+          2.2899999618530273,
+          0.46000003814697266
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    },
+    {
+      "assetId": "env.mapkit02.prop.altar01",
+      "triangles": 416,
+      "passed": true,
+      "meshParts": 1,
+      "boundsXYZ": {
+        "min": [
+          -0.4699999988079071,
+          -2.3256926340309292e-07,
+          -0.4699999988079071
+        ],
+        "max": [
+          1.4700000286102295,
+          0.7355973720550537,
+          1.4700000286102295
+        ]
+      },
+      "explicitTriangles": true,
+      "coordinatesAndSignedVolumeMatch": true
+    }
+  ]
+}

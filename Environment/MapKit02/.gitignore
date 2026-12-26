@@ -1,0 +1,6 @@
+*.blend1
+*.blend2
+*.log
+__pycache__/
+Preview/*_iso.png
+Preview/Assembly.png
