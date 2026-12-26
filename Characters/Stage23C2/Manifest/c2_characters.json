@@ -1,0 +1,721 @@
+{
+  "schemaVersion": 1,
+  "kitVersion": "C2-0.1",
+  "unitMeters": 1,
+  "coordinate": "Same proven C1 export: source Blender +Y front Z-up, FBX -Z forward/Y-up; Unity +Z front Y-up intended",
+  "rootMotion": false,
+  "textureHashes": {
+    "Export/Textures/T_C2_CharacterAtlas_BaseColor.png": "3f971407f43fe7ee7aad083679b4d8fd766c21aeb1a63d1660e465ff964c5164"
+  },
+  "assets": [
+    {
+      "assetId": "chr.enemy.undead01",
+      "kind": "character",
+      "model": "Export/FBX/Characters/SK_C2_Undead.fbx",
+      "source": "Source/Blender/Stage23_C2.blend",
+      "rootBone": "Root",
+      "avatarType": "Generic",
+      "frontAxisUnity": "+Z",
+      "heightMeters": 1.85,
+      "triangleCount": 2620,
+      "visualBoundsXYZ": {
+        "min": [
+          -0.7904608845710754,
+          0.0,
+          -0.11637096852064133
+        ],
+        "max": [
+          0.7904608845710754,
+          1.850000023841858,
+          0.17800892889499664
+        ]
+      },
+      "parts": [
+        {
+          "name": "Undead_BodySkin",
+          "triangles": 2052
+        },
+        {
+          "name": "Undead_RaggedCloth",
+          "triangles": 300
+        },
+        {
+          "name": "Undead_Armor",
+          "triangles": 268
+        }
+      ],
+      "rigRoot": "Undead_Rig",
+      "boneNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Chest",
+        "Neck",
+        "Head",
+        "HeadSocket",
+        "LeftShoulder",
+        "LeftUpperArm",
+        "LeftLowerArm",
+        "LeftHand",
+        "RightShoulder",
+        "RightUpperArm",
+        "RightLowerArm",
+        "RightHand",
+        "WeaponSocket_R",
+        "BackSocket",
+        "LeftUpperLeg",
+        "LeftLowerLeg",
+        "LeftFoot",
+        "LeftToes",
+        "RightUpperLeg",
+        "RightLowerLeg",
+        "RightFoot",
+        "RightToes"
+      ],
+      "sockets": [
+        {
+          "name": "WeaponSocket_R",
+          "parent": "RightHand",
+          "bladeAxis": "socket +Y, Unity local blade +Y",
+          "gripPivot": "center"
+        },
+        {
+          "name": "HeadSocket",
+          "parent": "Head"
+        },
+        {
+          "name": "BackSocket",
+          "parent": "Chest"
+        }
+      ],
+      "materials": [
+        {
+          "name": "MAT_C2_CharacterAtlas",
+          "baseColor": "Export/Textures/T_C2_CharacterAtlas_BaseColor.png"
+        }
+      ],
+      "clips": [
+        {
+          "name": "Idle",
+          "take": "Scene",
+          "sourceAction": "Undead_Idle",
+          "path": "Export/FBX/Animations/Undead/AN_C2_Undead_Idle.fbx",
+          "duration": 2.0,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 61,
+          "containsBindPoseSkin": true,
+          "loop": true,
+          "rootMotion": false,
+          "impactHintSeconds": null,
+          "sha256": "10575a2639defa958792139fa65761de8fab764c5f7e8b719e7e17fe88733196"
+        },
+        {
+          "name": "Move",
+          "take": "Scene",
+          "sourceAction": "Undead_Move",
+          "path": "Export/FBX/Animations/Undead/AN_C2_Undead_Move.fbx",
+          "duration": 0.9,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 28,
+          "containsBindPoseSkin": true,
+          "loop": true,
+          "rootMotion": false,
+          "impactHintSeconds": null,
+          "sha256": "87c39d93a0c3d1c336177af255e8171b3230b7f63c3587dacd82926c9e32c31a"
+        },
+        {
+          "name": "Attack",
+          "take": "Scene",
+          "sourceAction": "Undead_Attack",
+          "path": "Export/FBX/Animations/Undead/AN_C2_Undead_Attack.fbx",
+          "duration": 0.9,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 28,
+          "containsBindPoseSkin": true,
+          "loop": false,
+          "rootMotion": false,
+          "impactHintSeconds": 0.36,
+          "sha256": "15febbb422aee6be8893704a4c9aebcdd4d06f521816cce3c1aca29adf03a5dc"
+        },
+        {
+          "name": "Hit",
+          "take": "Scene",
+          "sourceAction": "Undead_Hit",
+          "path": "Export/FBX/Animations/Undead/AN_C2_Undead_Hit.fbx",
+          "duration": 0.3333333333333333,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 11,
+          "containsBindPoseSkin": true,
+          "loop": false,
+          "rootMotion": false,
+          "impactHintSeconds": null,
+          "sha256": "41d73c1be04b4b785ea2001996ecead933dfb466280a46c16629d057d78b1678"
+        },
+        {
+          "name": "Death",
+          "take": "Scene",
+          "sourceAction": "Undead_Death",
+          "path": "Export/FBX/Animations/Undead/AN_C2_Undead_Death.fbx",
+          "duration": 1.1,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 34,
+          "containsBindPoseSkin": true,
+          "loop": false,
+          "rootMotion": false,
+          "impactHintSeconds": null,
+          "sha256": "9dc6d7e67b256741581be39f8db6296714ecfb90066d0f9fca42f226c34284f0"
+        }
+      ],
+      "sha256": "a3e31e0a990f02f024ecb7bd5ef1bfb355daf86f45336de630d2ceb9535fae4e",
+      "weaponAssetId": "eq.weapon.sentinel_spear01",
+      "presentationProfile": "undead"
+    },
+    {
+      "assetId": "chr.enemy.stone_guardian01",
+      "kind": "character",
+      "model": "Export/FBX/Characters/SK_C2_Guardian.fbx",
+      "source": "Source/Blender/Stage23_C2.blend",
+      "rootBone": "Root",
+      "avatarType": "Generic",
+      "frontAxisUnity": "+Z",
+      "heightMeters": 2.05,
+      "triangleCount": 3480,
+      "visualBoundsXYZ": {
+        "min": [
+          -1.1353070735931396,
+          0.0,
+          -0.22665846347808838
+        ],
+        "max": [
+          1.1353070735931396,
+          2.049999952316284,
+          0.28407859802246094
+        ]
+      },
+      "parts": [
+        {
+          "name": "Guardian_BodySkin",
+          "triangles": 824
+        },
+        {
+          "name": "Guardian_StoneArmor",
+          "triangles": 2504
+        },
+        {
+          "name": "Guardian_Runes",
+          "triangles": 152
+        }
+      ],
+      "rigRoot": "Guardian_Rig",
+      "boneNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Chest",
+        "Neck",
+        "Head",
+        "HeadSocket",
+        "LeftShoulder",
+        "LeftUpperArm",
+        "LeftLowerArm",
+        "LeftHand",
+        "RightShoulder",
+        "RightUpperArm",
+        "RightLowerArm",
+        "RightHand",
+        "WeaponSocket_R",
+        "BackSocket",
+        "LeftUpperLeg",
+        "LeftLowerLeg",
+        "LeftFoot",
+        "LeftToes",
+        "RightUpperLeg",
+        "RightLowerLeg",
+        "RightFoot",
+        "RightToes"
+      ],
+      "sockets": [
+        {
+          "name": "WeaponSocket_R",
+          "parent": "RightHand",
+          "bladeAxis": "socket +Y, Unity local blade +Y",
+          "gripPivot": "center"
+        },
+        {
+          "name": "HeadSocket",
+          "parent": "Head"
+        },
+        {
+          "name": "BackSocket",
+          "parent": "Chest"
+        }
+      ],
+      "materials": [
+        {
+          "name": "MAT_C2_CharacterAtlas",
+          "baseColor": "Export/Textures/T_C2_CharacterAtlas_BaseColor.png"
+        }
+      ],
+      "clips": [
+        {
+          "name": "Idle",
+          "take": "Scene",
+          "sourceAction": "Guardian_Idle",
+          "path": "Export/FBX/Animations/Guardian/AN_C2_Guardian_Idle.fbx",
+          "duration": 2.0,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 61,
+          "containsBindPoseSkin": true,
+          "loop": true,
+          "rootMotion": false,
+          "impactHintSeconds": null,
+          "sha256": "19592c0be6e2630d4eccc8fe8947b0e323e74a0feb26884532055c1fc40e8528"
+        },
+        {
+          "name": "Move",
+          "take": "Scene",
+          "sourceAction": "Guardian_Move",
+          "path": "Export/FBX/Animations/Guardian/AN_C2_Guardian_Move.fbx",
+          "duration": 1.0,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 31,
+          "containsBindPoseSkin": true,
+          "loop": true,
+          "rootMotion": false,
+          "impactHintSeconds": null,
+          "sha256": "6f4f3e6a43564b7cab20a29de128c61cae4ea256ca1ce8f533be8e0edcd058a0"
+        },
+        {
+          "name": "Attack",
+          "take": "Scene",
+          "sourceAction": "Guardian_Attack",
+          "path": "Export/FBX/Animations/Guardian/AN_C2_Guardian_Attack.fbx",
+          "duration": 1.1,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 34,
+          "containsBindPoseSkin": true,
+          "loop": false,
+          "rootMotion": false,
+          "impactHintSeconds": 0.44,
+          "sha256": "de3ba9c76c5d4d5b60091fb657de1fa0a42b4e2fc23a56dd1080757a61987325"
+        },
+        {
+          "name": "Hit",
+          "take": "Scene",
+          "sourceAction": "Guardian_Hit",
+          "path": "Export/FBX/Animations/Guardian/AN_C2_Guardian_Hit.fbx",
+          "duration": 0.4,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 13,
+          "containsBindPoseSkin": true,
+          "loop": false,
+          "rootMotion": false,
+          "impactHintSeconds": null,
+          "sha256": "e9d9f9007da3142dcc1a9f527d94c9320c9607d9a18504ea8d2e8d5ff74d1d7f"
+        },
+        {
+          "name": "Death",
+          "take": "Scene",
+          "sourceAction": "Guardian_Death",
+          "path": "Export/FBX/Animations/Guardian/AN_C2_Guardian_Death.fbx",
+          "duration": 1.3333333333333333,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 41,
+          "containsBindPoseSkin": true,
+          "loop": false,
+          "rootMotion": false,
+          "impactHintSeconds": null,
+          "sha256": "43341f118c34d376a3b6c80c81278baff8e41b1c1bc8c393fe0274dadbe20bfa"
+        }
+      ],
+      "sha256": "80bef96f44ddcf30e811724044e462ddd87b200b6104c99b3d7700edcd4a6f5e",
+      "weaponAssetId": null,
+      "presentationProfile": "guardian"
+    },
+    {
+      "assetId": "chr.boss.stone_guardian_elite01",
+      "kind": "character",
+      "model": "Export/FBX/Characters/SK_C2_Boss.fbx",
+      "source": "Source/Blender/Stage23_C2.blend",
+      "rootBone": "Root",
+      "avatarType": "Generic",
+      "frontAxisUnity": "+Z",
+      "heightMeters": 2.5,
+      "triangleCount": 4020,
+      "visualBoundsXYZ": {
+        "min": [
+          -1.2981421947479248,
+          0.0,
+          -0.25916770100593567
+        ],
+        "max": [
+          1.2981421947479248,
+          2.5,
+          0.33058279752731323
+        ]
+      },
+      "parts": [
+        {
+          "name": "Boss_BodySkin",
+          "triangles": 824
+        },
+        {
+          "name": "Boss_StoneArmor",
+          "triangles": 2952
+        },
+        {
+          "name": "Boss_Runes",
+          "triangles": 152
+        },
+        {
+          "name": "Boss_PhaseRunes",
+          "triangles": 92
+        }
+      ],
+      "rigRoot": "Boss_Rig",
+      "boneNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Chest",
+        "Neck",
+        "Head",
+        "HeadSocket",
+        "LeftShoulder",
+        "LeftUpperArm",
+        "LeftLowerArm",
+        "LeftHand",
+        "RightShoulder",
+        "RightUpperArm",
+        "RightLowerArm",
+        "RightHand",
+        "WeaponSocket_R",
+        "BackSocket",
+        "LeftUpperLeg",
+        "LeftLowerLeg",
+        "LeftFoot",
+        "LeftToes",
+        "RightUpperLeg",
+        "RightLowerLeg",
+        "RightFoot",
+        "RightToes"
+      ],
+      "sockets": [
+        {
+          "name": "WeaponSocket_R",
+          "parent": "RightHand",
+          "bladeAxis": "socket +Y, Unity local blade +Y",
+          "gripPivot": "center"
+        },
+        {
+          "name": "HeadSocket",
+          "parent": "Head"
+        },
+        {
+          "name": "BackSocket",
+          "parent": "Chest"
+        }
+      ],
+      "materials": [
+        {
+          "name": "MAT_C2_CharacterAtlas",
+          "baseColor": "Export/Textures/T_C2_CharacterAtlas_BaseColor.png"
+        }
+      ],
+      "clips": [
+        {
+          "name": "Idle",
+          "take": "Scene",
+          "sourceAction": "Boss_Idle",
+          "path": "Export/FBX/Animations/Boss/AN_C2_Boss_Idle.fbx",
+          "duration": 2.0,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 61,
+          "containsBindPoseSkin": true,
+          "loop": true,
+          "rootMotion": false,
+          "impactHintSeconds": null,
+          "sha256": "97b47511e2ebab7110a93543ab8fc87a53102949f4b6ac7cacdc5948566ef7e9"
+        },
+        {
+          "name": "Move",
+          "take": "Scene",
+          "sourceAction": "Boss_Move",
+          "path": "Export/FBX/Animations/Boss/AN_C2_Boss_Move.fbx",
+          "duration": 1.0,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 31,
+          "containsBindPoseSkin": true,
+          "loop": true,
+          "rootMotion": false,
+          "impactHintSeconds": null,
+          "sha256": "e3693ae3bc7db39d879e9ea131a973bf41d677b18a4fd1857bdd23737b9a58a2"
+        },
+        {
+          "name": "Attack",
+          "take": "Scene",
+          "sourceAction": "Boss_Attack",
+          "path": "Export/FBX/Animations/Boss/AN_C2_Boss_Attack.fbx",
+          "duration": 1.1,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 34,
+          "containsBindPoseSkin": true,
+          "loop": false,
+          "rootMotion": false,
+          "impactHintSeconds": 0.44,
+          "sha256": "2767864c22376f50564b4df93e73dfdd123cb82e85230dc78e2182d8934dc740"
+        },
+        {
+          "name": "Hit",
+          "take": "Scene",
+          "sourceAction": "Boss_Hit",
+          "path": "Export/FBX/Animations/Boss/AN_C2_Boss_Hit.fbx",
+          "duration": 0.4,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 13,
+          "containsBindPoseSkin": true,
+          "loop": false,
+          "rootMotion": false,
+          "impactHintSeconds": null,
+          "sha256": "459bd0ec2fad7c66ec48f831501bad736e1272584f464bb6e1802bdca948bc5e"
+        },
+        {
+          "name": "Death",
+          "take": "Scene",
+          "sourceAction": "Boss_Death",
+          "path": "Export/FBX/Animations/Boss/AN_C2_Boss_Death.fbx",
+          "duration": 1.3333333333333333,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 41,
+          "containsBindPoseSkin": true,
+          "loop": false,
+          "rootMotion": false,
+          "impactHintSeconds": null,
+          "sha256": "0f25b14d762709a95e95dedb02815c61778b3e24aa101ff00c10a6bff4582928"
+        },
+        {
+          "name": "Telegraph",
+          "take": "Scene",
+          "sourceAction": "Boss_Telegraph",
+          "path": "Export/FBX/Animations/Boss/AN_C2_Boss_Telegraph.fbx",
+          "duration": 1.2,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 37,
+          "containsBindPoseSkin": true,
+          "loop": false,
+          "rootMotion": false,
+          "impactHintSeconds": null,
+          "sha256": "74255f5eca482ca2b51452606c067a2470d01b0ee542a7dc9203347eb2265a3b"
+        },
+        {
+          "name": "HeavyAttack",
+          "take": "Scene",
+          "sourceAction": "Boss_HeavyAttack",
+          "path": "Export/FBX/Animations/Boss/AN_C2_Boss_HeavyAttack.fbx",
+          "duration": 1.4666666666666666,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 45,
+          "containsBindPoseSkin": true,
+          "loop": false,
+          "rootMotion": false,
+          "impactHintSeconds": 0.68,
+          "sha256": "2956c8d5b84c653f5a8510452febecbab466117a174261f54d66f55c1a4467a3"
+        },
+        {
+          "name": "PhaseChange",
+          "take": "Scene",
+          "sourceAction": "Boss_PhaseChange",
+          "path": "Export/FBX/Animations/Boss/AN_C2_Boss_PhaseChange.fbx",
+          "duration": 1.2666666666666666,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 39,
+          "containsBindPoseSkin": true,
+          "loop": false,
+          "rootMotion": false,
+          "impactHintSeconds": null,
+          "sha256": "43b5901cb169538f71e5321a3bc58b31b1472579d298fefc40249216ce07dcf2"
+        }
+      ],
+      "sha256": "8e31adb53ec7db597f3015b5d7038221e211ea94deb71c57bfba9b53ec83cbb6",
+      "weaponAssetId": null,
+      "presentationProfile": "boss",
+      "phaseMesh": {
+        "name": "Boss_PhaseRunes",
+        "initialVisible": false,
+        "phase2Visible": true,
+        "toggleBy": "authoritative boss phase state",
+        "presentationOnly": true
+      },
+      "phaseRunesMeshName": "Boss_PhaseRunes",
+      "phase2MeshParts": [
+        "Boss_PhaseRunes"
+      ]
+    },
+    {
+      "assetId": "eq.armor.leather01",
+      "kind": "armor",
+      "model": "Export/FBX/Armor/SK_C2_LeatherArmor.fbx",
+      "source": "Source/Blender/Stage23_C2.blend",
+      "rootBone": "Root",
+      "avatarType": "Generic",
+      "frontAxisUnity": "+Z",
+      "bindRigAssetId": "chr.player.adventurer01",
+      "attachMode": "SkinnedOverlayRetargetByBoneName",
+      "rigRoot": "LeatherArmor_Rig",
+      "boneNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Chest",
+        "Neck",
+        "Head",
+        "HeadSocket",
+        "LeftShoulder",
+        "LeftUpperArm",
+        "LeftLowerArm",
+        "LeftHand",
+        "RightShoulder",
+        "RightUpperArm",
+        "RightLowerArm",
+        "RightHand",
+        "WeaponSocket_R",
+        "BackSocket",
+        "LeftUpperLeg",
+        "LeftLowerLeg",
+        "LeftFoot",
+        "LeftToes",
+        "RightUpperLeg",
+        "RightLowerLeg",
+        "RightFoot",
+        "RightToes"
+      ],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.5645036697387695,
+          1.0422372817993164,
+          -0.15857964754104614
+        ],
+        "max": [
+          0.5645036697387695,
+          1.4517747163772583,
+          0.2094448208808899
+        ]
+      },
+      "triangleCount": 632,
+      "parts": [
+        {
+          "name": "LeatherArmor_SkinnedOverlay",
+          "triangles": 632
+        }
+      ],
+      "materials": [
+        {
+          "name": "MAT_C2_CharacterAtlas",
+          "baseColor": "Export/Textures/T_C2_CharacterAtlas_BaseColor.png"
+        }
+      ],
+      "sha256": "7d555594c3c1d13a59ceb63f4aa69483c050393e85ca0b6af05bdb1dc00c4afe",
+      "replaceBaseParts": [],
+      "exclusiveSlot": "Armor",
+      "iconAssetId": "eq.armor.leather01",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "bindRigSha256": "36b7c2736142b3e5ea5982049bda9b3472ca90516332426c4b359158bb795eef"
+    },
+    {
+      "assetId": "eq.armor.bronze01",
+      "kind": "armor",
+      "model": "Export/FBX/Armor/SK_C2_BronzeArmor.fbx",
+      "source": "Source/Blender/Stage23_C2.blend",
+      "rootBone": "Root",
+      "avatarType": "Generic",
+      "frontAxisUnity": "+Z",
+      "bindRigAssetId": "chr.player.adventurer01",
+      "attachMode": "SkinnedOverlayRetargetByBoneName",
+      "rigRoot": "BronzeArmor_Rig",
+      "boneNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Chest",
+        "Neck",
+        "Head",
+        "HeadSocket",
+        "LeftShoulder",
+        "LeftUpperArm",
+        "LeftLowerArm",
+        "LeftHand",
+        "RightShoulder",
+        "RightUpperArm",
+        "RightLowerArm",
+        "RightHand",
+        "WeaponSocket_R",
+        "BackSocket",
+        "LeftUpperLeg",
+        "LeftLowerLeg",
+        "LeftFoot",
+        "LeftToes",
+        "RightUpperLeg",
+        "RightLowerLeg",
+        "RightFoot",
+        "RightToes"
+      ],
+      "visualBoundsXYZ": {
+        "min": [
+          -0.19149240851402283,
+          1.0422372817993164,
+          -0.15857964754104614
+        ],
+        "max": [
+          0.3489046096801758,
+          1.5081720352172852,
+          0.2094448208808899
+        ]
+      },
+      "triangleCount": 844,
+      "parts": [
+        {
+          "name": "BronzeArmor_SkinnedOverlay",
+          "triangles": 844
+        }
+      ],
+      "materials": [
+        {
+          "name": "MAT_C2_CharacterAtlas",
+          "baseColor": "Export/Textures/T_C2_CharacterAtlas_BaseColor.png"
+        }
+      ],
+      "sha256": "8beabca66e7d32a8f15d58f9f43eea88e797fa42c32b8c10c532bb62dd6c37dd",
+      "replaceBaseParts": [],
+      "exclusiveSlot": "Armor",
+      "iconAssetId": "eq.armor.bronze01",
+      "rootPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "bindRigSha256": "36b7c2736142b3e5ea5982049bda9b3472ca90516332426c4b359158bb795eef"
+    }
+  ]
+}

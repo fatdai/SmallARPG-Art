@@ -1,0 +1,736 @@
+{
+  "blenderVersion": "4.3.2",
+  "status": "Blender FBX reimport passed; actual Unity import/Avatar/animator/playmode pending",
+  "checks": [
+    {
+      "id": "chr.enemy.undead01",
+      "triangles": 2620,
+      "boundsXYZ": {
+        "min": [
+          -0.7904608845710754,
+          -2.5840357409379067e-08,
+          -0.11637075245380402
+        ],
+        "max": [
+          0.7904608845710754,
+          1.850000023841858,
+          0.17800891399383545
+        ]
+      },
+      "meshParts": 3,
+      "modelReimport": true,
+      "blenderInferredHipsConnectionRestoredToSource": false,
+      "clips": [
+        {
+          "sampleBoundsMeters": [
+            {
+              "width": 0.7605708837509155,
+              "height": 1.8469559497387742,
+              "depth": 0.34676119685173035,
+              "minFloorZ": -5.43148850340458e-08
+            },
+            {
+              "width": 0.7600353956222534,
+              "height": 1.8468306607754563,
+              "depth": 0.34839072823524475,
+              "minFloorZ": -5.43148850340458e-08
+            },
+            {
+              "width": 0.7605708837509155,
+              "height": 1.8469559497387742,
+              "depth": 0.34676119685173035,
+              "minFloorZ": -5.43148850340458e-08
+            }
+          ],
+          "socketBladeAlignmentDot": 1.0000000208965503,
+          "clip": "Idle",
+          "importedAction": "Undead_Rig.001|Scene",
+          "actualFrames": [
+            2.0,
+            62.0
+          ],
+          "durationSeconds": 2.0,
+          "deformedVertexMaxMeters": 0.01426753804621297,
+          "rootUnchanged": true,
+          "loopClosureMeters": 0.0,
+          "socketAnimatedDistance": 0.01348413898653685
+        },
+        {
+          "sampleBoundsMeters": [
+            {
+              "width": 0.7605713605880737,
+              "height": 1.828080231622014,
+              "depth": 0.4523056149482727,
+              "minFloorZ": -5.43148850340458e-08
+            },
+            {
+              "width": 0.7478631734848022,
+              "height": 1.8219025716617239,
+              "depth": 0.9199573695659637,
+              "minFloorZ": 6.105159400249249e-08
+            },
+            {
+              "width": 0.7605713605880737,
+              "height": 1.828080231622014,
+              "depth": 0.4523056149482727,
+              "minFloorZ": -5.43148850340458e-08
+            }
+          ],
+          "socketBladeAlignmentDot": 1.0000001518055797,
+          "clip": "Move",
+          "importedAction": "Undead_Rig.001|Scene.001",
+          "actualFrames": [
+            2.0,
+            29.0
+          ],
+          "durationSeconds": 0.9,
+          "deformedVertexMaxMeters": 0.508516110296776,
+          "rootUnchanged": true,
+          "loopClosureMeters": 0.0,
+          "socketAnimatedDistance": 0.1585642181606511
+        },
+        {
+          "sampleBoundsMeters": [
+            {
+              "width": 0.7605708837509155,
+              "height": 1.8469559497387742,
+              "depth": 0.34676119685173035,
+              "minFloorZ": -5.43148850340458e-08
+            },
+            {
+              "width": 1.1760085821151733,
+              "height": 1.8425563821266078,
+              "depth": 0.5484948754310608,
+              "minFloorZ": -2.4742879745076607e-08
+            },
+            {
+              "width": 0.7605708837509155,
+              "height": 1.8469559497387742,
+              "depth": 0.34676119685173035,
+              "minFloorZ": -5.43148850340458e-08
+            }
+          ],
+          "socketBladeAlignmentDot": 0.9999999962747097,
+          "clip": "Attack",
+          "importedAction": "Undead_Rig.001|Scene.002",
+          "actualFrames": [
+            2.0,
+            29.0
+          ],
+          "durationSeconds": 0.9,
+          "deformedVertexMaxMeters": 0.3998089356376098,
+          "rootUnchanged": true,
+          "loopClosureMeters": null,
+          "socketAnimatedDistance": 0.3789106447417245
+        },
+        {
+          "sampleBoundsMeters": [
+            {
+              "width": 0.7605708837509155,
+              "height": 1.8469559497387742,
+              "depth": 0.34676119685173035,
+              "minFloorZ": -5.43148850340458e-08
+            },
+            {
+              "width": 1.0207821130752563,
+              "height": 1.807800347283635,
+              "depth": 0.3424425721168518,
+              "minFloorZ": -5.43148850340458e-08
+            },
+            {
+              "width": 0.7605708837509155,
+              "height": 1.8469559497387742,
+              "depth": 0.34676119685173035,
+              "minFloorZ": -5.43148850340458e-08
+            }
+          ],
+          "socketBladeAlignmentDot": 1.0000000880099833,
+          "clip": "Hit",
+          "importedAction": "Undead_Rig.001|Scene.003",
+          "actualFrames": [
+            2.0,
+            12.0
+          ],
+          "durationSeconds": 0.3333333333333333,
+          "deformedVertexMaxMeters": 0.1950885454315716,
+          "rootUnchanged": true,
+          "loopClosureMeters": null,
+          "socketAnimatedDistance": 0.18085966862022343
+        },
+        {
+          "sampleBoundsMeters": [
+            {
+              "width": 0.7605708837509155,
+              "height": 1.8469559497387742,
+              "depth": 0.34676119685173035,
+              "minFloorZ": -5.43148850340458e-08
+            },
+            {
+              "width": 0.8904011249542236,
+              "height": 1.690269673149018,
+              "depth": 0.9791379272937775,
+              "minFloorZ": 3.54844047478764e-08
+            },
+            {
+              "width": 1.1623728275299072,
+              "height": 0.4798357691130306,
+              "depth": 1.8510392308235168,
+              "minFloorZ": -8.004519003179666e-08
+            }
+          ],
+          "socketBladeAlignmentDot": 0.9999999105930328,
+          "clip": "Death",
+          "importedAction": "Undead_Rig.001|Scene.004",
+          "actualFrames": [
+            2.0,
+            35.0
+          ],
+          "durationSeconds": 1.1,
+          "deformedVertexMaxMeters": 0.42917770852889736,
+          "rootUnchanged": true,
+          "loopClosureMeters": null,
+          "socketAnimatedDistance": 0.08751484919733961
+        }
+      ],
+      "boneCount": 25,
+      "normalizedSkinWeights": true
+    },
+    {
+      "id": "chr.enemy.stone_guardian01",
+      "triangles": 3480,
+      "boundsXYZ": {
+        "min": [
+          -1.1353070735931396,
+          -4.175471346457016e-08,
+          -0.2266581952571869
+        ],
+        "max": [
+          1.1353070735931396,
+          2.049999952316284,
+          0.28407880663871765
+        ]
+      },
+      "meshParts": 3,
+      "modelReimport": true,
+      "blenderInferredHipsConnectionRestoredToSource": false,
+      "clips": [
+        {
+          "sampleBoundsMeters": [
+            {
+              "width": 1.5410100221633911,
+              "height": 2.0560978336434914,
+              "depth": 0.5145468860864639,
+              "minFloorZ": -8.774810567047098e-08
+            },
+            {
+              "width": 1.5407605171203613,
+              "height": 2.057422964106138,
+              "depth": 0.5197230875492096,
+              "minFloorZ": -8.774810567047098e-08
+            },
+            {
+              "width": 1.5410100221633911,
+              "height": 2.0560978336434914,
+              "depth": 0.5145468860864639,
+              "minFloorZ": -8.774810567047098e-08
+            }
+          ],
+          "socketBladeAlignmentDot": 1.000000020256266,
+          "clip": "Idle",
+          "importedAction": "Guardian_Rig.001|Scene",
+          "actualFrames": [
+            2.0,
+            62.0
+          ],
+          "durationSeconds": 2.0,
+          "deformedVertexMaxMeters": 0.01411084546528661,
+          "rootUnchanged": true,
+          "loopClosureMeters": 0.0,
+          "socketAnimatedDistance": 0.012403934163446716
+        },
+        {
+          "sampleBoundsMeters": [
+            {
+              "width": 1.5410104990005493,
+              "height": 2.050248710642393,
+              "depth": 0.5411070287227631,
+              "minFloorZ": -8.774810567047098e-08
+            },
+            {
+              "width": 1.5236068964004517,
+              "height": 2.0638386245180556,
+              "depth": 0.9663512110710144,
+              "minFloorZ": -1.426149793815057e-07
+            },
+            {
+              "width": 1.5410104990005493,
+              "height": 2.050248710642393,
+              "depth": 0.5411070287227631,
+              "minFloorZ": -8.774810567047098e-08
+            }
+          ],
+          "socketBladeAlignmentDot": 1.000000124797225,
+          "clip": "Move",
+          "importedAction": "Guardian_Rig.001|Scene.001",
+          "actualFrames": [
+            2.0,
+            32.0
+          ],
+          "durationSeconds": 1.0,
+          "deformedVertexMaxMeters": 0.423026478068529,
+          "rootUnchanged": true,
+          "loopClosureMeters": 0.0,
+          "socketAnimatedDistance": 0.1585412163869743
+        },
+        {
+          "sampleBoundsMeters": [
+            {
+              "width": 1.5410100221633911,
+              "height": 2.0560978336434914,
+              "depth": 0.5145468860864639,
+              "minFloorZ": -8.774810567047098e-08
+            },
+            {
+              "width": 1.9485653638839722,
+              "height": 2.0679189489269305,
+              "depth": 0.9928889274597168,
+              "minFloorZ": -1.7146111019883392e-07
+            },
+            {
+              "width": 1.5410100221633911,
+              "height": 2.0560978336434914,
+              "depth": 0.5145468860864639,
+              "minFloorZ": -8.774810567047098e-08
+            }
+          ],
+          "socketBladeAlignmentDot": 0.9999999944120646,
+          "clip": "Attack",
+          "importedAction": "Guardian_Rig.001|Scene.002",
+          "actualFrames": [
+            2.0,
+            35.0
+          ],
+          "durationSeconds": 1.1,
+          "deformedVertexMaxMeters": 0.7422935585737854,
+          "rootUnchanged": true,
+          "loopClosureMeters": null,
+          "socketAnimatedDistance": 0.6336180922163115
+        },
+        {
+          "sampleBoundsMeters": [
+            {
+              "width": 1.5410100221633911,
+              "height": 2.0560978336434914,
+              "depth": 0.5145468860864639,
+              "minFloorZ": -8.774810567047098e-08
+            },
+            {
+              "width": 1.8117371797561646,
+              "height": 2.0710264129739357,
+              "depth": 0.5235716849565506,
+              "minFloorZ": -8.774810567047098e-08
+            },
+            {
+              "width": 1.5410100221633911,
+              "height": 2.0560978336434914,
+              "depth": 0.5145468860864639,
+              "minFloorZ": -8.774810567047098e-08
+            }
+          ],
+          "socketBladeAlignmentDot": 1.000000007566996,
+          "clip": "Hit",
+          "importedAction": "Guardian_Rig.001|Scene.003",
+          "actualFrames": [
+            2.0,
+            14.0
+          ],
+          "durationSeconds": 0.4,
+          "deformedVertexMaxMeters": 0.21382835767271285,
+          "rootUnchanged": true,
+          "loopClosureMeters": null,
+          "socketAnimatedDistance": 0.1786958826217159
+        },
+        {
+          "sampleBoundsMeters": [
+            {
+              "width": 1.5410100221633911,
+              "height": 2.0560978336434914,
+              "depth": 0.5145468860864639,
+              "minFloorZ": -8.774810567047098e-08
+            },
+            {
+              "width": 1.699276089668274,
+              "height": 1.9183175001758954,
+              "depth": 1.223870873451233,
+              "minFloorZ": 5.620533016781337e-08
+            },
+            {
+              "width": 1.980214536190033,
+              "height": 0.6693716741424396,
+              "depth": 2.062248170375824,
+              "minFloorZ": -4.864555194217246e-07
+            }
+          ],
+          "socketBladeAlignmentDot": 1.0000000894069672,
+          "clip": "Death",
+          "importedAction": "Guardian_Rig.001|Scene.004",
+          "actualFrames": [
+            2.0,
+            42.0
+          ],
+          "durationSeconds": 1.3333333333333333,
+          "deformedVertexMaxMeters": 0.4848537206427493,
+          "rootUnchanged": true,
+          "loopClosureMeters": null,
+          "socketAnimatedDistance": 0.08061600949881152
+        }
+      ],
+      "boneCount": 25,
+      "normalizedSkinWeights": true
+    },
+    {
+      "id": "chr.boss.stone_guardian_elite01",
+      "triangles": 4020,
+      "boundsXYZ": {
+        "min": [
+          -1.2981421947479248,
+          -3.820146687871784e-08,
+          -0.2591674327850342
+        ],
+        "max": [
+          1.2981421947479248,
+          2.5,
+          0.3305831253528595
+        ]
+      },
+      "meshParts": 4,
+      "modelReimport": true,
+      "blenderInferredHipsConnectionRestoredToSource": false,
+      "clips": [
+        {
+          "sampleBoundsMeters": [
+            {
+              "width": 1.7620341777801514,
+              "height": 2.506009045545909,
+              "depth": 0.6114428639411926,
+              "minFloorZ": -1.8209681229564012e-07
+            },
+            {
+              "width": 1.7617487907409668,
+              "height": 2.5058547887252303,
+              "depth": 0.6175718605518341,
+              "minFloorZ": -1.8209681229564012e-07
+            },
+            {
+              "width": 1.7620341777801514,
+              "height": 2.506009045545909,
+              "depth": 0.6114428639411926,
+              "minFloorZ": -1.8209681229564012e-07
+            }
+          ],
+          "socketBladeAlignmentDot": 1.000000125844963,
+          "clip": "Idle",
+          "importedAction": "Boss_Rig.001|Scene",
+          "actualFrames": [
+            2.0,
+            62.0
+          ],
+          "durationSeconds": 2.0,
+          "deformedVertexMaxMeters": 0.016134826504791804,
+          "rootUnchanged": true,
+          "loopClosureMeters": 0.0,
+          "socketAnimatedDistance": 0.014184633635761647
+        },
+        {
+          "sampleBoundsMeters": [
+            {
+              "width": 1.762034296989441,
+              "height": 2.4938032063888045,
+              "depth": 0.6487717628479004,
+              "minFloorZ": -1.8209681229564012e-07
+            },
+            {
+              "width": 1.7421350479125977,
+              "height": 2.509343040449835,
+              "depth": 1.104948729276657,
+              "minFloorZ": -6.084277401896543e-07
+            },
+            {
+              "width": 1.762034296989441,
+              "height": 2.4938032063888045,
+              "depth": 0.6487717628479004,
+              "minFloorZ": -1.8209681229564012e-07
+            }
+          ],
+          "socketBladeAlignmentDot": 1.0000000554136932,
+          "clip": "Move",
+          "importedAction": "Boss_Rig.001|Scene.001",
+          "actualFrames": [
+            2.0,
+            32.0
+          ],
+          "durationSeconds": 1.0,
+          "deformedVertexMaxMeters": 0.4836981836250206,
+          "rootUnchanged": true,
+          "loopClosureMeters": 0.0,
+          "socketAnimatedDistance": 0.181279878020222
+        },
+        {
+          "sampleBoundsMeters": [
+            {
+              "width": 1.7620341777801514,
+              "height": 2.506009045545909,
+              "depth": 0.6114428639411926,
+              "minFloorZ": -1.8209681229564012e-07
+            },
+            {
+              "width": 2.2280449867248535,
+              "height": 2.5189872784283125,
+              "depth": 1.135296106338501,
+              "minFloorZ": -5.764629804616561e-07
+            },
+            {
+              "width": 1.7620341777801514,
+              "height": 2.506009045545909,
+              "depth": 0.6114428639411926,
+              "minFloorZ": -1.8209681229564012e-07
+            }
+          ],
+          "socketBladeAlignmentDot": 1.000000149011612,
+          "clip": "Attack",
+          "importedAction": "Boss_Rig.001|Scene.002",
+          "actualFrames": [
+            2.0,
+            35.0
+          ],
+          "durationSeconds": 1.1,
+          "deformedVertexMaxMeters": 0.8487597854496803,
+          "rootUnchanged": true,
+          "loopClosureMeters": null,
+          "socketAnimatedDistance": 0.7249801694690097
+        },
+        {
+          "sampleBoundsMeters": [
+            {
+              "width": 1.7620341777801514,
+              "height": 2.506009045545909,
+              "depth": 0.6114428639411926,
+              "minFloorZ": -1.8209681229564012e-07
+            },
+            {
+              "width": 2.0715912580490112,
+              "height": 2.4751216802047225,
+              "depth": 0.610242024064064,
+              "minFloorZ": -1.8209681229564012e-07
+            },
+            {
+              "width": 1.7620341777801514,
+              "height": 2.506009045545909,
+              "depth": 0.6114428639411926,
+              "minFloorZ": -1.8209681229564012e-07
+            }
+          ],
+          "socketBladeAlignmentDot": 1.000000050640665,
+          "clip": "Hit",
+          "importedAction": "Boss_Rig.001|Scene.003",
+          "actualFrames": [
+            2.0,
+            14.0
+          ],
+          "durationSeconds": 0.4,
+          "deformedVertexMaxMeters": 0.2444973828092408,
+          "rootUnchanged": true,
+          "loopClosureMeters": null,
+          "socketAnimatedDistance": 0.20426973573825716
+        },
+        {
+          "sampleBoundsMeters": [
+            {
+              "width": 1.7620341777801514,
+              "height": 2.506009045545909,
+              "depth": 0.6114428639411926,
+              "minFloorZ": -1.8209681229564012e-07
+            },
+            {
+              "width": 1.9430005550384521,
+              "height": 2.3050276480895775,
+              "depth": 1.3994093537330627,
+              "minFloorZ": 7.522280043303908e-08
+            },
+            {
+              "width": 2.264233350753784,
+              "height": 0.765378075446705,
+              "depth": 2.5130417346954346,
+              "minFloorZ": -3.751178780930786e-07
+            }
+          ],
+          "socketBladeAlignmentDot": 1.000000074505806,
+          "clip": "Death",
+          "importedAction": "Boss_Rig.001|Scene.004",
+          "actualFrames": [
+            2.0,
+            42.0
+          ],
+          "durationSeconds": 1.3333333333333333,
+          "deformedVertexMaxMeters": 0.6187213717686915,
+          "rootUnchanged": true,
+          "loopClosureMeters": null,
+          "socketAnimatedDistance": 0.09087561582240392
+        },
+        {
+          "sampleBoundsMeters": [
+            {
+              "width": 1.7620341777801514,
+              "height": 2.506009045545909,
+              "depth": 0.6114428639411926,
+              "minFloorZ": -1.8209681229564012e-07
+            },
+            {
+              "width": 2.45415198802948,
+              "height": 2.5137011441634627,
+              "depth": 0.709296703338623,
+              "minFloorZ": -1.8209681229564012e-07
+            },
+            {
+              "width": 1.7620341777801514,
+              "height": 2.506009045545909,
+              "depth": 0.6114428639411926,
+              "minFloorZ": -1.8209681229564012e-07
+            }
+          ],
+          "socketBladeAlignmentDot": 0.999999998108251,
+          "clip": "Telegraph",
+          "importedAction": "Boss_Rig.001|Scene.005",
+          "actualFrames": [
+            2.0,
+            38.0
+          ],
+          "durationSeconds": 1.2,
+          "deformedVertexMaxMeters": 0.9731890414136777,
+          "rootUnchanged": true,
+          "loopClosureMeters": null,
+          "socketAnimatedDistance": 0.8175647446530343
+        },
+        {
+          "sampleBoundsMeters": [
+            {
+              "width": 1.7620341777801514,
+              "height": 2.506009045545909,
+              "depth": 0.6114428639411926,
+              "minFloorZ": -1.8209681229564012e-07
+            },
+            {
+              "width": 2.4884939193725586,
+              "height": 2.514857789290204,
+              "depth": 0.6640211194753647,
+              "minFloorZ": -2.5869633191177854e-07
+            },
+            {
+              "width": 1.7620341777801514,
+              "height": 2.506009045545909,
+              "depth": 0.6114428639411926,
+              "minFloorZ": -1.8209681229564012e-07
+            }
+          ],
+          "socketBladeAlignmentDot": 1.0000001643784344,
+          "clip": "HeavyAttack",
+          "importedAction": "Boss_Rig.001|Scene.006",
+          "actualFrames": [
+            2.0,
+            46.0
+          ],
+          "durationSeconds": 1.4666666666666666,
+          "deformedVertexMaxMeters": 1.1367177324192173,
+          "rootUnchanged": true,
+          "loopClosureMeters": null,
+          "socketAnimatedDistance": 0.9530615912513846
+        },
+        {
+          "sampleBoundsMeters": [
+            {
+              "width": 1.7620341777801514,
+              "height": 2.506009045545909,
+              "depth": 0.6114428639411926,
+              "minFloorZ": -1.8209681229564012e-07
+            },
+            {
+              "width": 2.1852574348449707,
+              "height": 2.469660702650401,
+              "depth": 0.9354320913553238,
+              "minFloorZ": -1.8209681229564012e-07
+            },
+            {
+              "width": 1.7620341777801514,
+              "height": 2.506009045545909,
+              "depth": 0.6114428639411926,
+              "minFloorZ": -1.8209681229564012e-07
+            }
+          ],
+          "socketBladeAlignmentDot": 1.0000001341104507,
+          "clip": "PhaseChange",
+          "importedAction": "Boss_Rig.001|Scene.007",
+          "actualFrames": [
+            2.0,
+            40.0
+          ],
+          "durationSeconds": 1.2666666666666666,
+          "deformedVertexMaxMeters": 0.7813715411057637,
+          "rootUnchanged": true,
+          "loopClosureMeters": null,
+          "socketAnimatedDistance": 0.6110766140245293
+        }
+      ],
+      "boneCount": 25,
+      "normalizedSkinWeights": true,
+      "independentPhaseMesh": "Boss_PhaseRunes"
+    },
+    {
+      "id": "eq.armor.leather01",
+      "triangles": 632,
+      "boundsXYZ": {
+        "min": [
+          -0.5645036697387695,
+          1.0422372817993164,
+          -0.15857945382595062
+        ],
+        "max": [
+          0.5645036697387695,
+          1.4517747163772583,
+          0.2094450443983078
+        ]
+      },
+      "meshParts": 1,
+      "modelReimport": true,
+      "blenderInferredHipsConnectionRestoredToSource": true,
+      "clips": [],
+      "boneCount": 25,
+      "normalizedSkinWeights": true,
+      "actualC1PlayerRestMatrixMaxError": 0,
+      "skinnedOverlayNoDuplicateBody": true
+    },
+    {
+      "id": "eq.armor.bronze01",
+      "triangles": 844,
+      "boundsXYZ": {
+        "min": [
+          -0.19149240851402283,
+          1.0422372817993164,
+          -0.15857945382595062
+        ],
+        "max": [
+          0.3489046096801758,
+          1.5081720352172852,
+          0.2094450443983078
+        ]
+      },
+      "meshParts": 1,
+      "modelReimport": true,
+      "blenderInferredHipsConnectionRestoredToSource": true,
+      "clips": [],
+      "boneCount": 25,
+      "normalizedSkinWeights": true,
+      "actualC1PlayerRestMatrixMaxError": 0,
+      "skinnedOverlayNoDuplicateBody": true
+    }
+  ]
+}

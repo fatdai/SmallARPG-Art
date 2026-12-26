@@ -1,0 +1,9 @@
+*.blend1
+*.blend2
+*.log
+__pycache__/
+Preview/Undead_*.png
+Preview/Guardian_*.png
+Preview/Boss_*.png
+Preview/LeatherArmor.png
+Preview/BronzeArmor.png
