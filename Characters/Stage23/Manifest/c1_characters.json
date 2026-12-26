@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "kitVersion": "C1-0.1",
+  "unitMeters": 1,
+  "coordinate": "Blender +Y forward/Z-up, FBX -Z forward/Y-up; Unity +Z forward and Y-up intended; actual Unity validation pending",
+  "rootMotion": false,
+  "textureHashes": {
+    "Export/Textures/T_C1_CharacterAtlas_BaseColor.png": "bb58a09cfc9d0c33bbcdd32f6789284d995bac2b33e41e5f128de1260d3c041f"
+  },
+  "assets": [
+    {
+      "assetId": "chr.player.adventurer01",
+      "kind": "character",
+      "model": "Export/FBX/Characters/SK_C1_Adventurer.fbx",
+      "source": "Source/Blender/Stage23_C1.blend",
+      "rootBone": "Root",
+      "avatarType": "Generic (Humanoid mapping candidate, requires Unity Avatar validation)",
+      "frontAxisUnity": "+Z",
+      "heightMeters": 1.75,
+      "visualBoundsXYZ": {
+        "min": [
+          -0.8307948708534241,
+          0.0,
+          -0.13863252103328705
+        ],
+        "max": [
+          0.8307948708534241,
+          1.75,
+          0.1765320599079132
+        ]
+      },
+      "triangleCount": 4840,
+      "parts": [
+        {
+          "name": "Adventurer_BodySkin",
+          "triangles": 2108
+        },
+        {
+          "name": "Adventurer_Cloth",
+          "triangles": 824
+        },
+        {
+          "name": "Adventurer_ArmorLeather",
+          "triangles": 1908
+        }
+      ],
+      "boneNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Chest",
+        "Neck",
+        "Head",
+        "HeadSocket",
+        "LeftShoulder",
+        "LeftUpperArm",
+        "LeftLowerArm",
+        "LeftHand",
+        "RightShoulder",
+        "RightUpperArm",
+        "RightLowerArm",
+        "RightHand",
+        "WeaponSocket_R",
+        "BackSocket",
+        "LeftUpperLeg",
+        "LeftLowerLeg",
+        "LeftFoot",
+        "LeftToes",
+        "RightUpperLeg",
+        "RightLowerLeg",
+        "RightFoot",
+        "RightToes"
+      ],
+      "rigRoot": "Adventurer_Rig",
+      "sockets": [
+        {
+          "name": "WeaponSocket_R",
+          "parent": "RightHand",
+          "bladeAxis": "socket +Y, Unity local blade +Y",
+          "gripPivot": "center"
+        },
+        {
+          "name": "HeadSocket",
+          "parent": "Head"
+        },
+        {
+          "name": "BackSocket",
+          "parent": "Chest"
+        }
+      ],
+      "materials": [
+        {
+          "name": "MAT_C1_CharacterAtlas",
+          "baseColor": "Export/Textures/T_C1_CharacterAtlas_BaseColor.png"
+        }
+      ],
+      "clips": [
+        {
+          "name": "Idle",
+          "take": "Scene",
+          "path": "Export/FBX/Animations/Adventurer/AN_C1_Adventurer_Idle.fbx",
+          "duration": 2,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 61,
+          "containsBindPoseSkin": true,
+          "loop": true,
+          "rootMotion": false,
+          "impactHintSeconds": null,
+          "sha256": "16d80cf709c6d6f7a39ec310caad0cf955f24541794c6d342095f0f0a0ab6235",
+          "sourceAction": "Adventurer_Idle"
+        },
+        {
+          "name": "Move",
+          "take": "Scene",
+          "path": "Export/FBX/Animations/Adventurer/AN_C1_Adventurer_Move.fbx",
+          "duration": 0.8,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 25,
+          "containsBindPoseSkin": true,
+          "loop": true,
+          "rootMotion": false,
+          "impactHintSeconds": null,
+          "sha256": "bd9e329adc2410e14b98c444685a2e0927ba21218155c6983dcb15d39e42348f",
+          "sourceAction": "Adventurer_Move"
+        },
+        {
+          "name": "Attack1",
+          "take": "Scene",
+          "path": "Export/FBX/Animations/Adventurer/AN_C1_Adventurer_Attack1.fbx",
+          "duration": 0.8,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 25,
+          "containsBindPoseSkin": true,
+          "loop": false,
+          "rootMotion": false,
+          "impactHintSeconds": 0.32,
+          "sha256": "9656ac8de0573ea96c3ad46f4c3458e796e87b85bb0a58a3c58a9e0138651556",
+          "sourceAction": "Adventurer_Attack1"
+        },
+        {
+          "name": "Hit",
+          "take": "Scene",
+          "path": "Export/FBX/Animations/Adventurer/AN_C1_Adventurer_Hit.fbx",
+          "duration": 0.3,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 10,
+          "containsBindPoseSkin": true,
+          "loop": false,
+          "rootMotion": false,
+          "impactHintSeconds": null,
+          "sha256": "88cbc477341f852a52600a33f4122dc76dbc5c24ce5e354423b88252325430a9",
+          "sourceAction": "Adventurer_Hit"
+        },
+        {
+          "name": "Death",
+          "take": "Scene",
+          "path": "Export/FBX/Animations/Adventurer/AN_C1_Adventurer_Death.fbx",
+          "duration": 1,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 31,
+          "containsBindPoseSkin": true,
+          "loop": false,
+          "rootMotion": false,
+          "impactHintSeconds": null,
+          "sha256": "b7fe66094198c9d6a357cafcafe01c3def0cc96b45ad73cd2214fd03374fccf7",
+          "sourceAction": "Adventurer_Death"
+        },
+        {
+          "name": "SkillStrike",
+          "take": "Scene",
+          "path": "Export/FBX/Animations/Adventurer/AN_C1_Adventurer_SkillStrike.fbx",
+          "duration": 0.9,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 28,
+          "containsBindPoseSkin": true,
+          "loop": false,
+          "rootMotion": false,
+          "impactHintSeconds": 0.4,
+          "sha256": "aca86924382ea5200b6b94d96b49c07b6d0f60430296c149b7f6044fd73028df",
+          "sourceAction": "Adventurer_SkillStrike"
+        },
+        {
+          "name": "SkillWhirl",
+          "take": "Scene",
+          "path": "Export/FBX/Animations/Adventurer/AN_C1_Adventurer_SkillWhirl.fbx",
+          "duration": 1.1,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 34,
+          "containsBindPoseSkin": true,
+          "loop": false,
+          "rootMotion": false,
+          "impactHintSeconds": 0.48,
+          "sha256": "628fb13f39ed64b223e28f55d9845ad941117b2e3a0b34a89d47f96dabc562dc",
+          "sourceAction": "Adventurer_SkillWhirl"
+        },
+        {
+          "name": "Respawn",
+          "take": "Scene",
+          "path": "Export/FBX/Animations/Adventurer/AN_C1_Adventurer_Respawn.fbx",
+          "duration": 0.6,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 19,
+          "containsBindPoseSkin": true,
+          "loop": false,
+          "rootMotion": false,
+          "impactHintSeconds": null,
+          "sha256": "ca7b70fd3f2eb275ee17e26d2c044a7e73c6af86e8d0ca390e44b0e6263c8b8b",
+          "sourceAction": "Adventurer_Respawn"
+        }
+      ],
+      "sha256": "36b7c2736142b3e5ea5982049bda9b3472ca90516332426c4b359158bb795eef"
+    },
+    {
+      "assetId": "chr.enemy.goblin01",
+      "kind": "character",
+      "model": "Export/FBX/Characters/SK_C1_Goblin.fbx",
+      "source": "Source/Blender/Stage23_C1.blend",
+      "rootBone": "Root",
+      "avatarType": "Generic (Humanoid mapping candidate, requires Unity Avatar validation)",
+      "frontAxisUnity": "+Z",
+      "heightMeters": 1.24,
+      "visualBoundsXYZ": {
+        "min": [
+          -0.6320785880088806,
+          0.0,
+          -0.1090087816119194
+        ],
+        "max": [
+          0.6320785880088806,
+          1.2400000095367432,
+          0.21418602764606476
+        ]
+      },
+      "triangleCount": 2620,
+      "parts": [
+        {
+          "name": "Goblin_BodySkin",
+          "triangles": 1036
+        },
+        {
+          "name": "Goblin_Cloth",
+          "triangles": 496
+        },
+        {
+          "name": "Goblin_ArmorLeather",
+          "triangles": 1088
+        }
+      ],
+      "boneNames": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Chest",
+        "Neck",
+        "Head",
+        "HeadSocket",
+        "LeftShoulder",
+        "LeftUpperArm",
+        "LeftLowerArm",
+        "LeftHand",
+        "RightShoulder",
+        "RightUpperArm",
+        "RightLowerArm",
+        "RightHand",
+        "WeaponSocket_R",
+        "BackSocket",
+        "LeftUpperLeg",
+        "LeftLowerLeg",
+        "LeftFoot",
+        "LeftToes",
+        "RightUpperLeg",
+        "RightLowerLeg",
+        "RightFoot",
+        "RightToes"
+      ],
+      "rigRoot": "Goblin_Rig",
+      "sockets": [
+        {
+          "name": "WeaponSocket_R",
+          "parent": "RightHand",
+          "bladeAxis": "socket +Y, Unity local blade +Y",
+          "gripPivot": "center"
+        },
+        {
+          "name": "HeadSocket",
+          "parent": "Head"
+        },
+        {
+          "name": "BackSocket",
+          "parent": "Chest"
+        }
+      ],
+      "materials": [
+        {
+          "name": "MAT_C1_CharacterAtlas",
+          "baseColor": "Export/Textures/T_C1_CharacterAtlas_BaseColor.png"
+        }
+      ],
+      "clips": [
+        {
+          "name": "Idle",
+          "take": "Scene",
+          "path": "Export/FBX/Animations/Goblin/AN_C1_Goblin_Idle.fbx",
+          "duration": 2,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 61,
+          "containsBindPoseSkin": true,
+          "loop": true,
+          "rootMotion": false,
+          "impactHintSeconds": null,
+          "sha256": "6d836a78a2a6b7b44cb57f71a1b6f488bea404cf66cd764d6bae5da34218ca52",
+          "sourceAction": "Goblin_Idle"
+        },
+        {
+          "name": "Move",
+          "take": "Scene",
+          "path": "Export/FBX/Animations/Goblin/AN_C1_Goblin_Move.fbx",
+          "duration": 0.8,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 25,
+          "containsBindPoseSkin": true,
+          "loop": true,
+          "rootMotion": false,
+          "impactHintSeconds": null,
+          "sha256": "7766d30115871ab28fb378890c1510060ce580dcaf7381772434fd52f575c22a",
+          "sourceAction": "Goblin_Move"
+        },
+        {
+          "name": "Attack",
+          "take": "Scene",
+          "path": "Export/FBX/Animations/Goblin/AN_C1_Goblin_Attack.fbx",
+          "duration": 0.8,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 25,
+          "containsBindPoseSkin": true,
+          "loop": false,
+          "rootMotion": false,
+          "impactHintSeconds": 0.32,
+          "sha256": "f7fdadba7a43a44bf970f1234017296484ae89208b3e35e24d4006e829cdfa0f",
+          "sourceAction": "Goblin_Attack"
+        },
+        {
+          "name": "Hit",
+          "take": "Scene",
+          "path": "Export/FBX/Animations/Goblin/AN_C1_Goblin_Hit.fbx",
+          "duration": 0.3,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 10,
+          "containsBindPoseSkin": true,
+          "loop": false,
+          "rootMotion": false,
+          "impactHintSeconds": null,
+          "sha256": "ca5442ac739b6e8e4ec9bb7e6df5db19666f9b6fe7223f744cd13ec1c3c46b9b",
+          "sourceAction": "Goblin_Hit"
+        },
+        {
+          "name": "Death",
+          "take": "Scene",
+          "path": "Export/FBX/Animations/Goblin/AN_C1_Goblin_Death.fbx",
+          "duration": 1,
+          "fps": 30,
+          "frameStart": 1,
+          "frameEnd": 31,
+          "containsBindPoseSkin": true,
+          "loop": false,
+          "rootMotion": false,
+          "impactHintSeconds": null,
+          "sha256": "59cc97edd097bfe05e9b676050bad901074745e8869589a9028e3a9188762b10",
+          "sourceAction": "Goblin_Death"
+        }
+      ],
+      "sha256": "8bf7158bf3733ab2afcdd74313746a49305e23fa77284ca499912dcc73ed6540"
+    },
+    {
+      "assetId": "eq.weapon.iron_sword01",
+      "kind": "weapon",
+      "model": "Export/FBX/Weapons/SM_C1_IronSword.fbx",
+      "source": "Source/Blender/Stage23_C1.blend",
+      "socket": "WeaponSocket_R",
+      "gripPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "bladeAxisUnity": "+Y",
+      "triangleCount": 588,
+      "visualBoundsXYZ": {
+        "min": [
+          -0.1469999998807907,
+          -0.20178772509098053,
+          -0.039000000804662704
+        ],
+        "max": [
+          0.1469999998807907,
+          0.7799999713897705,
+          0.039000000804662704
+        ]
+      },
+      "materials": [
+        {
+          "name": "MAT_C1_CharacterAtlas",
+          "baseColor": "Export/Textures/T_C1_CharacterAtlas_BaseColor.png"
+        }
+      ],
+      "sha256": "fb9101d6630a2885927a49f1d177e91d52b19e892dd4b7ab8021c4ae49a6d44a"
+    },
+    {
+      "assetId": "eq.weapon.rust_cleaver01",
+      "kind": "weapon",
+      "model": "Export/FBX/Weapons/SM_C1_RustCleaver.fbx",
+      "source": "Source/Blender/Stage23_C1.blend",
+      "socket": "WeaponSocket_R",
+      "gripPivotXYZ": [
+        0,
+        0,
+        0
+      ],
+      "bladeAxisUnity": "+Y",
+      "triangleCount": 684,
+      "visualBoundsXYZ": {
+        "min": [
+          -0.0990000069141388,
+          -0.20178772509098053,
+          -0.039000000804662704
+        ],
+        "max": [
+          0.15800000727176666,
+          0.6899999976158142,
+          0.039000000804662704
+        ]
+      },
+      "materials": [
+        {
+          "name": "MAT_C1_CharacterAtlas",
+          "baseColor": "Export/Textures/T_C1_CharacterAtlas_BaseColor.png"
+        }
+      ],
+      "sha256": "2a97df6fd6e4d0fcaeae4115fa0b9b70f97b02386f7d789646555c9e68d71744"
+    }
+  ]
+}
