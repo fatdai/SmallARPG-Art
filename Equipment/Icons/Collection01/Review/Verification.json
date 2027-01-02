@@ -1,0 +1,75 @@
+{
+  "full-edit": {
+    "total": "312",
+    "passed": "312",
+    "failed": "0",
+    "skipped": "0",
+    "duration": "27.972303",
+    "start-time": "2027-01-01 15:32:35Z",
+    "end-time": "2027-01-01 15:33:03Z",
+    "results_sha256": "765f6ab8158fc1e84a6679385cb8f71e1177caadcb998d576d239a16da620d5e",
+    "relevant": []
+  },
+  "full-play": {
+    "total": "34",
+    "passed": "34",
+    "failed": "0",
+    "skipped": "0",
+    "duration": "4.0173337",
+    "start-time": "2027-01-01 15:33:18Z",
+    "end-time": "2027-01-01 15:33:22Z",
+    "results_sha256": "492d58bbe38c5d9d616b26a3a70c60025bfb0b0b28206a219b6c3a78901a554d",
+    "relevant": [
+      "CharacterPanelUsesTheActiveEquipmentSlots",
+      "EquipmentIconPagesCoverEveryItem",
+      "IronwallIconTrialLeavesInventoryUntouched",
+      "WildernessHeroPlaysAllTenActions"
+    ]
+  },
+  "album-shots": {
+    "total": "1",
+    "passed": "1",
+    "failed": "0",
+    "skipped": "0",
+    "duration": "2.3227082",
+    "start-time": "2027-01-01 15:31:59Z",
+    "end-time": "2027-01-01 15:32:02Z",
+    "results_sha256": "c94e1751dc12b0b981510e59cecf420312c518c5c63487732f7aff6a3d246b51",
+    "relevant": [
+      "EquipmentIconPagesCoverEveryItem"
+    ]
+  },
+  "unity": "2022.3.62f3c1",
+  "scene": "Assets/Game/Scenes/Maps/L_Wilderness.unity",
+  "pages": 22,
+  "screenshots": "Review/equipment-icons-01.png … 22.png",
+  "items": 154,
+  "bySlot": {
+    "武器": 27,
+    "头盔": 19,
+    "铠甲": 17,
+    "项链": 19,
+    "手镯": 19,
+    "戒指": 19,
+    "腰带": 17,
+    "靴子": 17
+  },
+  "entries": 254,
+  "bySource": {
+    "本轮独立重绘": 143,
+    "既有武器试稿复核采用": 3,
+    "已确认的铁壁样板": 8
+  },
+  "sizes": {
+    "1254": 153,
+    "1536": 1
+  },
+  "ui_widths": [
+    1570,
+    1280,
+    768,
+    390,
+    320
+  ],
+  "delivery_files_checked": 299
+}

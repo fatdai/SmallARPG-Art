@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>战士兵器谱 · 图标试装</title>
+<style>
+:root{color-scheme:dark;--gold:#eec374;--muted:#b2c0c7;--ivory:#fff1d3;--edge:#947042;--serif:'STSong','SimSun',serif;--plate:#423528}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 0,#233139,#141d24 55%,#10161c);color:var(--ivory);font:14px/1.55 'Microsoft YaHei UI','Microsoft YaHei',sans-serif;min-height:100vh}
+h1,h2,p,figure{margin:0}
+button,a,input{color:inherit;font:inherit}
+button{border:0;padding:0;background:none;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid #ffe39e;outline-offset:2px}
+main{width:min(1028px,calc(100% - 32px));margin:auto;padding:23px 0 15px}
+header,footer,.title,.logo,.smallrow,.tray,.mini,.meta,.line,.dialog-bar{display:flex;align-items:center}
+header,.title,footer,.dialog-bar,.line{justify-content:space-between}
+header{gap:16px;flex-wrap:wrap}
+.logo{gap:14px}
+.stamp{display:grid;place-items:center;background:#943e2b;outline:1px solid #ecc393;outline-offset:-4px;color:#ffecd0;font:700 26px var(--serif);height:45px;width:42px}
+h1{font:700 27px/1.3 var(--serif);letter-spacing:2px}
+small{color:var(--gold);font:11px/1.5 Georgia,serif;letter-spacing:2.3px}
+.guidance,footer,.dim{color:var(--muted);font-size:13px}
+.shelf{display:grid;grid-template-columns:repeat(3,1fr);margin:21px 0;position:relative;background:linear-gradient(90deg,#161f26,#202c34,#161f26);border-block:1px solid #6f5d44}
+.art{display:flex;align-items:center;justify-content:center;gap:17px;padding:14px 7px;text-decoration:none;background:radial-gradient(ellipse at 34% 50%,#8193a529,transparent 70%);position:relative}
+.art+.art:before{content:"";position:absolute;top:14%;left:0;height:72%;width:1px;background:linear-gradient(transparent,#957b54a1,transparent)}
+.art:hover{background-color:#4457603d}
+.art img{width:148px;height:148px;object-fit:contain;transition:transform .2s}
+.art:hover img{transform:scale(1.04)}
+.art div{min-width:106px;text-align:left}
+.art b{display:block;font:700 22px/1.6 var(--serif);letter-spacing:1px}
+.art em{font-size:12px;font-style:normal;display:block;margin-top:8px;color:var(--muted)}
+.art span{font-size:12px;color:var(--gold);letter-spacing:1px}
+.panels{display:grid;grid-template-columns:504px 504px;gap:20px}
+.panel{padding:0 20px 19px;width:504px;background:rgba(13,21,29,.906);box-shadow:inset 0 0 0 1px var(--edge);position:relative}
+.panel:before,.panel:after{content:"";width:32px;height:2px;background:var(--gold);position:absolute}
+.panel:before{left:0;top:0}.panel:after{right:0;bottom:0}
+.title{height:56px;gap:12px}
+.title h2{font:500 22px 'Microsoft YaHei UI','Microsoft YaHei',sans-serif;letter-spacing:3px;color:var(--gold)}
+.title .size{font-family:Consolas,monospace;font-size:13px;letter-spacing:1px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(6,73px);gap:5px}
+.cell{width:73px;height:73px;position:relative;background:#1d252c}
+.cell img{width:64px;height:64px;position:absolute;left:4px;top:4px;object-fit:contain}
+.cell.full{background:#383a3c}
+.cell[aria-pressed=true]{background:var(--edge)}
+.cell.full:hover{box-shadow:inset 0 0 0 1px var(--gold)}
+.list{display:grid;gap:5px}
+.gear{position:relative;width:464px;height:41px;background:var(--plate);font-size:18px;color:var(--gold);white-space:pre;line-height:41px;text-align:center}
+.gear img{position:absolute;left:14px;top:1px;width:39px;height:39px;object-fit:contain}
+.line{border-top:1px solid var(--edge);padding-top:12px;margin-top:16px;min-height:36px}
+#empty{color:var(--gold);padding:3px 6px}
+#empty:disabled{visibility:hidden}
+#chosen{color:var(--ivory)}
+.undercap{display:flex;justify-content:space-between;align-items:center;margin:15px 0 8px;color:var(--muted);font-size:13px}
+.tray{justify-content:space-between;gap:5px}
+.mini{flex:1;height:41px;color:var(--gold);background:var(--plate);font-size:15px;gap:8px;text-align:left}
+.mini img{margin-left:14px;width:39px;height:39px;object-fit:contain}
+.mini:hover{box-shadow:inset 0 0 0 1px var(--gold)}
+footer{margin:16px 0 0;gap:14px;flex-wrap:wrap;font-size:12px}
+footer a{color:var(--gold);text-decoration:none}
+dialog{width:min(720px,95vw);padding:0;color:var(--ivory);border:1px solid var(--edge);background:#121b22}
+dialog::backdrop{background:#050810cb}
+.dialog-bar{padding:12px 16px}
+.dialog-bar strong{font:700 21px var(--serif)}
+.dialog-bar a,.dialog-bar button{padding:5px 10px;color:var(--gold);font-size:14px}
+#zoom{display:block;width:100%;height:min(65vh,650px);object-fit:contain;background:#232b33}
+#zoom.light{background:#e7e2d9}
+#zoom.check{background:repeating-conic-gradient(#51545a 0 25%,#393d43 0 50%) 0 0/24px 24px}
+@media(max-width:1070px){main{max-width:770px}.panels{grid-template-columns:504px;justify-content:center}.art{flex-direction:column;gap:0}.art img{width:122px;height:122px}.art div{text-align:center}.art b{font-size:18px}.art em{display:none}}
+@media(max-width:540px){main{width:calc(100% - 18px);padding:13px 0}.shelf{margin:14px 0}.art img{width:27vw;height:27vw}.art div{min-width:0}.art{padding:10px 1px}.art b{font-size:16px}.panels{grid-template-columns:100%;gap:14px}.panel{width:100%;padding:0 10px 14px}.over{overflow:auto;max-width:100%;padding:1px 0}.gear{width:100%}.mini{flex-direction:column;height:auto;padding:5px 0;gap:4px;font-size:13px}.mini img{margin:0}.title{height:46px}.title h2{font-size:19px}.line{align-items:start;gap:8px;flex-direction:column}.line button{align-self:end}.dialog-bar{padding:8px;flex-wrap:wrap}.guidance{font-size:12px}header{gap:8px}h1{font-size:23px}}
+</style>
+<main>
+<header><div class="logo"><div class="stamp" aria-hidden="true">武</div><div><h1>战士武器 · 图标试装</h1><small>SMALL ARPG　/　01</small></div></div>
+<p class="guidance">点上方大图查看原图，点背包里的武器试装。</p></header>
+<section class="shelf" id="shelf" aria-label="武器原图"></section>
+<div class="panels">
+<section class="panel">
+<div class="title"><h2>背包</h2><span class="size">64 × 64</span></div>
+<div class="over"><div class="grid" id="bag" aria-label="背包格子"></div></div>
+<div class="line"><div id="chosen" aria-live="polite"></div><button id="empty">取消选择</button></div>
+</section>
+<section class="panel">
+<div class="title"><h2>装备栏</h2><span class="size">39 × 39</span></div>
+<div class="list">
+<div id="weapon" class="gear" aria-live="polite"></div>
+<div class="gear">头盔      空</div>
+<div class="gear">战甲      空</div>
+<div class="gear">项链      空</div>
+<div class="gear">戒指      空</div>
+</div>
+<div class="undercap"><span>武器位对照</span><span>同一栏位的三种效果</span></div>
+<div class="tray" id="mini"></div>
+</section>
+</div>
+<footer><span>本地模拟　·　按 1600 × 900 参考界面展示。浏览器缩放 100% 时查看原尺寸。</span><a href="图标制作记录.md" target="_blank">图标制作记录 ↗</a></footer>
+</main>
+<dialog id="detail" aria-labelledby="title">
+<div class="dialog-bar"><strong id="title"></strong><div><button id="tone">换底色</button><a id="link" target="_blank" rel="noopener">透明原图 ↗</a><button id="close">关闭 ×</button></div></div>
+<img id="zoom" alt="">
+</dialog>
+<script>
+const weapons=[{"src":"item.normal.warrior.weapon.t1_Icon_01.png","n":"铁剑","t":"T1","g":"普通","id":"item.normal.warrior.weapon.t1","stats":"攻击 +12　生命上限 +10"},{"src":"item.normal.warrior.weapon.t3_Icon_01.png","n":"裁决","t":"T3","g":"普通","id":"item.normal.warrior.weapon.t3","stats":"攻击 +40　生命上限 +35"},{"src":"item.set.warrior.wargod.weapon_Icon_01.png","n":"炼狱战斧","t":"T5","g":"战神套","id":"item.set.warrior.wargod.weapon","stats":"攻击 +90　破甲 +8%　暴击率 +3%"}];
+const $=id=>document.getElementById(id),bag=$('bag'),dlg=$('detail');
+let selected=-1,base=0;
+// 放大原图时只切换底色，保留透明边缘。
+function view(i){
+ const w=weapons[i];$('title').textContent=w.n;$('zoom').src=w.src;$('zoom').alt=w.n;
+ $('link').href=w.src;dlg.showModal();
+}
+// 选择同一武器位的试装图，保留背包内的样本。
+function equip(i){
+ selected=i;
+ [...bag.querySelectorAll('button')].forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+ if(i>=0){
+  const w=weapons[i];
+  $('weapon').innerHTML='<img alt="" src="'+w.src+'">武器      '+w.n;
+  $('chosen').textContent=w.n+'　·　'+w.stats;
+ }else $('chosen').textContent='选择武器，预览穿戴效果';
+ $('empty').disabled=i<0;
+}
+weapons.forEach((w,i)=>{
+ const b=document.createElement('button');b.className='art';b.innerHTML='<img src="'+w.src+'" alt=""><div><span>'+w.t+' · '+w.g+'</span><b>'+w.n+'</b><em>查看原图 ↗</em></div>';b.onclick=()=>view(i);$('shelf').append(b);
+ const cell=document.createElement('button');cell.className='cell full';cell.innerHTML='<img src="'+w.src+'" alt="'+w.n+'">';cell.onclick=()=>equip(i);bag.append(cell);
+ const sm=document.createElement('button');sm.className='mini';sm.innerHTML='<img alt="" src="'+w.src+'">'+w.n;sm.onclick=()=>equip(i);$('mini').append(sm);
+});
+for(let i=3;i<24;i++){const b=document.createElement('div');b.className='cell';b.onclick=()=>equip(-1);bag.append(b)}
+$('empty').onclick=()=>equip(-1);
+$('tone').onclick=()=>{$('zoom').className=['','light','check'][++base%3]};
+$('close').onclick=()=>dlg.close();
+dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+document.onkeydown=e=>{if(!dlg.open&&['1','2','3'].includes(e.key))equip(Number(e.key)-1)};
+equip(2);
+</script>
+</html>

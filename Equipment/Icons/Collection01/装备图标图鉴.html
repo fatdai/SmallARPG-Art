@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>断钟古道 · 装备图鉴</title>
+<style>
+:root{color-scheme:dark;--ink:#0d151e;--deep:#111e29;--line:#2a3c4b;--paper:#f1eddf;--muted:#abbaca;--gold:#edc48a}
+*{box-sizing:border-box}
+body{margin:0;color:var(--paper);background:var(--ink);font:15px/1.6 "Microsoft YaHei",sans-serif}
+main{width:min(1512px,94%);margin:auto;padding:24px 0 35px}
+header,nav,.bar,.identity,.legend,.line,.kind,.borders,.scale,.dim,.actions,.bottom{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+header,.line,.bottom,.bar{justify-content:space-between}
+header{padding:0 0 20px;border-bottom:1px solid #755d40}
+.identity{gap:16px}
+.seal{font:600 18px/1.22 KaiTi,SimSun,serif;border:1px solid #d29572;outline:1px solid #9d5139;outline-offset:3px;color:#ffedd1;background:#852f21;padding:3px 6px}
+h1,h2,h3,.tile strong{font-family:STSong,SimSun,serif;margin:0;font-weight:600}
+h1{font-size:34px;letter-spacing:.1em;line-height:1.22}
+h2{font-size:23px;letter-spacing:.05em}
+h3{font-size:29px;letter-spacing:.05em}
+small,.sub,.bottom{font-size:13px;color:var(--muted)}
+button,select,input,a{font:inherit;color:inherit}
+button,select,input{border:1px solid var(--line);background:var(--deep);padding:7px 14px;border-radius:5px}
+button,select,a{cursor:pointer}
+button:hover,select:hover,a:hover{color:var(--gold);border-color:#ba9667}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+button[aria-pressed=true]{background:#423524;border-color:#a58150;color:var(--gold)}
+a{color:var(--gold);text-underline-offset:4px}
+select{min-width:116px}
+input{width:262px;max-width:100%;min-width:120px}
+#controls{flex:1 1 738px}
+input::placeholder{color:#95a5b7}
+.bar{padding:16px 0}
+nav,.actions{gap:7px}
+.actions button,.actions select,.actions input,nav button{font-size:14px;min-height:40px}
+.line{padding:10px 0 11px}
+.kind{gap:12px}
+.kind h2{color:var(--gold)}
+.kind h2:before{content:"";width:8px;height:8px;display:inline-block;vertical-align:middle;margin-right:13px;transform:rotate(45deg);background:#b88a55}
+.group{margin-bottom:15px;break-inside:avoid}
+.tiles{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px}
+.tile{display:flex;flex-direction:column;justify-content:space-between;position:relative;align-items:stretch;overflow:hidden;border:1px solid var(--line);background:#13212e;border-radius:5px;min-width:0;padding:0}
+.tile[hidden],section[hidden],div[hidden],nav[hidden],a[hidden],span[hidden]{display:none!important}
+.tile strong{line-height:1.4;font-size:17px;letter-spacing:.025em;display:block}
+.legend{display:block;padding:7px 2px 9px;background:#162633;border-top:1px solid #2e3d49}
+.legend small{font-size:12px;color:#b6bfc8}
+.item{flex:1;width:100%;aspect-ratio:1.12;display:grid;place-items:center;background:radial-gradient(ellipse at 48% 55%,#344859 0,#1b2b3b 58%,#121e29 100%)}
+.item img{display:block;width:78%;aspect-ratio:1;object-fit:contain}
+.tile:hover{border-color:#c9a164}
+.tile:hover img{filter:brightness(1.11)}
+[data-scale="64"] .item,[data-scale="39"] .item{aspect-ratio:auto;min-height:95px;background:#101c27}
+[data-scale="64"] .item img,[data-scale="39"] .item img{box-sizing:content-box}
+[data-scale="64"] .item img{width:64px;background:#383a3c;padding:4px 5px 5px 4px}
+[data-scale="39"] .item img{width:39px;background:#423528;padding:1px 14px}
+#pages img{display:block;width:100%;height:auto;margin-top:10px}
+#screenNav{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:20px 0 12px}
+#empty{margin:50px 0;text-align:center}
+.bottom{margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}
+dialog{background:#14212c;color:var(--paper);padding:22px;border:1px solid #516274;border-radius:7px;width:min(900px,95vw);max-height:95vh}
+dialog::backdrop{background:#050b11dd}
+.content{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);align-items:center;gap:24px;margin:16px 0}
+#art{display:block;object-fit:contain;width:100%;aspect-ratio:1;background:radial-gradient(#344859,#111f2c);border-radius:6px}
+#art.light{background:#ddd3c2}
+#stats{margin-top:12px;display:grid;grid-template-columns:auto 1fr;gap:4px 22px}
+#stats b{font-weight:500;color:var(--gold)}
+#alias{color:var(--muted);margin-top:6px}
+code{font-size:13px;word-break:break-all;color:#afc5d9}
+.size{display:block;min-width:72px;text-align:center}
+.size img{display:block;box-sizing:content-box;margin:0 auto 6px}
+.dim{margin:17px 0;align-items:flex-end}
+#bag{padding:4px 5px 5px 4px;background:#383a3c}
+#worn{padding:1px 14px;background:#423528}
+#sources{margin:14px 0 0}
+#sources a{margin-right:15px;font-size:14px}
+@media(min-width:1280px) and (max-width:1430px){.tiles{gap:8px}.tile strong{font-size:16px}.bar{gap:9px}.actions button,.actions select,.actions input{padding:6px 12px}}
+@media(max-width:1220px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:760px){main{width:94%;padding:17px 0}.tiles{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}h1{font-size:26px}.seal{font-size:14px}header{padding-bottom:12px}.bar{padding:12px 0}.tile strong{font-size:15px}.legend small{font-size:11px}select{min-width:0}.actions input{flex:1}nav button,.actions button,.actions select,.actions input,button,select,input{font-size:13px;padding:6px 9px;min-height:39px}.kind h2{font-size:20px}.content{grid-template-columns:1fr;gap:15px}dialog{padding:15px}#art{max-height:39vh}.dim{margin:12px 0}h3{font-size:23px}}
+@media(max-width:475px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}#controls select{flex:1}#controls input{min-width:100%}.sub{font-size:12px}#screenNav select{max-width:100%}.actions{gap:6px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="identity"><div class="seal">断钟<br>古道</div><div><h1>装备图鉴</h1><div class="sub">14 套装备　·　50 件普通装备　·　154 张独立图标</div></div></div>
+<nav id="modes" aria-label="图鉴模式">
+<button data-mode="all" aria-pressed="true">全部 154</button><button data-mode="set">套装 104</button><button data-mode="normal">普通 50</button><button data-mode="entries">图鉴条目 254</button><button data-mode="unity">Unity 实拍</button>
+</nav>
+</header>
+<section id="browse">
+<div class="bar">
+<div class="actions" id="controls">
+<input type="search" id="query" placeholder="搜名称、套装、原名或 ID" aria-label="搜索物品">
+<select id="role" aria-label="职业"><option value="">全部职业</option></select>
+<select id="slot" aria-label="部位"><option value="">全部部位</option></select>
+<select id="tier" aria-label="档位"><option value="">全部档位</option></select>
+<button id="clear">清空筛选</button>
+</div>
+<div class="actions" id="sizes"><small id="status" aria-live="polite"></small>
+<button data-size="full" aria-pressed="true">大图</button><button data-size="64">背包 64</button><button data-size="39">装备栏 39</button></div>
+</div>
+<div id="display" data-scale="full"></div>
+<div id="empty" hidden>没有符合条件的物品</div>
+</section>
+<section id="pages" hidden>
+<div id="screenNav"><button id="back">上一组</button><select id="page" aria-label="实拍分组"></select><button id="forward">下一组</button><a id="download" target="_blank" rel="noopener">查看 1600 × 900 原图 ↗</a></div>
+<a id="shotLink" target="_blank" rel="noopener"><img id="shot" alt="Unity 试装"></a>
+</section>
+<footer class="bottom"><span id="footnote">点选装备可查看大图和基础属性。普通装备的三种品质共用同一张原画。</span><a href="装备图标索引.csv">物品与图标映射 ↗</a></footer>
+</main>
+<dialog id="inspect" aria-labelledby="title">
+<div class="line"><h3 id="title"></h3><button id="close">关闭</button></div>
+<div class="content"><img id="art" alt=""><div>
+<div id="identity"></div><div id="alias"></div>
+<div id="stats"></div>
+<div class="dim">
+<div class="size"><img id="bag" height="64" width="64" alt=""><small>背包 64</small></div>
+<div class="size"><img id="worn" height="39" width="39" alt=""><small>装备栏 39</small></div>
+</div>
+<div id="variants" class="sub"></div><code id="key"></code>
+<div id="sources"><a id="origin" target="_blank" rel="noopener"></a><a id="runtime" target="_blank" rel="noopener">游戏用图 ↗</a></div>
+</div></div>
+<div class="bottom"><div class="actions"><button id="prev">上一件</button><button id="next">下一件</button></div><button id="contrast" aria-pressed="false">浅色底</button></div>
+</dialog>
+<script src="Catalog.js"></script>
+<script>
+const $=key=>document.getElementById(key)
+const quality={white:'白装',blue:'蓝装',yellow:'黄装',set:'套装'}
+const hues={white:'#e8e0cf',blue:'#6fb7ff',yellow:'#f2c14e',set:'#7ee0a1'}
+const terms={maxHealth:'生命上限',maxMana:'法力上限',attack:'攻击',defense:'防御',magicDefense:'魔法防御',magic:'魔法',taoism:'道术',attackSpeed:'攻击速度%',blockChance:'格挡率%',critChance:'暴击率%',critDamage:'暴击伤害%',armorPen:'破甲%',reflect:'反伤%',cooldownReduction:'冷却缩减%',spellPen:'法术穿透%',shieldPower:'护盾强度%',summonPower:'召唤物强化%',dotPower:'持续伤害增幅%',healingPower:'治疗强度%'}
+const slots=['武器','头盔','铠甲','项链','手镯','戒指','腰带','靴子']
+const roles=['战士','法师','道士','通用']
+const tiers=['T1','T2','T3','T4','T5']
+const sets=[...new Set(GEAR.map(x=>x.group).filter(x=>x!=='普通'))]
+const pages=[...sets,...tiers.map(t=>'普通 '+t),...roles.slice(0,3).map(r=>r+'武器')]
+const atlas=$('display')
+let mode='all',list=[],index=0
+// 浏览和 Unity 实拍按同一套分组规则排列。
+function group(row){
+ if(row.group!=='普通')return row.group
+ return row.slot==='武器'?row.role+'武器':'普通 '+row.tier
+}
+// 单件使用独立 ID，图鉴条目按品质展开，底图保持同一份。
+function draw(){
+ const word=$('query').value.trim().toLowerCase()
+ const view=document.createDocumentFragment()
+ list=[]
+ const byGroup=new Map(pages.map(k=>[k,[]]))
+ for(const row of GEAR){
+  if(mode==='set'&&row.group==='普通'||mode==='normal'&&row.group!=='普通')continue
+  if(['tier','role','slot'].some(k=>$(k).value&&$(k).value!==row[k]))continue
+  const names=[row.id,row.designName,row.name,row.group,row.role,row.slot,row.tier]
+  const matches=[...names,...row.variants.flatMap(v=>[v.id,quality[v.quality]])].join(' ').toLowerCase()
+  if(!matches.includes(word))continue
+  const data=mode==='entries'?row.variants:[null]
+  for(const variant of data){
+   if(variant&&![...names,variant.id,quality[variant.quality]].join(' ').toLowerCase().includes(word))continue
+   byGroup.get(group(row)).push({row,variant})
+  }
+ }
+ for(const [name,items] of byGroup){
+  if(!items.length)continue
+  const section=document.createElement('section')
+  section.className='group'
+  const r=items[0].row
+  const tag=r.group==='普通'&&r.slot==='武器'?'普通装备':r.role+'　'+r.tier+'　'+r.level+' 级'
+  section.innerHTML='<div class="line"><div class="kind"><h2>'+name+'</h2><small>'+tag+'</small></div></div><div class="tiles"></div>'
+  const zone=section.querySelector('.tiles')
+  for(const record of items){
+   const {row,variant}=record
+   const i=list.push(record)-1
+   const button=document.createElement('button')
+   const label=variant?'<small style="color:'+hues[variant.quality]+'">'+quality[variant.quality]+' · '+row.slot+'</small>':'<small>'+row.tier+'　'+row.slot+'</small>'
+   button.className='tile'
+   button.dataset.key=variant?variant.id:row.id
+   button.innerHTML='<span class="item"><img loading="lazy" src="Sprites/'+row.id+'.png" alt=""></span><span class="legend"><strong>'+row.name+'</strong>'+label+'</span>'
+   button.onclick=()=>inspect(i)
+   zone.append(button)
+  }
+  view.append(section)
+ }
+ atlas.replaceChildren(view)
+ $('empty').hidden=!!list.length
+ $('status').textContent=list.length+(mode==='entries'?' 条':' 件')
+}
+// 用正式的 256 像素版本核对小图，点击大图链接可打开透明源件。
+function inspect(i){
+ index=(i+list.length)%list.length
+ const {row:r,variant}=list[index]
+ $('title').textContent=r.name
+ $('identity').textContent=r.group+'　'+r.role+'　'+r.tier+'　'+r.slot
+ $('alias').textContent=r.designName===r.name?'':'原策划名　'+r.designName
+ $('stats').replaceChildren()
+ for(const [k,v]of Object.entries(r.stats)){
+  const name=document.createElement('span'),value=document.createElement('b'),term=terms[k]
+  name.textContent=term.replace('%','')
+  value.textContent='+'+v+(term.endsWith('%')?'%':'')
+  $('stats').append(name,value)
+ }
+ const icon='Sprites/'+r.id+'.png'
+ $('art').src=$('origin').href=r.source
+ $('art').alt=r.name
+ $('origin').textContent='透明原图 '+r.res+' px ↗'
+ $('bag').src=$('worn').src=$('runtime').href=icon
+ $('key').textContent=variant?variant.id:r.id
+ $('variants').textContent=variant?quality[variant.quality]+' · 基础属性':r.group==='普通'?'白装、蓝装、黄装共图':'套装部件'
+ if(!$('inspect').open)$('inspect').showModal()
+}
+// 预览固定分辨率的真实截图。
+function showPage(n){
+ const page=(n+pages.length)%pages.length
+ $('page').selectedIndex=page
+ const path='Review/equipment-icons-'+String(page+1).padStart(2,'0')+'.png'
+ $('shot').src=$('download').href=$('shotLink').href=path
+ $('shot').alt=pages[page]+' · Unity 实拍'
+}
+for(const [id,values]of [['role',roles],['slot',slots],['tier',tiers]]){
+ for(const val of values)$(id).add(new Option(val,val))
+ $(id).onchange=draw
+}
+$('query').oninput=draw
+$('clear').onclick=()=>{for(const id of ['role','tier','slot','query'])$(id).value='';draw()}
+for(const b of document.querySelectorAll('[data-mode]'))b.onclick=()=>{
+ mode=b.dataset.mode
+ for(const x of document.querySelectorAll('[data-mode]'))x.setAttribute('aria-pressed',String(b===x))
+ $('browse').hidden=mode==='unity'
+ $('pages').hidden=mode!=='unity'
+ $('footnote').textContent=mode==='unity'?'大地图编辑器图标试装，穿戴操作仅用于界面预览。':'点选装备可查看原图和基础属性。普通装备的三种品质共用同一张底图。'
+ if(mode==='unity')showPage($('page').selectedIndex)
+ else draw()
+}
+for(const b of document.querySelectorAll('[data-size]'))b.onclick=()=>{
+ atlas.dataset.scale=b.dataset.size
+ for(const x of document.querySelectorAll('[data-size]'))x.setAttribute('aria-pressed',String(b===x))
+}
+pages.forEach((p,i)=>$('page').add(new Option(String(i+1).padStart(2,'0')+'　'+p,String(i))))
+$('page').onchange=()=>showPage($('page').selectedIndex)
+$('back').onclick=()=>showPage($('page').selectedIndex-1)
+$('forward').onclick=()=>showPage($('page').selectedIndex+1)
+$('next').onclick=()=>inspect(index+1)
+$('prev').onclick=()=>inspect(index-1)
+$('inspect').onkeydown=e=>{if(e.key==='ArrowLeft')inspect(index-1);if(e.key==='ArrowRight')inspect(index+1)}
+$('close').onclick=()=>$('inspect').close()
+$('contrast').onclick=()=>$('contrast').setAttribute('aria-pressed',String($('art').classList.toggle('light')))
+draw()
+</script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+{
+  "capture": {
+    "total": "1",
+    "passed": "1",
+    "failed": "0",
+    "skipped": "0",
+    "result": "Passed",
+    "start-time": "2027-01-01 14:53:37Z",
+    "end-time": "2027-01-01 14:53:38Z",
+    "duration": "0.751577",
+    "evidence_sha256": "ecf9222fa90969963edf4813446e3e213cf165ab32921ba2d1c308f3dd96db60",
+    "sample_tests": [
+      "IronwallIconTrialLeavesInventoryUntouched"
+    ]
+  },
+  "icons-edit": {
+    "total": "312",
+    "passed": "312",
+    "failed": "0",
+    "skipped": "0",
+    "result": "Passed",
+    "start-time": "2027-01-01 14:53:51Z",
+    "end-time": "2027-01-01 14:54:18Z",
+    "duration": "27.8921958",
+    "evidence_sha256": "f7d990301c3bd0efc85db7a7dfb333b6d490114b5dfd64e3fe06621f809b72e5",
+    "sample_tests": [
+      "EveryCharacterOfTheSingleMapHudIsInThePinnedFont"
+    ]
+  },
+  "icons-play": {
+    "total": "33",
+    "passed": "33",
+    "failed": "0",
+    "skipped": "0",
+    "result": "Passed",
+    "start-time": "2027-01-01 14:54:34Z",
+    "end-time": "2027-01-01 14:54:38Z",
+    "duration": "3.9629365",
+    "evidence_sha256": "abaff6accf9793e0f7232b0fd73dff142f46411bea6d60eb457ed6a2d3d54b82",
+    "sample_tests": [
+      "CharacterPanelUsesTheActiveEquipmentSlots",
+      "IronwallIconTrialLeavesInventoryUntouched",
+      "WildernessHeroPlaysAllTenActions"
+    ]
+  },
+  "sizes": [
+    "HUD CAPTURE 1280x720 scale 0.8",
+    "HUD CAPTURE 1600x900 scale 1",
+    "HUD CAPTURE 1920x1080 scale 1.2"
+  ]
+}

@@ -1,0 +1,10 @@
+﻿装备ID,美术仓相对路径,文件SHA256,v02适配槽,总帧数,右手相交帧数,右手相交区间,其他身体相交帧数,其他身体相交区间,最低点米,最低帧,低于地面帧数,低于地面区间
+item.normal.warrior.weapon.t1,Equipment/Warrior/Weapons/01_IronSword/Blender/C/IronSword_C.glb,ce526a2bce1eda6f793a5f4021a6802f26872dec3909be6e0ebd64fe46a644ee,1,201,0,无,0,无,0.49696,37,0,无
+item.set.warrior.ironwall.weapon,Equipment/Warrior/Weapons/02_IronwallSword/Blender/IronwallSword.glb,1842294240953dc6ccf97e1bcde24dd9ca96c867ff8cc3c8ccc9a964c9b37ab1,原点直挂,201,201,1-201,0,无,0.47669,37,0,无
+item.normal.warrior.weapon.t2,Equipment/Warrior/Weapons/03_SteelAxe/Blender/SteelAxe.glb,14dbf1af45481d9e0154fd3b088b0e17e20ad008a5d771be22d2d582244cd133,2,201,201,1-201,0,无,0.25573,181,0,无
+item.set.warrior.tiger.weapon,Equipment/Warrior/Weapons/04_TigerAxe/Blender/TigerAxe.glb,8ea9393c565d2bf2ee4234a1f1a87884eca46481801703cba8a8a346ae29c956,原点直挂,201,201,1-201,0,无,0.181,181,0,无
+item.normal.warrior.weapon.t3,Equipment/Warrior/Weapons/05_Judgment/Blender/Judgment.glb,d45b8e73de0c26af6c7d1330d72073ec63cdd27bbdeb1838e602cb9c569a048e,3,201,201,1-201,0,无,0.32486,37,0,无
+item.set.warrior.zhenyue.weapon,Equipment/Warrior/Weapons/06_ZhenyueAxe/Blender/ZhenyueAxe.glb,5f3d7e2b4e7f72889ddd61d92b0bf36529de61135eaa02509d13539e7b3887be,原点直挂,201,201,1-201,2,184-185,0.0666,37,0,无
+item.normal.warrior.weapon.t4,Equipment/Warrior/Weapons/07_FrostCleaver/Blender/FrostCleaver.glb,b63e62e2a3dc408eb8e0f1e68902167059174beaa20fe14d062a4f8832c5cc52,原点直挂,201,201,1-201,0,无,0.28671,37,0,无
+item.normal.warrior.weapon.t5,Equipment/Warrior/Weapons/08_ChixiaoAxe/Blender/ChixiaoAxe.glb,c2e1f51f2b4d2f53745b782f77326f49f824b0be1604df20074086af1d685fa5,原点直挂,201,201,1-201,0,无,0.07359,37,0,无
+item.set.warrior.wargod.weapon,Equipment/Warrior/Weapons/09_InfernoAxe/Blender/InfernoAxe.glb,d4deed8e6d42427b9b6566e77698e05ed381e19afb3bc13e58b450e41c1f98a9,原点直挂,201,201,1-201,3,183-185,-0.06336,37,168,1-161 180-182 198-201
