@@ -1,0 +1,18 @@
+{
+  "vertices": 4317,
+  "triangles": 8388,
+  "materials": 10,
+  "glb_verified": true,
+  "item": "item.normal.taoist.weapon.t2",
+  "name": "青竹拂尘",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 0.4845534861087799,
+  "butt_m": -0.1120000034570694,
+  "type": "拂尘",
+  "roll_deg": -44,
+  "source_label": "青竹符剑"
+}

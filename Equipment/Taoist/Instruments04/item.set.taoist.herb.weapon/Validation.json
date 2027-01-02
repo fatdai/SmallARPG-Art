@@ -1,0 +1,33 @@
+{
+  "vertices": 3291,
+  "triangles": 6332,
+  "materials": 12,
+  "glb_verified": true,
+  "item": "item.set.taoist.herb.weapon",
+  "name": "青囊药葫芦",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 0.6152364015579224,
+  "butt_m": -0.1120000034570694,
+  "type": "药葫芦",
+  "roll_deg": 0,
+  "source_label": "青囊道剑",
+  "head_roll_deg": 0,
+  "revision": 4,
+  "dimensions": {
+    "grip_vertices": 768,
+    "base_mm": [
+      203.1,
+      175.9,
+      503.0
+    ],
+    "current_mm": [
+      361.5,
+      292.6,
+      727.2
+    ]
+  }
+}

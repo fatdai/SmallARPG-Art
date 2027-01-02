@@ -1,0 +1,15 @@
+{
+  "vertices": 1382,
+  "triangles": 2644,
+  "materials": 4,
+  "glb_verified": true,
+  "item": "item.set.mage.frost.weapon",
+  "name": "霜华法杖",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 1.2050000429153442,
+  "butt_m": -0.5120000243186951
+}

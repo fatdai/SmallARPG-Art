@@ -1,0 +1,15 @@
+{
+  "vertices": 1671,
+  "triangles": 3218,
+  "materials": 8,
+  "glb_verified": true,
+  "item": "item.set.taoist.taixu.weapon",
+  "name": "太虚道剑",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 1.0160000324249268,
+  "butt_m": -0.18386879563331604
+}

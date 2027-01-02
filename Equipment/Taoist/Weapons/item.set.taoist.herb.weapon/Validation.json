@@ -1,0 +1,15 @@
+{
+  "vertices": 1544,
+  "triangles": 2976,
+  "materials": 5,
+  "glb_verified": true,
+  "item": "item.set.taoist.herb.weapon",
+  "name": "青囊道剑",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 0.8580194115638733,
+  "butt_m": -0.2070000022649765
+}

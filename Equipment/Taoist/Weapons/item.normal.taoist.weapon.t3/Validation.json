@@ -1,0 +1,15 @@
+{
+  "vertices": 1064,
+  "triangles": 2072,
+  "materials": 6,
+  "glb_verified": true,
+  "item": "item.normal.taoist.weapon.t3",
+  "name": "玄玉道剑",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 0.9020000100135803,
+  "butt_m": -0.16300000250339508
+}

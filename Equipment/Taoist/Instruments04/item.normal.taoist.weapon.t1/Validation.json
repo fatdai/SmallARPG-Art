@@ -1,0 +1,33 @@
+{
+  "vertices": 2309,
+  "triangles": 4420,
+  "materials": 9,
+  "glb_verified": true,
+  "item": "item.normal.taoist.weapon.t1",
+  "name": "桃木敕令",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 0.56659996509552,
+  "butt_m": -0.21036384999752045,
+  "type": "令牌",
+  "roll_deg": -55,
+  "source_label": "桃木剑",
+  "head_roll_deg": -38,
+  "revision": 4,
+  "dimensions": {
+    "grip_vertices": 768,
+    "base_mm": [
+      118.3,
+      46.8,
+      539.4
+    ],
+    "current_mm": [
+      209.9,
+      115.9,
+      777.0
+    ]
+  }
+}

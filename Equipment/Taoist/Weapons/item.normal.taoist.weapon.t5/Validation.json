@@ -1,0 +1,15 @@
+{
+  "vertices": 2172,
+  "triangles": 4160,
+  "materials": 5,
+  "glb_verified": true,
+  "item": "item.normal.taoist.weapon.t5",
+  "name": "太乙神剑",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 0.996999979019165,
+  "butt_m": -0.17499999701976776
+}

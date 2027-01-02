@@ -1,0 +1,18 @@
+{
+  "vertices": 3713,
+  "triangles": 7036,
+  "materials": 10,
+  "glb_verified": true,
+  "item": "item.set.taoist.crane.weapon",
+  "name": "灵鹤羽扇",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 0.3924722969532013,
+  "butt_m": -0.23490968346595764,
+  "type": "羽扇",
+  "roll_deg": -35,
+  "source_label": "灵鹤符剑"
+}

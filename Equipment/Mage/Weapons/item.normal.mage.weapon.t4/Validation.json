@@ -1,0 +1,15 @@
+{
+  "vertices": 1106,
+  "triangles": 2130,
+  "materials": 4,
+  "glb_verified": true,
+  "item": "item.normal.mage.weapon.t4",
+  "name": "星陨法杖",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 1.2068400382995605,
+  "butt_m": -0.5120000243186951
+}

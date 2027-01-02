@@ -1,0 +1,15 @@
+{
+  "vertices": 1849,
+  "triangles": 3588,
+  "materials": 4,
+  "glb_verified": true,
+  "item": "item.normal.mage.weapon.t5",
+  "name": "苍穹法杖",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 1.305999994277954,
+  "butt_m": -0.5120000243186951
+}

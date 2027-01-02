@@ -1,0 +1,33 @@
+{
+  "vertices": 4317,
+  "triangles": 8388,
+  "materials": 10,
+  "glb_verified": true,
+  "item": "item.normal.taoist.weapon.t2",
+  "name": "青竹拂尘",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 0.8034141063690186,
+  "butt_m": -0.1120000034570694,
+  "type": "拂尘",
+  "roll_deg": -44,
+  "source_label": "青竹符剑",
+  "head_roll_deg": -44,
+  "revision": 4,
+  "dimensions": {
+    "grip_vertices": 768,
+    "base_mm": [
+      252.7,
+      99.3,
+      596.6
+    ],
+    "current_mm": [
+      490.3,
+      170.9,
+      915.4
+    ]
+  }
+}

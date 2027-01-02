@@ -1,0 +1,18 @@
+{
+  "vertices": 2647,
+  "triangles": 5144,
+  "materials": 6,
+  "glb_verified": true,
+  "item": "item.normal.taoist.weapon.t3",
+  "name": "玄玉如意",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 0.4180000126361847,
+  "butt_m": -0.21712560951709747,
+  "type": "如意",
+  "roll_deg": -52,
+  "source_label": "玄玉道剑"
+}

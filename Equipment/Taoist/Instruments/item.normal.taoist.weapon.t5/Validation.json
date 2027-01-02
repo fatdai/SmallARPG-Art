@@ -1,0 +1,18 @@
+{
+  "vertices": 4058,
+  "triangles": 7724,
+  "materials": 11,
+  "glb_verified": true,
+  "item": "item.normal.taoist.weapon.t5",
+  "name": "太乙七星灯",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 0.4860000014305115,
+  "butt_m": -0.1120000034570694,
+  "type": "莲灯",
+  "roll_deg": 0,
+  "source_label": "太乙神剑"
+}

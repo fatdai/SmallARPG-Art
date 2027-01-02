@@ -1,0 +1,15 @@
+{
+  "vertices": 726,
+  "triangles": 1400,
+  "materials": 2,
+  "glb_verified": true,
+  "item": "item.normal.mage.weapon.t1",
+  "name": "榆木法杖",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 1.1271966695785522,
+  "butt_m": -0.5120000243186951
+}

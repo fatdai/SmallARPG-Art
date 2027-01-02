@@ -1,0 +1,15 @@
+{
+  "vertices": 1108,
+  "triangles": 2144,
+  "materials": 7,
+  "glb_verified": true,
+  "item": "item.set.taoist.turtle.weapon",
+  "name": "玄龟道剑",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 0.9240000247955322,
+  "butt_m": -0.18313489854335785
+}

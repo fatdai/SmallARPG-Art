@@ -1,0 +1,15 @@
+{
+  "vertices": 2000,
+  "triangles": 3816,
+  "materials": 9,
+  "glb_verified": true,
+  "item": "item.set.taoist.crane.weapon",
+  "name": "灵鹤符剑",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 0.8849999904632568,
+  "butt_m": -0.18386879563331604
+}

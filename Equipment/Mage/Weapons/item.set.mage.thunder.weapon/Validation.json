@@ -1,0 +1,15 @@
+{
+  "vertices": 926,
+  "triangles": 1784,
+  "materials": 4,
+  "glb_verified": true,
+  "item": "item.set.mage.thunder.weapon",
+  "name": "紫电法杖",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 1.2649229764938354,
+  "butt_m": -0.5120000243186951
+}

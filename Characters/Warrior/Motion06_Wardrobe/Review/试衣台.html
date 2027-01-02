@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>战士试衣台 · 断钟古道</title>
+<style>
+:root{color-scheme:dark;--paper:#f3ebd9;--quiet:#adb6bf;--line:#35414b;--leaf:#f4c789;--stage:#142534;--base:#0d151e}
+*{box-sizing:border-box}
+body{background:var(--base);color:var(--paper);font:15px/1.5 "Microsoft YaHei",sans-serif;margin:0}
+header,main,footer{max-width:1330px;margin:auto;padding-inline:clamp(14px,4vw,64px)}
+header,.brand,.row,.time,.spread,.options{display:flex;align-items:center}
+header{height:78px;border-bottom:1px solid var(--line);justify-content:space-between}
+.brand{gap:16px}.brand i{font:700 16px/1.1 "KaiTi",serif;background:#9b382a;color:#fff3db;border:1px solid #cf8b6a;letter-spacing:1.5px;padding:5px;border-radius:3px}
+h1,h2,h3,p{margin:0}h1,h2{font-family:"STSong","SimSun",serif;letter-spacing:.13em}h1{font-size:24px}h2{font-size:27px}
+small,footer,.notes{font-size:13px;color:var(--quiet)}button,input,select{font:inherit;color:inherit;accent-color:var(--leaf)}
+button{background:transparent;border:1px solid var(--line);border-radius:6px;padding:8px 13px}
+button,select,input{cursor:pointer}button:hover{color:var(--leaf);border-color:var(--leaf)}
+button[aria-pressed=true],#play{background:var(--leaf);border-color:var(--leaf);color:#271b10;font-weight:600}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--leaf);outline-offset:3px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 325px;gap:clamp(20px,3vw,50px);padding-block:24px}
+.stage{position:relative;width:100%;aspect-ratio:9/8;overflow:hidden;background:var(--stage);border-radius:12px;max-height:68vh}
+.viewport{position:absolute;inset:0;aspect-ratio:9/8;margin:auto;max-width:100%;max-height:100%;overflow:hidden}
+video{position:absolute;inset:0 auto 0 0;width:300%;height:100%;display:block;transform:translateX(0);object-fit:fill}
+video[hidden]{display:none}
+.row{gap:7px;flex-wrap:wrap}
+.spread{justify-content:space-between;gap:7px;flex-wrap:wrap}
+.badge{position:absolute;top:17px;left:18px;font-size:13px;background:#0b121abe;padding:4px 10px;letter-spacing:1px;border-radius:4px}
+#phase{color:var(--leaf)}
+.time{gap:14px;padding-block:15px}.time input{flex:1;min-width:0}.time output{font-size:13px;color:#e5e4da;font-variant-numeric:tabular-nums}
+#play{min-width:72px}
+select{background:var(--stage);padding:7px;border-radius:5px;border:1px solid var(--line)}
+h3{font-weight:500;color:var(--quiet);font-size:13px;letter-spacing:.1em;margin:17px 0 10px}
+aside{min-width:0}aside section{padding:0 0 18px;border-bottom:1px solid var(--line)}
+aside section:first-child h3{margin-top:0}
+.options{gap:7px;flex-wrap:wrap}
+#looks{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+#looks button{text-align:left;padding:13px 12px}
+#looks button:before{content:"";display:inline-block;width:10px;height:10px;border-radius:100%;background:var(--dot);border:1px solid #ffffff77;margin-right:8px}
+#looks button[aria-pressed=true]{background:#392d20;color:var(--leaf);border-color:var(--leaf)}
+#looks button:first-child:before{background:linear-gradient(135deg,#bea990 30%,#9eacc1 30% 65%,#be5b39 65%)}
+#detail{padding-top:20px}
+#detail p{color:var(--quiet);margin:9px 0;line-height:1.8}
+#detail span{font-size:13px;letter-spacing:.05em;color:var(--leaf)}
+#f{font-size:13px;color:var(--quiet)}
+footer{padding-block:14px 24px;border-top:1px solid var(--line)}
+@media(max-width:920px){main{grid-template-columns:1fr}.stage{max-height:none}header{height:65px}#looks{grid-template-columns:repeat(4,1fr)}#looks button{padding:11px 6px;text-align:center}}
+@media(max-width:570px){#looks{grid-template-columns:repeat(2,1fr)}.brand{gap:9px}.brand i{font-size:13px}h1{font-size:19px}small{font-size:11px}.time{gap:8px}body{font-size:14px}button{padding:9px 10px;min-height:42px}#play{min-width:55px}.badge{left:9px;top:8px;font-size:12px}.time output{font-size:12px}.stage{border-radius:8px}main{padding-block:14px}}
+body.compare main{display:block}
+body.compare .stage,body.compare .viewport{aspect-ratio:27/8;max-height:none}
+body.compare video{width:100%!important;transform:none!important}
+body.compare aside{display:flex;flex-wrap:wrap;gap:15px;justify-content:space-between;margin:22px 0 0}
+body.compare aside section{padding:0;border-bottom:0}
+body.compare aside h3{margin-top:0}
+body.compare #looks{display:flex;flex-wrap:wrap}
+body.compare #looks button{padding:8px 13px}
+body.compare #detail,body.compare .notes,body.compare .badge{display:none}
+#compare[aria-pressed=true]{border-color:var(--leaf);background:#362b1e;color:var(--leaf)}
+#names{display:none}
+body.compare #names{display:grid;grid-template-columns:repeat(3,1fr);color:var(--leaf);text-align:center;letter-spacing:2px;padding:10px 0 5px}
+@media(max-width:630px){.brand h1{font-size:16px}.brand i{display:none}header small{display:none}#names{font-size:12px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><i>断钟<br>古道</i><h1>战士试衣台</h1></div><small>Motion06　/　铁剑 C</small><button id="compare" aria-pressed="false">三衣同看</button></header>
+<main>
+<section>
+<div class="stage">
+<div class="viewport"><video src="A.webm" muted playsinline preload="auto"></video><video src="T.webm" muted playsinline preload="auto" hidden></video><video src="B.webm" muted playsinline preload="auto" hidden></video></div>
+<div class="badge"><span id="outfit">归营常服</span>　<span id="phase">待机</span></div>
+</div>
+<div id="names"><span>归营常服</span><span>铁壁重甲</span><span>战神战甲</span></div>
+<div class="time"><button id="play">播放</button><input id="scrub" type="range" min="1" max="200" step="1" value="1" aria-label="动画帧"><output id="number">001 / 200</output></div>
+<div class="spread"><div class="row"><button id="prev">上一帧</button><button id="next">下一帧</button><button id="hit">命中帧</button></div><div class="row"><label><input id="loop" type="checkbox" checked> 循环</label><select id="speed" aria-label="播放速度"><option value="1">1 倍速</option><option value=".5">0.5 倍速</option><option value=".25">0.25 倍速</option></select></div></div>
+</section>
+<aside>
+<section><h3>衣装</h3><div id="looks" class="options"><button>自动换装</button><button style="--dot:#b19a81">归营常服</button><button style="--dot:#8196b5">铁壁重甲</button><button style="--dot:#be6736">战神战甲</button></div></section>
+<section><h3>动作</h3><div id="moves" class="options"><button>完整动作</button><button>站立待机</button><button>举剑下劈</button></div></section>
+<section><h3>视角</h3><div id="cameras" class="options"><button>正面转侧</button><button>俯视</button><button>背面</button></div></section>
+<div id="detail"><span id="f"></span><h2 id="name"></h2><p id="info"></p></div>
+<p class="notes">点「命中帧」停在第 177 帧，然后逐一换装，可以对照右手、剑尖和肩甲的位置。</p>
+</aside>
+</main>
+<footer class="spread"><span>Blender 同步实渲　·　待机 25 帧/秒　·　普攻 50 帧/秒</span><span>空格 播放/暂停　　← → 逐帧　　1 / 2 / 3 换装</span></footer>
+<script>
+const $=id=>document.getElementById(id)
+const clips=[...document.querySelectorAll("video")]
+const labels=['归营常服','铁壁重甲','战神战甲']
+const cuts=[[1,200],[1,160],[161,200]]
+const details=['卷起的袖口露出手腕，布带束腰。观察起手时袖口跟随前臂的变化。','盾形胸甲与双层肩碗。留意手臂抬高时，肩甲如何向外滑开。','三层翼甲，胸口为虎印浮雕。切到背面，观察双幅披风的扬起和收势。']
+let cam=0,mode=0,choice=0,show=-1,last=1
+const current=()=>clips[cam]
+// 选择款式只平移画面，使用同一条时间线。
+function update(t){
+ const f=Math.min(200,Math.floor(t*50+.0001)+1)
+ last=f
+ const n=choice?choice-1:(f<54?0:f<107?1:f<165?2:f<174?0:f<184?1:2)
+ current().style.transform='translateX('+(-n*100/3)+'%)'
+ if(n!==show){
+  show=n
+  $('name').textContent=$('outfit').textContent=labels[n]
+  $('info').textContent=details[n]
+  $('f').textContent=['基础服装','战士 · T1','战士 · T5'][n]
+ }
+ $('scrub').value=f
+ $('number').textContent=String(f).padStart(3,'0')+' / 200'
+ $('phase').textContent=f<=160?'待机':f<175?'蓄力':f<177?'下劈':f===177?'命中':f<187?'随挥':'收势'
+}
+// 保持换装或切换视角时的播放进度。
+function play(on){
+ const v=current()
+ if(on){v.playbackRate=+$('speed').value;v.play().catch(()=>{})}else v.pause()
+ $('play').textContent=on?'暂停':'播放'
+}
+function seek(f){
+ f=Math.max(cuts[mode][0],Math.min(cuts[mode][1],f))
+ current().currentTime=(f-1)/50+.001
+ update(current().currentTime)
+}
+function step(delta){
+ play(false)
+ const stride=last<=160?2:1
+ seek(last===161&&delta<0?159:last+delta*stride)
+}
+function toggle(){
+ const v=current()
+ if(v.paused&&last>=cuts[mode][1])seek(cuts[mode][0])
+ play(v.paused)
+}
+// 以动作区间独立循环。视频到末帧后保持原套装和倍速。
+function tick(){
+ const v=current()
+ if(!v.paused||v.ended){
+  if(v.ended||v.currentTime>=cuts[mode][1]/50){
+   if($('loop').checked){seek(cuts[mode][0]);play(true)}
+   else{play(false);seek(cuts[mode][1])}
+  }else update(v.currentTime)
+ }
+ requestAnimationFrame(tick)
+}
+function group(id,select){
+ const buttons=[...$(id).querySelectorAll('button')]
+ buttons.forEach((b,i)=>{
+  b.setAttribute('aria-pressed',String(i===0))
+  b.onclick=()=>{buttons.forEach(s=>s.setAttribute('aria-pressed',String(s===b)));select(i)}
+ })
+}
+// 同一素材可展开三件并排，暂停后仍在同一时刻。
+$('compare').onclick=()=>{
+ const all=document.body.classList.toggle('compare')
+ $('compare').setAttribute('aria-pressed',String(all))
+ $('compare').textContent=all?'返回单人':'三衣同看'
+}
+group('looks',i=>{if(document.body.classList.contains('compare'))$('compare').click();choice=i;update(current().currentTime)})
+group('moves',i=>{mode=i;$('scrub').min=cuts[i][0];$('scrub').max=cuts[i][1];seek(cuts[i][0]);play(true)})
+group('cameras',i=>{
+ const t=current().currentTime,on=!current().paused
+ current().pause();current().hidden=true;cam=i
+ current().hidden=false;current().currentTime=t;update(t);play(on)
+})
+$('scrub').oninput=()=>{play(false);seek(+$('scrub').value)}
+$('play').onclick=toggle
+$('speed').onchange=()=>current().playbackRate=+$('speed').value
+$('next').onclick=()=>step(1)
+$('prev').onclick=()=>step(-1)
+$('hit').onclick=()=>{
+ if(mode===1)$('moves').firstElementChild.click()
+ play(false)
+ seek(177)
+}
+window.addEventListener('keydown',e=>{
+ if(e.target.matches('input,select'))return
+ if(e.code==='Space'){e.preventDefault();toggle()}
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}
+ if(/^[0123]$/.test(e.key))$('looks').children[Number(e.key)].click()
+})
+clips.forEach(v=>{v.muted=true;v.onerror=()=>{$('info').textContent='请在含有 A、T、B 三个视频的 Review 目录中用浏览器打开本页。'}})
+update(0);play(true);tick()
+</script>
+</body>
+</html>

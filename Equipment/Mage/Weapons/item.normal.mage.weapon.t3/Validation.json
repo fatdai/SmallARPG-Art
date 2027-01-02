@@ -1,0 +1,15 @@
+{
+  "vertices": 942,
+  "triangles": 1824,
+  "materials": 3,
+  "glb_verified": true,
+  "item": "item.normal.mage.weapon.t3",
+  "name": "秘银法杖",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 1.2821966409683228,
+  "butt_m": -0.5120000243186951
+}

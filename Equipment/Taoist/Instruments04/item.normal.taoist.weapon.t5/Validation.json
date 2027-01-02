@@ -1,0 +1,33 @@
+{
+  "vertices": 4058,
+  "triangles": 7724,
+  "materials": 11,
+  "glb_verified": true,
+  "item": "item.normal.taoist.weapon.t5",
+  "name": "太乙七星灯",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 0.7198458909988403,
+  "butt_m": -0.1120000034570694,
+  "type": "莲灯",
+  "roll_deg": 0,
+  "source_label": "太乙神剑",
+  "head_roll_deg": 0,
+  "revision": 4,
+  "dimensions": {
+    "grip_vertices": 768,
+    "base_mm": [
+      316.1,
+      278.0,
+      598.0
+    ],
+    "current_mm": [
+      537.4,
+      486.7,
+      831.8
+    ]
+  }
+}

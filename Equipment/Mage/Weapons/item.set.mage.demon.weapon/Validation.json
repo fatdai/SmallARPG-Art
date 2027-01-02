@@ -1,0 +1,15 @@
+{
+  "vertices": 1746,
+  "triangles": 3324,
+  "materials": 6,
+  "glb_verified": true,
+  "item": "item.set.mage.demon.weapon",
+  "name": "天魔噬魂杖",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 1.3591867685317993,
+  "butt_m": -0.5120000243186951
+}

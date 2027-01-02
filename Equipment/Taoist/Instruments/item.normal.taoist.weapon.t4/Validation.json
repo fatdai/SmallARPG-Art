@@ -1,0 +1,18 @@
+{
+  "vertices": 2474,
+  "triangles": 4820,
+  "materials": 12,
+  "glb_verified": true,
+  "item": "item.normal.taoist.weapon.t4",
+  "name": "紫霄雷铃",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 0.21799999475479126,
+  "butt_m": -0.25034937262535095,
+  "type": "法铃",
+  "roll_deg": -45,
+  "source_label": "紫霄法剑"
+}

@@ -1,0 +1,33 @@
+{
+  "vertices": 3713,
+  "triangles": 7036,
+  "materials": 10,
+  "glb_verified": true,
+  "item": "item.set.taoist.crane.weapon",
+  "name": "灵鹤羽扇",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 0.6029171943664551,
+  "butt_m": -0.23490968346595764,
+  "type": "羽扇",
+  "roll_deg": -35,
+  "source_label": "灵鹤符剑",
+  "head_roll_deg": -31,
+  "revision": 4,
+  "dimensions": {
+    "grip_vertices": 768,
+    "base_mm": [
+      422.4,
+      76.4,
+      627.4
+    ],
+    "current_mm": [
+      698.4,
+      195.6,
+      837.8
+    ]
+  }
+}

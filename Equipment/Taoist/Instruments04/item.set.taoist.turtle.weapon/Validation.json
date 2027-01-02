@@ -1,0 +1,33 @@
+{
+  "vertices": 4016,
+  "triangles": 7680,
+  "materials": 10,
+  "glb_verified": true,
+  "item": "item.set.taoist.turtle.weapon",
+  "name": "玄龟八卦镜",
+  "grip_m": [
+    0,
+    0,
+    0
+  ],
+  "tip_m": 0.7039352059364319,
+  "butt_m": -0.1120000034570694,
+  "type": "八卦镜",
+  "roll_deg": -55,
+  "source_label": "玄龟道剑",
+  "head_roll_deg": -40,
+  "revision": 4,
+  "dimensions": {
+    "grip_vertices": 768,
+    "base_mm": [
+      296.0,
+      115.0,
+      528.9
+    ],
+    "current_mm": [
+      521.7,
+      230.2,
+      815.9
+    ]
+  }
+}
