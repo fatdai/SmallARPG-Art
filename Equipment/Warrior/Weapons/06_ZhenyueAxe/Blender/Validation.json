@@ -1,0 +1,157 @@
+{
+  "item": "item.set.warrior.zhenyue.weapon",
+  "asset": "ZhenyueAxe",
+  "length_cm": 157.5,
+  "width_cm": 66.5,
+  "depth_cm": 17.027,
+  "grip_cm": 54.763,
+  "triangles": 1864,
+  "meshes": 10,
+  "materials": 1,
+  "textures": [
+    "ZhenyueAxe_Base",
+    "ZhenyueAxe_ORM",
+    "ZhenyueAxe_Normal",
+    "ZhenyueAxe_Emission"
+  ],
+  "texture_size": 2048,
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "main_axis": "+Z",
+  "front": "-Y",
+  "topology": "manifold / outward",
+  "uv_tangents": "pass",
+  "gaps": [],
+  "self_intersections": [],
+  "part_bounds_m": {
+    "01 Terraced summit and hammer poll": [
+      [
+        -0.2555952,
+        -0.0621256,
+        0.6051497
+      ],
+      [
+        0.3325,
+        0.0621256,
+        1.1470233
+      ]
+    ],
+    "02 Cliff | ground cutting surface": [
+      [
+        0.3177976,
+        -0.0644266,
+        0.5947955
+      ],
+      [
+        0.4094048,
+        0.0644266,
+        1.0216216
+      ]
+    ],
+    "03 Bronze | mountain seat": [
+      [
+        -0.1538095,
+        -0.067878,
+        0.7892257
+      ],
+      [
+        0.1515476,
+        0.067878,
+        1.0848978
+      ]
+    ],
+    "04 Recessed amber seal": [
+      [
+        -0.1492857,
+        -0.070179,
+        0.7938276
+      ],
+      [
+        0.1470238,
+        0.070179,
+        1.0802958
+      ]
+    ],
+    "05 Cast bronze | three peaks": [
+      [
+        -0.1458929,
+        -0.0851351,
+        0.7972791
+      ],
+      [
+        0.143631,
+        0.0851351,
+        1.0768445
+      ]
+    ],
+    "06 Gunmetal shaft": [
+      [
+        -0.0407143,
+        -0.0356187,
+        -0.3313367
+      ],
+      [
+        0.0407143,
+        0.0356187,
+        0.8812637
+      ]
+    ],
+    "07 Grip | broad leather braid": [
+      [
+        -0.0384524,
+        -0.0320752,
+        -0.2830168
+      ],
+      [
+        0.0384524,
+        0.0320752,
+        0.2830168
+      ]
+    ],
+    "08 Ferrule": [
+      [
+        -0.0384524,
+        -0.0352045,
+        0.2674854
+      ],
+      [
+        0.0384524,
+        0.0352045,
+        0.2870435
+      ]
+    ],
+    "09 Ferrule": [
+      [
+        -0.0384524,
+        -0.0352045,
+        -0.2847425
+      ],
+      [
+        0.0384524,
+        0.0352045,
+        -0.2651844
+      ]
+    ],
+    "10 Pommel | square anvil": [
+      [
+        -0.0663754,
+        -0.0627947,
+        -0.4279766
+      ],
+      [
+        0.0663754,
+        0.0627947,
+        -0.2818663
+      ]
+    ]
+  },
+  "reference": "item.set.warrior.zhenyue.weapon_01.png",
+  "source_sha256": "86790388491828e83d27bbe91b99d674472be419c687b8c6ec81b6017f6ccfee",
+  "blender": "5.0.0",
+  "blend_sha256": "4f65e6c5c6521a0423ab2f8de7b7c244945951cede31cba1f73554355fc99416",
+  "glb_sha256": "5f3d7e2b4e7f72889ddd61d92b0bf36529de61135eaa02509d13539e7b3887be",
+  "glb_reimport": "passed"
+}

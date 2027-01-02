@@ -1,0 +1,96 @@
+{
+  "item": "item.normal.warrior.weapon.t2",
+  "asset": "SteelAxe",
+  "length_cm": 105.0,
+  "width_cm": 40.0992,
+  "depth_cm": 8.8197,
+  "grip_cm": 31.933,
+  "triangles": 2692,
+  "meshes": 5,
+  "materials": 1,
+  "textures": [
+    "SteelAxe_Base",
+    "SteelAxe_ORM",
+    "SteelAxe_Normal"
+  ],
+  "texture_size": 2048,
+  "origin": [
+    0,
+    0,
+    0
+  ],
+  "main_axis": "+Z",
+  "front": "-Y",
+  "topology": "manifold / outward",
+  "uv_tangents": "pass",
+  "gaps": [],
+  "self_intersections": [],
+  "part_bounds_m": {
+    "01 Swept crescent | beveled poll": [
+      [
+        -0.0973208,
+        -0.0440985,
+        0.4850833
+      ],
+      [
+        0.3036712,
+        0.0440985,
+        0.8553584
+      ]
+    ],
+    "02 Walnut haft": [
+      [
+        -0.0288921,
+        -0.0248472,
+        -0.1946416
+      ],
+      [
+        0.0288921,
+        0.0248472,
+        0.8104996
+      ]
+    ],
+    "03 Blackened hoop 1": [
+      [
+        -0.0304127,
+        -0.0273715,
+        0.6082549
+      ],
+      [
+        0.0304127,
+        0.0273715,
+        0.6280231
+      ]
+    ],
+    "04 Blackened hoop 2": [
+      [
+        -0.0304127,
+        -0.0273715,
+        0.5633961
+      ],
+      [
+        0.0304127,
+        0.0273715,
+        0.5831644
+      ]
+    ],
+    "05 Grip | spiral hide": [
+      [
+        -0.0311731,
+        -0.027744,
+        -0.1611875
+      ],
+      [
+        0.0311731,
+        0.027744,
+        0.1604272
+      ]
+    ]
+  },
+  "reference": "item.normal.warrior.weapon.t2_01.png",
+  "source_sha256": "b3d608a160f26546d35eb36ac677713356ca237e802a2154d4adc4ed27142092",
+  "blender": "5.0.0",
+  "blend_sha256": "b1a059d8bd9fc94267d2a0385c4f4e572f35d7ee41c4e4f64296fcda946915e4",
+  "glb_sha256": "14dbf1af45481d9e0154fd3b088b0e17e20ad008a5d771be22d2d582244cd133",
+  "glb_reimport": "passed"
+}

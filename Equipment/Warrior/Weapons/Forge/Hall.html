@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>战士兵器谱 · SmallARPG</title>
+<style>
+:root{color-scheme:dark;--ink:#ece7db;--dim:#acb5bc;--line:#40494d;--gold:#dbb87b;--deep:#10171c;--face:#1b242b;--wash:#36414a;--serif:'STSong','SimSun',serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--deep);color:var(--ink);font:14px/1.6 "Microsoft YaHei UI","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+button,a{font:inherit;color:inherit;cursor:pointer}
+button{background:none;border:none;padding:0}
+a{text-decoration:none}
+button:hover,a:hover{color:var(--gold)}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+main{width:min(96%,1840px);margin:auto;padding:0 1.15%}
+header,.toolbar,.mark,.group,.switch,.tools,.foot,.links,.arrows,.head{display:flex;align-items:center}
+header,.toolbar,.foot,.head{justify-content:space-between;gap:18px;flex-wrap:wrap}
+header{padding:27px 0 20px}
+.mark{gap:17px}
+.seal{display:grid;place-items:center;font:700 25px var(--serif);width:43px;height:48px;background:#9f3f2d;color:#ffe6bb;outline:1px solid #ebbb85;outline-offset:-4px}
+h1{font:700 30px/1.2 var(--serif);letter-spacing:4px}
+.brand{font:11px Georgia;letter-spacing:3.4px;color:var(--gold);margin-top:5px}
+header p,.foot{font-size:13px;color:var(--dim)}
+.toolbar{border-block:1px solid var(--line);padding:12px 0}
+.toolbar p{color:#c6ced3}
+.tools,.group,.links{gap:12px;flex-wrap:wrap}
+.switch{background:#1f282f;padding:3px;border-radius:5px}
+.switch button{min-width:68px;padding:5px 14px;border-radius:3px;color:#c3ccd0}
+.switch button[aria-pressed=true],#modes button.on{background:#dfc090;color:#201c16}
+.light{--face:#c2b8a5;--wash:#eee7d7}
+#tone,.links a,.arrows button,#close{border:1px solid var(--line);padding:6px 13px;border-radius:4px}
+#tone:hover,.links a:hover,.arrows button:hover{border-color:var(--gold)}
+.hall{overflow-x:auto;scrollbar-width:thin;margin-top:22px}
+#board{min-width:1090px;position:relative;background:linear-gradient(to right,#10171c 0 4%,transparent 8%),radial-gradient(ellipse at center,var(--wash),var(--face));border:1px solid var(--line)}
+#scale{position:absolute;top:0;left:0;width:100%;bottom:98px;pointer-events:none}
+#scale span{position:absolute;display:block;width:100%;height:1px;border-bottom:1px dashed #9ba5ac31;color:#c4c6c3;font:12px/1.2 'Consolas',monospace}
+#scale .ref{border-color:#cfaf6b99;color:#ffcf82}
+#scale b{position:absolute;left:9px;bottom:-8px;font-weight:400;background:#121a20;padding:2px 5px}
+#rack{display:flex;padding-left:4.6%;position:relative}
+.slot{display:flex;flex-direction:column;flex-shrink:0;align-items:stretch;min-width:0;border-left:1px solid #abb9c112;text-align:center;position:relative}
+.slot:hover{background:linear-gradient(0deg,#d6a65f30,#d6a65f08)}
+.stage{display:block;position:relative;overflow:hidden}
+.stage img{position:absolute;left:50%;max-width:none;transform:translateX(-50%);pointer-events:none}
+.slot:hover .stage img{filter:drop-shadow(2px 4px 7px #050a1080)}
+.label{display:flex;flex-direction:column;justify-content:center;align-items:center;height:98px;background:var(--deep);border-top:1px solid #917757}
+.slot:hover .label{background:#252820}
+.tag{color:var(--gold);font:12px Georgia;letter-spacing:1.3px}
+.name{font:700 clamp(16px,1.3vw,22px)/1.85 var(--serif);letter-spacing:1px}
+.cm{font:13px Georgia;color:var(--dim)}
+.foot{padding:15px 0}
+.foot a,.links a{color:var(--gold)}
+dialog{padding:0;width:min(1380px,96vw);max-width:96vw;max-height:97vh;margin:auto;background:#151d23;color:var(--ink);border:1px solid #53616a;border-radius:7px}
+dialog::backdrop{background:#060b10e8}
+.head{padding:13px 20px;border-bottom:1px solid var(--line)}
+.head strong{font:700 21px var(--serif);letter-spacing:2px}
+#close{font-size:16px}
+#modes{gap:4px}
+#modes button{color:#d7d9d9;border-radius:3px;padding:6px 13px}
+.panel{display:grid;grid-template-columns:minmax(0,1fr) 307px}
+#viewer{position:relative;display:flex;min-width:0;height:min(77vh,920px);background:radial-gradient(ellipse at center,var(--wash),var(--face))}
+#viewer iframe{width:100%;height:100%;border:none}
+figure{position:relative;flex:1;min-width:0;height:100%}
+figure+figure{border-left:1px solid #a3947559}
+figure a{display:block;width:100%;height:100%;cursor:zoom-in}
+figure img{width:100%;height:100%;display:block;object-fit:contain}
+figcaption{position:absolute;top:12px;left:14px;font-size:12px;letter-spacing:1.6px;color:#f9dca2;background:#0a111bd9;border:1px solid #c9b28642;padding:3px 9px;border-radius:2px;pointer-events:none}
+aside{padding:22px 23px;display:flex;flex-direction:column;gap:18px;border-left:1px solid var(--line)}
+h2{font:700 30px/1.8 var(--serif)}
+#form{color:var(--dim);font-size:14px}
+dl{border-top:1px solid var(--line);padding-top:11px}
+dl div{display:flex;justify-content:space-between;gap:5px;line-height:2.1}
+dt{color:#acb8c2}
+h3{font-size:13px;color:var(--gold);font-weight:500;margin-bottom:4px}
+.desc{color:#d7dbdf;font-size:13px;line-height:1.9}
+.links{gap:7px}
+.links a{font-size:13px;padding:6px 10px}
+.arrows{margin-top:auto;justify-content:space-between;gap:10px}
+.arrows button{flex:1}
+@media(max-width:930px){.panel{display:block}#viewer{height:min(56vh,96vw)}.head{gap:10px;position:relative;padding:12px}#modes{order:3;width:100%;flex-wrap:nowrap;overflow:auto}.head strong{font-size:17px}#modes button{padding:7px 9px;flex-shrink:0}aside{border:none;padding:12px;gap:12px}dl{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}dl div{font-size:12px}.toolbar{gap:8px}header{padding:14px 0;gap:10px}h1{font-size:24px}.switch button{padding:7px;min-width:53px}.foot{gap:5px}figcaption{top:6px;left:6px;font-size:10px}}
+</style>
+<main>
+<header><div class="mark"><div class="seal" aria-hidden="true">武</div><div><h1>战士兵器谱</h1><div class="brand">SMALL ARPG　/　01 — 09</div></div></div><p>剑 2　·　斧 5　·　棍 1　·　刀 1　　人物身高基准 175 cm</p></header>
+<div class="toolbar">
+<div class="tools"><div class="switch"><button id="render" aria-pressed="true">模型</button><button id="concept" aria-pressed="false">原画</button></div>
+<div class="switch"><button id="life" aria-pressed="true">同一比例</button><button id="even" aria-pressed="false">等高对照</button></div>
+<button id="tone" aria-pressed="false">浅色底</button></div>
+<p id="hint">点选兵器，对照原画、旋转模型或查看细节。</p>
+</div>
+<div class="hall"><div id="board"><div id="scale"></div><div id="rack"></div></div></div>
+<div class="foot"><span id="legend">单位 cm　/　以柄尾为基线，横线标出角色身高</span><div class="group"><a href="战士武器选图.html">原画选图 ↗</a><a href="Forge/Progress.md">制作与验证记录 ↗</a></div></div>
+</main>
+<dialog id="drawer" aria-labelledby="weapon">
+<div class="head"><strong id="current"></strong><div id="modes" class="group"></div><button id="close" aria-label="关闭">关闭 ×</button></div>
+<div class="panel"><div id="viewer"></div>
+<aside><div><div class="tag" id="identity"></div><h2 id="weapon"></h2><div id="form"></div></div>
+<dl id="facts"></dl>
+<div><h3>造型与侧面</h3><p class="desc" id="design"></p></div>
+<div><h3>验收时留意</h3><p class="desc" id="attention"></p></div>
+<nav id="downloads" class="links"></nav>
+<div class="arrows"><button id="prev">← 上一把</button><button id="next">下一把 →</button></div>
+</aside></div></dialog>
+<script>
+const all=@@DATA@@;
+const $=id=>document.getElementById(id),modal=$('drawer'),rack=$('rack');
+let orig=false,actual=true,cursor=0,mode='compare';
+const modes={compare:'原画对照',spin:'旋转',studio:'斜视',side:'侧面',detail:'装饰特写',grip:'握柄'};
+// 依据可见像素上下边缘计算比例。同一柄尾基线上始终使用相同厘米刻度。
+function drawRack(){
+ const w=rack.clientWidth*.954;
+ const sizes=all.map(a=>actual?Math.max(45,a.width+10):Math.max(39,134*a.width/a.len+10));
+ const px=w/sizes.reduce((s,x)=>s+x,0);
+ const length=(actual?193:148)*px;
+ const slots=Array.from(rack.children);
+ slots.forEach((tile,i)=>{
+   const a=all[i],img=tile.querySelector('img'),cc=orig?a.a:a.b;
+   const h=(actual?a.len:134)*px/cc[0];
+   tile.style.width=sizes[i]*px+'px';
+   tile.querySelector('.stage').style.height=length+'px';
+   img.style.height=h+'px';
+   img.style.bottom=-h*cc[1]+'px';
+   if(img.getAttribute('src')!==(orig?a.art:a.front))img.src=orig?a.art:a.front;
+ });
+ $('scale').hidden=!actual;
+ $('legend').textContent=actual?'单位 cm　/　以柄尾为基线，金线标出 175 cm 身高':'同一画面高度展示轮廓，标注数字仍为武器实际长度。';
+ for(const [id,on] of Object.entries({life:actual,even:!actual,render:!orig,concept:orig}))$(id).setAttribute('aria-pressed',on);
+}
+// 原图与正视渲染并排呈现。所有其他视角链接到原始分辨率。
+function shot(src,label){
+ const f=document.createElement('figure');
+ f.innerHTML='<a target="_blank" rel="noopener" href="'+src+'"><img alt="'+label+'" src="'+src+'"></a><figcaption>'+label+'</figcaption>';
+ $('viewer').appendChild(f);
+}
+// 始终装入当前兵器的渲染序列，关闭时释放计时器。
+function choose(tab){
+ const a=all[cursor];
+ mode=(tab==='side'&&!a.side)?'compare':(tab==='detail'&&a.num==='01'?'grip':tab);
+ $('viewer').replaceChildren();
+ for(const button of $('modes').children){
+    button.hidden=(button.dataset.key==='side'&&!a.side)||(button.dataset.key==='detail'&&a.num==='01');
+    button.classList.toggle('on',button.dataset.key===mode);
+    button.setAttribute('aria-pressed',button.dataset.key===mode);
+ }
+ if(mode==='compare'){shot(a.art,'原画');shot(a.front,'模型正视')}
+ else if(mode==='spin'){
+    const frame=document.createElement('iframe');frame.src=a.spin;frame.title=a.name+'转台';$('viewer').appendChild(frame);
+ }else shot(a[mode],modes[mode]);
+}
+// 展示来自各件实测报告的规格和可交付文件。
+function show(i,tab=mode){
+ cursor=(i+all.length)%all.length;
+ const a=all[cursor];
+ $('current').textContent=a.num+'　/　'+a.name;
+ $('weapon').textContent=a.name;
+ $('identity').textContent=a.tier+'　·　'+a.group;
+ $('form').textContent=a.form;
+ $('design').textContent=a.desc;
+ $('attention').textContent=a.note;
+ const pairs=[['全长',a.len+' cm'],['最大宽度',a.width+' cm'],['最大厚度',a.depth+' cm'],['三角面',a.tris.toLocaleString()],['材质 / 贴图','1 / '+a.maps+' 张 2K']];
+ if(a.num==='07')pairs.splice(2,0,['刀身最宽','21 cm']);
+ $('facts').innerHTML=pairs.map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+v+'</dd></div>').join('');
+ $('downloads').innerHTML=[['.blend',a.blend],['GLB',a.glb],['正视 PNG',a.front],['转台',a.spin],['脚本',a.script],['检查记录',a.report]].filter(u=>u[1]).map(([s,href])=>'<a href="'+href+'" target="_blank" rel="noopener">'+s+' ↗</a>').join('');
+ choose(tab);
+ if(!modal.open)modal.showModal();
+ modal.scrollTop=0;
+}
+for(const [k,t] of Object.entries(modes)){
+ const b=document.createElement('button');b.textContent=t;b.dataset.key=k;b.onclick=()=>choose(k);$('modes').appendChild(b);
+}
+all.forEach((a,i)=>{
+ const tile=document.createElement('button');
+ tile.className='slot';
+ tile.innerHTML='<span class="stage"><img alt="'+a.name+'"></span><span class="label"><span class="tag">'+a.num+' · '+a.tier+'</span><span class="name">'+a.name+'</span><span class="cm">'+a.len+' cm</span></span>';
+ tile.onclick=()=>show(i,'compare');
+ rack.appendChild(tile);
+});
+$('scale').innerHTML=[0,25,50,75,100,125,150,175].map(x=>'<span class="'+(x===175?'ref':'')+'" style="bottom:'+(100*x/193)+'%"><b>'+x+'</b></span>').join('');
+$('render').onclick=()=>{orig=false;drawRack()};
+$('concept').onclick=()=>{orig=true;drawRack()};
+$('life').onclick=()=>{actual=true;drawRack()};
+$('even').onclick=()=>{actual=false;drawRack()};
+$('tone').onclick=e=>{let l=document.body.classList.toggle('light');e.target.setAttribute('aria-pressed',l);e.target.textContent=l?'深色底':'浅色底'};
+$('prev').onclick=()=>show(cursor-1);
+$('next').onclick=()=>show(cursor+1);
+$('close').onclick=()=>modal.close();
+modal.onclose=()=>{$('viewer').replaceChildren()};
+modal.onclick=e=>{if(e.target===modal)modal.close()};
+modal.onkeydown=e=>{if(e.key==='ArrowLeft')show(cursor-1);if(e.key==='ArrowRight')show(cursor+1)};
+new ResizeObserver(drawRack).observe(rack);
+drawRack();
+const id=all.findIndex(w=>w.num===location.hash.slice(1));if(id>=0)show(id);
+</script></html>

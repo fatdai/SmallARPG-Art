@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>铁壁战剑 · 转台</title>
+<style>
+* {box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{color:#eee6d2;background:radial-gradient(ellipse at 48% 42%,#566068,#28323c 57%,#18212b);font:14px/1.5 "Microsoft YaHei",sans-serif;display:grid;grid-template-rows:minmax(0,1fr) auto}
+img{width:100%;height:100%;object-fit:contain;touch-action:none;user-select:none;cursor:grab}
+img:active{cursor:grabbing}
+nav{display:flex;align-items:center;justify-content:center;gap:14px;padding:9px 18px 14px;background:#10171e94}
+button{background:#2b373f;color:#fae6bc;border:1px solid #82735a;padding:7px 12px;border-radius:4px;cursor:pointer}
+span{letter-spacing:2px}
+output{min-width:4.1em;text-align:right;font-variant-numeric:tabular-nums}
+input{accent-color:#dfb778;flex:1;max-width:530px;min-width:30px}
+@media(max-width:400px){nav{gap:7px;padding:8px}span{display:none}}
+</style>
+<img id="weapon" alt="铁壁战剑 · Blender 旋转渲染" draggable="false">
+<nav><span>铁壁战剑</span><button id="step">自动旋转</button><input id="angle" type="range" aria-label="观察角度" min="0" max="35" value="0"><output id="deg" for="angle">0°</output></nav>
+<script>
+const frames=["Turntable/00.webp", "Turntable/01.webp", "Turntable/02.webp", "Turntable/03.webp", "Turntable/04.webp", "Turntable/05.webp", "Turntable/06.webp", "Turntable/07.webp", "Turntable/08.webp", "Turntable/09.webp", "Turntable/10.webp", "Turntable/11.webp", "Turntable/12.webp", "Turntable/13.webp", "Turntable/14.webp", "Turntable/15.webp", "Turntable/16.webp", "Turntable/17.webp", "Turntable/18.webp", "Turntable/19.webp", "Turntable/20.webp", "Turntable/21.webp", "Turntable/22.webp", "Turntable/23.webp", "Turntable/24.webp", "Turntable/25.webp", "Turntable/26.webp", "Turntable/27.webp", "Turntable/28.webp", "Turntable/29.webp", "Turntable/30.webp", "Turntable/31.webp", "Turntable/32.webp", "Turntable/33.webp", "Turntable/34.webp", "Turntable/35.webp"],n=frames.length;
+const img=document.querySelector('#weapon'),angle=document.querySelector('#angle'),deg=document.querySelector('#deg'),play=document.querySelector('#step');
+let timer=null,start=null;
+// 逐帧展示同一摄影机下，网格绕握持轴旋转的实际渲染。
+function show(t){const k=(t%n+n)%n;img.src=frames[k];angle.value=k;deg.value=(k*360/n)+'°'}
+// 暂停后保留当前的检查角度。
+function pause(){clearInterval(timer);timer=null;play.textContent='自动旋转'}
+play.onclick=()=>{if(timer)pause();else{timer=setInterval(()=>show(+angle.value+1),100);play.textContent='暂停旋转'}};
+angle.oninput=()=>{pause();show(+angle.value)};
+img.onpointerdown=e=>{pause();start=[e.clientX,+angle.value];img.setPointerCapture(e.pointerId)};
+img.onpointermove=e=>{if(start)show(start[1]+Math.round(n*(e.clientX-start[0])/Math.min(640,img.clientWidth)))};
+img.onlostpointercapture=()=>{start=null};
+window.onkeydown=e=>{if(e.target===angle)return; if(e.key==='ArrowRight'||e.key==='ArrowLeft'){pause();show(+angle.value+(e.key==='ArrowRight'?1:-1))}};
+document.onvisibilitychange=()=>{if(document.hidden)pause()};
+show(0);
+const cache=frames.map(src=>{const image=new Image();image.src=src;return image});
+</script></html>
