@@ -1,0 +1,405 @@
+{
+  "source": "2cd553e0d3e6bd8e514f7f7ecabb27cd905bf4e1a05c9df96638cec2c42d438e",
+  "clips": [
+    {
+      "code": "Idle",
+      "name": "站立待机",
+      "start": 1,
+      "duration": 160,
+      "impact": null
+    },
+    {
+      "code": "Original",
+      "name": "普攻 · v02",
+      "start": 161,
+      "duration": 40,
+      "impact": 16
+    },
+    {
+      "code": "Reach",
+      "name": "普攻 · 展臂",
+      "start": 202,
+      "duration": 40,
+      "impact": 16
+    },
+    {
+      "code": "Run",
+      "name": "移动 · 走跑共用",
+      "start": 243,
+      "duration": 20,
+      "impact": null
+    },
+    {
+      "code": "Stop",
+      "name": "急停",
+      "start": 264,
+      "duration": 30,
+      "impact": null
+    },
+    {
+      "code": "Hit",
+      "name": "受击",
+      "start": 295,
+      "duration": 20,
+      "impact": null
+    },
+    {
+      "code": "Death",
+      "name": "倒地",
+      "start": 316,
+      "duration": 68,
+      "impact": null
+    },
+    {
+      "code": "Rise",
+      "name": "复活",
+      "start": 385,
+      "duration": 46,
+      "impact": null
+    },
+    {
+      "code": "Q",
+      "name": "Q · 前压斩",
+      "start": 432,
+      "duration": 45,
+      "impact": 20
+    },
+    {
+      "code": "E",
+      "name": "E · 旋身横扫",
+      "start": 478,
+      "duration": 55,
+      "impact": 24
+    },
+    {
+      "code": "Staff",
+      "name": "法杖 · 聚焰",
+      "start": 534,
+      "duration": 56,
+      "impact": 29
+    },
+    {
+      "code": "Charm",
+      "name": "道门 · 结印送诀",
+      "start": 591,
+      "duration": 56,
+      "impact": 29
+    },
+    {
+      "code": "Heavy",
+      "name": "双手 · 重斩",
+      "start": 648,
+      "duration": 61,
+      "impact": 26
+    }
+  ],
+  "meshes": {
+    "Body0": {
+      "vertices": 4483,
+      "triangles": 7315,
+      "mask": -1,
+      "sha256": "d40c14ac44b78691d2c740b537c20edb35eeaa074d6966416bb88a953563fa4d"
+    },
+    "Bare0": {
+      "vertices": 4543,
+      "triangles": 7333,
+      "mask": -1,
+      "sha256": "ca52327d3a5d672164ca5d9677efc737b942acd6fa0b55354c8252ba7ecb89b9"
+    },
+    "Base": {
+      "vertices": 12306,
+      "triangles": 18360,
+      "mask": 0,
+      "sha256": "42aec4ee63d8babd2a5e79143e438f466f7c816bf3417d499774093c95eebd90"
+    },
+    "Body1": {
+      "vertices": 4712,
+      "triangles": 7664,
+      "mask": -1,
+      "sha256": "2b3a0db159f3f406eae334fccb1524f199c0c6f7a6464517535fbdee55826648"
+    },
+    "Bare1": {
+      "vertices": 4741,
+      "triangles": 7675,
+      "mask": -1,
+      "sha256": "1caefef96a90195d3f791261a23524acfd38d6ff00be3bf3654d227e9ebe7fec"
+    },
+    "item.set.warrior.ironwall.armor": {
+      "vertices": 19107,
+      "triangles": 25662,
+      "mask": 1,
+      "sha256": "17dbbe4fa2905cc6846bd75625b9c07c99a18768db7c2ee379708813638e38fc"
+    },
+    "Body2": {
+      "vertices": 4297,
+      "triangles": 7012,
+      "mask": -1,
+      "sha256": "7f4662f1b0d569a3d0fb1061e409d5ff8205a57d2a7828b91bb19eff24ccdde3"
+    },
+    "Bare2": {
+      "vertices": 4315,
+      "triangles": 7009,
+      "mask": -1,
+      "sha256": "cc604ccc24ca4742a8e13d737e1b60c5aaa0cc7a8ce46f4fa893c5a47d59ea1a"
+    },
+    "item.set.warrior.wargod.armor": {
+      "vertices": 42040,
+      "triangles": 51846,
+      "mask": 2,
+      "sha256": "739bda91ad2d41403209df0b38b3c778298e463e5ddd7d6a9967122d510a511f"
+    },
+    "item.normal.general.armor.t1": {
+      "vertices": 14310,
+      "triangles": 20870,
+      "mask": 1,
+      "sha256": "cd9a2874c75f49ed5c20369781308fc2b8f9ab268de38768b4ce6a4b37672a31"
+    },
+    "item.normal.general.armor.t2": {
+      "vertices": 14837,
+      "triangles": 20779,
+      "mask": 1,
+      "sha256": "38d84dd3da930f8f666af7b6d0712bee6f00019886cc2f89d4cd381a0c038e54"
+    },
+    "item.normal.general.armor.t3": {
+      "vertices": 18638,
+      "triangles": 24936,
+      "mask": 1,
+      "sha256": "d7a012c8de2855be6f178b8fca29d180c74f0da9cb8e2d55d3f7a784325e88d0"
+    },
+    "item.normal.general.armor.t4": {
+      "vertices": 18941,
+      "triangles": 25454,
+      "mask": 1,
+      "sha256": "f096f03cf50fd0e0909417b8a07ee017a9d16b65f4c2a78d089d7f766a84ceee"
+    },
+    "item.normal.general.armor.t5": {
+      "vertices": 20155,
+      "triangles": 27548,
+      "mask": 1,
+      "sha256": "7e57c1e1257aade5cd775472b379506ec746990e033dd314b922e7bcaa9b7bc5"
+    },
+    "item.set.warrior.tiger.armor": {
+      "vertices": 30901,
+      "triangles": 37315,
+      "mask": 1,
+      "sha256": "a8c61651cb381c47f2defaebd380c4745000e902bbcf1a2f99c5eef7917ce695"
+    },
+    "item.set.warrior.zhenyue.armor": {
+      "vertices": 22148,
+      "triangles": 27232,
+      "mask": 1,
+      "sha256": "f3fa8361cf97762ae9232d580f8463c2e3cbf917dc1c7c16cfc6538aa645c11c"
+    },
+    "item.set.mage.spark.armor": {
+      "vertices": 12238,
+      "triangles": 17286,
+      "mask": 2,
+      "sha256": "3242623f40f456865fdcfbdd77199a99503f5d3cce7ce2f76a328e8cc0977938"
+    },
+    "item.set.mage.frost.armor": {
+      "vertices": 18155,
+      "triangles": 26406,
+      "mask": 2,
+      "sha256": "06ef3018ca28b172fdf8553fa0c0fc16e6f7193485d848416054839188dc78ef"
+    },
+    "item.set.mage.thunder.armor": {
+      "vertices": 16221,
+      "triangles": 23746,
+      "mask": 2,
+      "sha256": "3b9dea3c7147e782e4e6f6e090e4748bc357c44066481dfadd3917ee7d2b954b"
+    },
+    "item.set.mage.demon.armor": {
+      "vertices": 20379,
+      "triangles": 28142,
+      "mask": 2,
+      "sha256": "14a2b461f3be9bffca7b978b6e30f8b56153e69ce9c9baf444239236cd85951b"
+    },
+    "item.set.taoist.herb.armor": {
+      "vertices": 13552,
+      "triangles": 20126,
+      "mask": 0,
+      "sha256": "f71d8efe6abe98fe6b597a11aff5ca62659a606f54d5b8a2f56c88cbb0082782"
+    },
+    "item.set.taoist.crane.armor": {
+      "vertices": 18669,
+      "triangles": 27038,
+      "mask": 2,
+      "sha256": "c812e9bca1d58257459dbf2601f63287c618d5ae1d85388c65fbfc06de268bcd"
+    },
+    "item.set.taoist.turtle.armor": {
+      "vertices": 19647,
+      "triangles": 26194,
+      "mask": 2,
+      "sha256": "b94db45a00e5c9c4b93d1c8071fc3f1af17502abdc349c3654bcf6821de062a0"
+    },
+    "item.set.taoist.taixu.armor": {
+      "vertices": 17674,
+      "triangles": 24886,
+      "mask": 2,
+      "sha256": "0dbead4c8aa26e7bf3bb3c44cff30c0fe4a2c1d7c483d1ddb7b122111ca102f5"
+    },
+    "item.normal.warrior.weapon.t1": {
+      "vertices": 1141,
+      "triangles": 786,
+      "mask": -1,
+      "sha256": "6d6bb592addaf40cd560dba2bfdb932fa2b83959f6f703f17cbd36a974a0c9a0"
+    },
+    "item.set.warrior.ironwall.weapon": {
+      "vertices": 1500,
+      "triangles": 1760,
+      "mask": -1,
+      "sha256": "28ae60ad7d351c4211f1516f04e0f5cf356442013bd9988571520e33d94b152a"
+    },
+    "item.normal.warrior.weapon.t2": {
+      "vertices": 1940,
+      "triangles": 2692,
+      "mask": -1,
+      "sha256": "17b9aaa04b456162e07326d9a59a284356e4f27ab3a1dcef54b8f546594bc642"
+    },
+    "item.set.warrior.tiger.weapon": {
+      "vertices": 10563,
+      "triangles": 16476,
+      "mask": -1,
+      "sha256": "5a2c61c175ad82c39bcbf55a3e8de52c33af4936e2d70ea898637e94eb225f7e"
+    },
+    "item.normal.warrior.weapon.t3": {
+      "vertices": 3941,
+      "triangles": 4248,
+      "mask": -1,
+      "sha256": "0a3c637118b1258353a6701f1693eacbe92f18c3c127e5b656158f6660558ae9"
+    },
+    "item.set.warrior.zhenyue.weapon": {
+      "vertices": 2048,
+      "triangles": 1864,
+      "mask": -1,
+      "sha256": "07d08a0373ada6308f274aec4ab54d45e14e122d80567a148dac26713f5d20d1"
+    },
+    "item.normal.warrior.weapon.t4": {
+      "vertices": 7620,
+      "triangles": 11544,
+      "mask": -1,
+      "sha256": "b513e07e205025e81dcd49f1781c036db58745b521341fdd789137e74937297e"
+    },
+    "item.normal.warrior.weapon.t5": {
+      "vertices": 17417,
+      "triangles": 22760,
+      "mask": -1,
+      "sha256": "2662491fa105caa1b6d78a045604942d7592b83a27c08110c01b4a289bb29f7b"
+    },
+    "item.set.warrior.wargod.weapon": {
+      "vertices": 16429,
+      "triangles": 24524,
+      "mask": -1,
+      "sha256": "b0b6cf2d2739881c2ffa70a5a82652907a6232fbdb94f692bc702d6a357b81ea"
+    },
+    "item.normal.mage.weapon.t1": {
+      "vertices": 1052,
+      "triangles": 1400,
+      "mask": -1,
+      "sha256": "1537c6da30ef626e031b13458105da745e92bad214a3c99c1782ead59d9aafe1"
+    },
+    "item.set.mage.spark.weapon": {
+      "vertices": 1374,
+      "triangles": 1788,
+      "mask": -1,
+      "sha256": "faefda55320b95dfd135a8adce5080ca38eabdd33646cedb253aaca5f54ba36c"
+    },
+    "item.normal.mage.weapon.t2": {
+      "vertices": 1006,
+      "triangles": 1404,
+      "mask": -1,
+      "sha256": "c3fcfc16957bda17f6b8bce78d8a305db2b7f6ebc0dccc5dc47594530db0db12"
+    },
+    "item.set.mage.frost.weapon": {
+      "vertices": 2094,
+      "triangles": 2644,
+      "mask": -1,
+      "sha256": "20b76666fd22997e0520401d68ae61790aa70d3b93c9c19cd85b22aa7dc0086f"
+    },
+    "item.normal.mage.weapon.t3": {
+      "vertices": 1284,
+      "triangles": 1824,
+      "mask": -1,
+      "sha256": "bd5680f6778101837ecf492a34659f73f3aac3e834164bf71ebf3420866cb9a3"
+    },
+    "item.set.mage.thunder.weapon": {
+      "vertices": 1410,
+      "triangles": 1784,
+      "mask": -1,
+      "sha256": "bdb53e57330bd8cf53fd590ad021dc0b4db32352f4163c192a6f94e9e0786104"
+    },
+    "item.normal.mage.weapon.t4": {
+      "vertices": 1484,
+      "triangles": 2130,
+      "mask": -1,
+      "sha256": "1c08953f28f9d86fb02e1992e92a5b962296df051863fe37ca8f3a0882433307"
+    },
+    "item.normal.mage.weapon.t5": {
+      "vertices": 2167,
+      "triangles": 3588,
+      "mask": -1,
+      "sha256": "3b11ec1391735c4f0be490a476b4ed5db585b4687ab528d2b5043ee8bc9ba86b"
+    },
+    "item.set.mage.demon.weapon": {
+      "vertices": 2762,
+      "triangles": 3324,
+      "mask": -1,
+      "sha256": "0ecf1da9d8fd7f68e298520f253213909879a71f60cfc8c4ce353846a3ab777e"
+    },
+    "item.normal.taoist.weapon.t1": {
+      "vertices": 4341,
+      "triangles": 4420,
+      "mask": -1,
+      "sha256": "70d7eea40ea6b07454edb07fff3f7d2dbde46d6a7a68b15f3755130598311867"
+    },
+    "item.set.taoist.herb.weapon": {
+      "vertices": 5303,
+      "triangles": 6332,
+      "mask": -1,
+      "sha256": "9624a78f0b5a85296f0d6f3fc66e06380b7aca987cadc6c8256d6c6b89da7a04"
+    },
+    "item.normal.taoist.weapon.t2": {
+      "vertices": 6335,
+      "triangles": 8388,
+      "mask": -1,
+      "sha256": "45ffd8b1065e7aebcd42bc486bc4a45f65aa77d94fa6081ab0aa6e3b411562a0"
+    },
+    "item.set.taoist.crane.weapon": {
+      "vertices": 6338,
+      "triangles": 7036,
+      "mask": -1,
+      "sha256": "83569565fda3481b7e5821c2159777d4be4698da1413c8124325d4aeaa69f67c"
+    },
+    "item.normal.taoist.weapon.t3": {
+      "vertices": 4811,
+      "triangles": 5144,
+      "mask": -1,
+      "sha256": "d2f1603f9688e87352d703bf4d6310baad5fcd9840942d52d2d56af376a9b696"
+    },
+    "item.set.taoist.turtle.weapon": {
+      "vertices": 7460,
+      "triangles": 7680,
+      "mask": -1,
+      "sha256": "3e733a2341d342e3024772ed39900e6de308c27f3c6ba47e7e09ff469d8e97b4"
+    },
+    "item.normal.taoist.weapon.t4": {
+      "vertices": 4828,
+      "triangles": 4820,
+      "mask": -1,
+      "sha256": "713b641eae78ee1d9332495960c9dd403029dcba3e487a570c2e6411fc255735"
+    },
+    "item.normal.taoist.weapon.t5": {
+      "vertices": 7858,
+      "triangles": 7724,
+      "mask": -1,
+      "sha256": "632a01f27ed32f0d83aaf8d5254aee09fc4149208f0e316f63ac74ca95eb5601"
+    },
+    "item.set.taoist.taixu.weapon": {
+      "vertices": 7463,
+      "triangles": 10028,
+      "mask": -1,
+      "sha256": "5aa7fe96c08bf35d6fbad42aac71b8c2a4796e7be481dd713cf41b69166aece3"
+    }
+  },
+  "poses": "f7bc6aa5021fbb3066083be986f29230bf56fe0842d49b647b2c64dffe31f453"
+}

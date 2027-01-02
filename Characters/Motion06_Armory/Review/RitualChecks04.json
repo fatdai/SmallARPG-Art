@@ -1,0 +1,86 @@
+{
+  "source_sha256": "2cd553e0d3e6bd8e514f7f7ecabb27cd905bf4e1a05c9df96638cec2c42d438e",
+  "release": 620,
+  "local_seconds": 0.58,
+  "weapon_frames": 6381,
+  "cast_frames": 57,
+  "clothes": 18,
+  "max_matrix_difference": 0,
+  "items": {
+    "桃木敕令": {
+      "original_name": "桃木剑",
+      "id": "item.normal.taoist.weapon.t1",
+      "min_mm": 82.49,
+      "lowest_frame": 365,
+      "below": [],
+      "triangles": 4420
+    },
+    "青囊药葫芦": {
+      "original_name": "青囊道剑",
+      "id": "item.set.taoist.herb.weapon",
+      "min_mm": 70.63,
+      "lowest_frame": 365,
+      "below": [],
+      "triangles": 6332
+    },
+    "青竹拂尘": {
+      "original_name": "青竹符剑",
+      "id": "item.normal.taoist.weapon.t2",
+      "min_mm": 64.29,
+      "lowest_frame": 365,
+      "below": [],
+      "triangles": 8388
+    },
+    "灵鹤羽扇": {
+      "original_name": "灵鹤符剑",
+      "id": "item.set.taoist.crane.weapon",
+      "min_mm": 24.84,
+      "lowest_frame": 365,
+      "below": [],
+      "triangles": 7036
+    },
+    "玄玉如意": {
+      "original_name": "玄玉道剑",
+      "id": "item.normal.taoist.weapon.t3",
+      "min_mm": 84.48,
+      "lowest_frame": 365,
+      "below": [],
+      "triangles": 5144
+    },
+    "玄龟八卦镜": {
+      "original_name": "玄龟道剑",
+      "id": "item.set.taoist.turtle.weapon",
+      "min_mm": 58.25,
+      "lowest_frame": 365,
+      "below": [],
+      "triangles": 7680
+    },
+    "紫霄雷铃": {
+      "original_name": "紫霄法剑",
+      "id": "item.normal.taoist.weapon.t4",
+      "min_mm": 51.29,
+      "lowest_frame": 365,
+      "below": [],
+      "triangles": 4820
+    },
+    "太乙七星灯": {
+      "original_name": "太乙神剑",
+      "id": "item.normal.taoist.weapon.t5",
+      "min_mm": 36.64,
+      "lowest_frame": 365,
+      "below": [],
+      "triangles": 7724
+    },
+    "太虚阴阳仪": {
+      "original_name": "太虚道剑",
+      "id": "item.set.taoist.taixu.weapon",
+      "min_mm": 33.84,
+      "lowest_frame": 365,
+      "below": [],
+      "triangles": 10028
+    }
+  },
+  "contact_ranges": {},
+  "sample_count": 9234,
+  "outfit_floor_min_mm": 0.942
+}

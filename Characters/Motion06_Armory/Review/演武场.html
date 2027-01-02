@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>演武场 · 断钟古道</title>
+<style>
+:root{color-scheme:dark;--bg:#0d151d;--panel:#151f29;--muted:#a2b2c1;--line:#344451;--paper:#f3eee0;--gold:#ebc184}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:1720px;padding:0 clamp(14px,3vw,54px);font:15px/1.56 "Microsoft YaHei",sans-serif;color:var(--paper);background:var(--bg)}
+header,footer,.row,.spread,.brand,.tags,.playbar,.title{display:flex;align-items:center;gap:10px}
+header,footer,.spread{justify-content:space-between}
+header{height:76px;border-bottom:1px solid var(--line)}
+.brand{gap:16px}
+.seal{background:#942e22;color:#fff2db;padding:5px;font:700 15px/1.05 KaiTi,serif;letter-spacing:1.5px;border:1px solid #d48962;border-radius:3px}
+h1,h2{font-family:SimSun,"STSong",serif;letter-spacing:.12em;margin:0}
+h1{font-size:26px}h2{font-size:28px;text-shadow:0 1px 6px #0009}
+small,footer,.note{font-size:13px;color:var(--muted)}.gold{color:var(--gold)}
+button,select{font:inherit;font-size:14px;background:transparent;color:inherit;border:1px solid var(--line);border-radius:6px;min-height:38px;padding:6px 12px;cursor:pointer}
+input{accent-color:var(--gold);cursor:pointer}
+button:hover,select:hover{border-color:var(--gold);color:var(--gold)}
+button:disabled{opacity:.47;cursor:default}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+button[aria-pressed=true]{background:#392d21;color:#fddba4;border-color:#c4985c}
+.btn{background:var(--gold);border:0;color:#36240d;font-weight:600}.btn:hover{background:#ffd59a;color:#382309}
+select{background:var(--panel);padding:9px 14px}option{background:var(--panel)}
+main{display:grid;grid-template-columns:minmax(0,1fr) 336px;gap:clamp(20px,2.55vw,46px);margin:24px 0 20px}
+aside{min-width:0}
+.stage{height:clamp(420px,calc(100vh - 288px),940px);position:relative;background:#182a39;overflow:hidden;border-radius:9px}
+canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+.caption{position:absolute;inset:24px auto auto 26px;pointer-events:none;max-width:57%}
+.caption small{color:#e3c498;font-size:13px;letter-spacing:.1em}
+.caption .subtitle{font-size:14px;color:#dde6ef;text-shadow:0 1px 4px #0009;margin-top:4px}
+#phase{position:absolute;top:24px;right:23px;background:#101a24a3;border-radius:5px;color:#f5d1a2;padding:5px 11px;pointer-events:none;font-size:14px}
+#notice{position:absolute;bottom:12px;left:5%;right:5%;text-align:center;color:var(--paper);background:#0a141fd9;padding:8px;border-radius:8px}
+.playbar{gap:13px;margin:14px 0}#seek{width:100%;min-width:20px}#play{min-width:78px}output{font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.spread,.row{flex-wrap:wrap;gap:7px}
+.mid{margin:0 0 15px}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.choices button{padding:6px;font-size:14px}
+#dimensions{margin-top:8px}#dimensions[hidden]{display:none}
+.title{justify-content:space-between;margin:0 0 10px;font-size:15px;font-weight:600}
+.group{border-top:1px solid var(--line);padding-top:15px;margin-top:16px}
+.group:first-child{border-top:none;padding-top:0;margin-top:0}
+#looks,#arms{width:100%;font-size:16px}
+.note{margin:12px 0 0;line-height:1.8}
+#cams{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+#cams button{padding:6px}
+#moveList{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+#moveList button{font-size:13px;padding:5px 1px}
+#motionName{color:var(--gold);font-size:13px}
+a{color:#d7c4a6;text-underline-offset:4px}
+footer{border-top:1px solid var(--line);padding:15px 0 22px;flex-wrap:wrap}
+label{display:flex;align-items:center;gap:4px;cursor:pointer;font-size:14px}
+@media(max-width:1030px){main{grid-template-columns:1fr}.stage{height:auto;aspect-ratio:1.25}aside{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px}.group{border-top:0;padding:0;margin:0}.wide{grid-column:1 / -1}.caption{inset:12px auto auto 16px}#phase{top:14px;right:13px}#moveList{grid-template-columns:repeat(5,1fr)}}
+@media(max-width:610px){body{font-size:14px}main{margin-top:12px;gap:14px}header{height:64px}.brand{gap:8px}.brand small, header small,#phase{display:none}.seal{font-size:13px}h1,h2{font-size:20px}.stage{aspect-ratio:4/5}.caption{max-width:95%;inset:10px auto auto 11px}.caption small{font-size:11px}.caption h2{font-size:16px}.caption .subtitle{font-size:12px}button,select{padding:6px 9px;min-height:41px}#play{min-width:60px}.playbar{gap:8px}.group{grid-column:1 / -1}#moveList{grid-template-columns:repeat(3,1fr)}.note{margin:0}#seek{flex:1}.mid{margin-bottom:7px}output{font-size:12px}.title{margin:4px 0 8px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="seal">断钟<br>古道</div><h1>演武场</h1><small>Motion06　/　道门九器 04</small></div><div class="row"><small>18 身衣装　·　27 件兵器</small><button id="reset">恢复视角</button></div></header>
+<main>
+<section>
+<div class="stage">
+<canvas id="scene" width="900" height="670" aria-label="三维角色，拖动旋转，滚轮缩放"></canvas>
+<div class="caption"><small id="role"></small><h2 id="lookName"></h2><div id="armName" class="subtitle"></div></div>
+<div id="phase"></div><div id="notice" role="status">正在装入角色与骨架…</div>
+</div>
+<div class="playbar"><button class="btn" id="play">暂停</button><input type="range" id="seek" min="0" max="40" step="1" value="0" aria-label="动作进度"><output id="time"></output></div>
+<div class="spread mid"><div class="row"><button id="prev">上一帧</button><button id="next">下一帧</button><button id="hit">命中帧</button></div><div class="row"><label><input type="checkbox" id="loop" checked>循环</label><select id="rate" aria-label="播放速度"><option value="1">原速</option><option value=".5">0.5 倍速</option><option value=".25">0.25 倍速</option></select></div></div>
+<div class="spread"><small>拖动旋转　·　滚轮缩放　·　空格播放　·　← → 逐帧</small><small id="frame"></small></div>
+</section>
+<aside>
+<div class="group"><div class="title">衣装 <small id="serial"></small></div><select id="looks" aria-label="衣装"></select></div>
+<div class="group"><div class="title">兵器 <small id="category"></small></div><select id="arms" aria-label="兵器"></select>
+<div id="dimensions" class="choices" role="group" aria-label="法器尺寸"><button id="size03" aria-pressed="false">原尺寸</button><button id="size04" aria-pressed="true">放大版</button></div></div>
+<div class="group wide"><div class="choices"><button id="ritual">道门试演</button><button id="compare" aria-pressed="false">旧道剑</button><button id="pair">配套兵器</button><button id="cycle" aria-pressed="false">逐套换装</button><button id="back">上一套</button><button id="forward">下一套</button></div></div>
+<div class="group wide"><div class="title">动作 <span id="motionName"></span></div><div id="moveList"></div></div>
+<div class="group wide"><div class="title">镜头</div><div id="cams"><button>正面</button><button>侧面</button><button>背面</button><button>俯视</button></div></div>
+<div class="note wide" id="hint"></div>
+</aside></main>
+<footer><span>Blender 骨骼采样 · 本地实时预览</span><div class="row"><a href="十八身衣装.jpg">衣装总览 ↗</a><a href="法杖同尺.jpg">法杖 ↗</a><a href="道剑同尺.jpg">旧道剑 ↗</a><a href="下劈对照.mp4">下劈对照 ↗</a><a href="演武场实录.mp4">02 实录 ↗</a><a href="道门九器.jpg">03 九器全图 ↗</a><a href="道士施法对照.mp4">03 施法对照 ↗</a><a href="道门九器试演.mp4">03 试演 ↗</a><a href="法器俯视对照.jpg">俯视对照 ↗</a><a class="gold" href="法器尺寸对照.mp4">尺寸对照 ↗</a></div></footer>
+<script src="Armory.js"></script><script src="Ritual.js"></script><script src="Regalia.js"></script><script src="studio.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id),canvas=$('scene')
+const actions=[['待机','Idle'],['行走','Run',.61],['跑步','Run'],['急停','Stop'],['受击','Hit'],['普攻原版','Original'],['普攻展臂','Reach'],['倒地','Death'],['复活','Rise'],['Q 前压斩','Q'],['E 旋斩','E'],['双手重斩','Heavy'],['法杖施法','Staff'],['结印送诀','Charm']]
+let stage,models=[],look=15,weapon=21,playing=true,mode=13,tick=0,lastTime=0,prevFrame=-1,version=0
+let classic=false,grand=true,newPose,oldPose
+const equipList=[...ARMORY.weapons.slice(0,18),...RITUAL.weapons]
+let marked=0,automatic=false,zoom=1,az=29,el=16,dirty=true
+const clip=()=>ARMORY.clips.find(v=>v.code===actions[mode][1])
+const pad=f=>String(f).padStart(3,'0')
+// 只改变显示资源。帧号、播放开关与动作区间均由控制条管理。
+async function equip(i,j){
+ const request=++version
+ const costume=ARMORY.dress[i],ritual=!classic&&j>=18
+ const arm=ritual&&grand?REGALIA[j-18]:(classic?ARMORY.weapons:equipList)[j]
+ try{
+  const draw=await Promise.all([stage.load((classic?ARMORY.skin:RITUAL.skin)[costume.mask]),stage.load(costume),stage.load(arm)])
+  if(request!==version)return
+  stage.poses=classic?oldPose:newPose
+  models=draw;look=i;weapon=j;dirty=true
+  $('looks').value=i;$('arms').value=j
+  $('serial').textContent=String(i+1).padStart(2,'0')+' / 18'
+  $('category').textContent=arm.category||arm.kind
+  $('role').textContent=costume.role+'　'+(costume.tier||'基础')
+  $('lookName').textContent=costume.name
+  $('dimensions').hidden=!ritual
+  $('size03').setAttribute('aria-pressed',String(!grand))
+  $('size04').setAttribute('aria-pressed',String(grand))
+  $('armName').textContent=arm.name+(j===0?' C':'')+(ritual?(grand?' · 放大版':' · 原尺寸'):classic?' · 旧版':'')
+  $('notice').hidden=true
+  hint()
+ }catch(e){problem(e)}
+}
+// 保留自由搭配，也提示更适合当前兵器的动作。
+function hint(){
+ if(classic){$('hint').textContent='正在对照 02 版的道剑与引诀动作。再次切换可以在同一进度看新法器和剑指。';return}
+ $('hint').textContent=weapon>=5&&weapon<=8?'建议用「双手重斩」查看副手握持。其余动作用单手试挂。':weapon>=9&&weapon<18?'选择「法杖施法」查看立杖、聚力和推出。':weapon>=18?'点「送诀帧」停在 0.58 秒，切换「原尺寸」和「放大版」对照。也可选「俯视」看轮廓。':'点击「命中帧」暂停，再换装或转动视角。两条普攻可在相同进度下切换。'
+}
+function problem(e){
+ $('notice').hidden=false;$('notice').textContent='预览未能载入。请将本页与 Armory.js、Ritual.js、Regalia.js、studio.js 放在同目录，以桌面浏览器打开。'+e.message
+ console.error(e)
+}
+function pause(flag){
+ playing=!flag;$('play').textContent=flag?'播放':'暂停';lastTime=performance.now()
+}
+function move(i){
+ const match=(i===5||i===6)&&(mode===5||mode===6)
+ mode=i
+ if(!match){tick=0;pause(false)}
+ prevFrame=-1;dirty=true
+ const c=clip()
+ $('seek').max=c.duration
+ $('motionName').textContent=actions[i][0]
+ $('hit').disabled=c.impact===null
+ $('hit').textContent=i===13?'送诀帧':'命中帧'
+ Array.from($('moveList').children).forEach((b,k)=>b.setAttribute('aria-pressed',String(i===k)))
+}
+function seek(f){
+ pause(true);tick=Math.max(0,Math.min(clip().duration,Math.round(f)));dirty=true
+}
+function viewpoint(x,y){
+ az=x;el=y;zoom=1;dirty=true
+}
+function choose(i,j){
+ automatic=false;$('cycle').setAttribute('aria-pressed','false')
+ equip((i+18)%18,j)
+}
+// 旧武器有独立网格、握持姿势和手形。对照时刻不触发动作重播。
+function revision(useOld){
+ classic=useOld
+ $('compare').textContent=classic?'返回法器':'旧道剑'
+ $('compare').setAttribute('aria-pressed',String(classic))
+ actions[13][0]=classic?'道剑引诀':'结印送诀'
+ ARMORY.clips.find(c=>c.code==='Charm').name=actions[13][0]
+ $('moveList').children[13].textContent=actions[13][0]
+ $('motionName').textContent=actions[mode][0]
+ for(const opt of $('arms').options){
+  const w=Number(opt.value)
+  if(w>=18){opt.textContent=(classic?ARMORY.weapons:equipList)[w].name;opt.parentElement.label=classic?'道剑（旧版）':'道士法器'}
+ }
+ equip(look,weapon)
+}
+// 正交相机按兵器和动作预留挥动空间，服装切换不改变画面比例。
+function view(c){
+ const long=weapon>=5&&weapon<=17
+ const fall=['Death','Rise'].includes(c.code)
+ let focus=fall?[0,.78,.84]:[0,0,.912],height=2.22
+ if(['Q','E','Reach','Original','Heavy','Charm','Staff'].includes(c.code)){
+  height=long?3.88:3.01
+  focus=c.code==='E'?[0,0,.953]:[0,.27,long?1.38:1.13]
+ }else if(fall){height=long?3.69:3.25}
+ else if(c.code!=='Idle'||long){height=long?3.22:2.7;focus=[0,.18,.91]}
+ if(c.code==='Charm'&&weapon>=18){
+  height=classic?2.8:2.43
+  focus=classic?[0,.15,1.11]:[.07,.095,.98]
+ }
+ return {az,el,focus,height:height/zoom}
+}
+function loop(now){
+ const c=clip(),dt=Math.min(.11,(now-lastTime)*.001)
+ lastTime=now
+ if(playing){
+  tick+=dt*50*Number($('rate').value)*(actions[mode][2]||1)
+  if(tick>c.duration){
+    if($('loop').checked)tick%=c.duration
+    else{tick=c.duration;pause(true)}
+  }
+ }
+ if(automatic&&now-marked>1650){marked=now;equip((look+1)%18,weapon)}
+ const t=Math.min(c.duration,Math.round(tick)),f=c.start+t
+ if(models.length&&(dirty||prevFrame!==f)){
+  stage.draw(f,models,view(c));dirty=false;prevFrame=f
+  $('seek').value=t
+  $('time').textContent=(t/50/(actions[mode][2]||1)).toFixed(2)+' 秒'
+  $('frame').textContent='源帧 '+pad(f)+'　/　'+pad(c.start+c.duration)
+  $('phase').textContent=mode===13&&!classic?(t<11?'沉身起势':t<23?'并指结印':t<29?'踏步转腰':t<37?'送诀':'回势'):(c.impact===t?'命中姿势':actions[mode][0])
+ }
+ requestAnimationFrame(loop)
+}
+// 组合列表、播放和逐帧控制。
+async function boot(){
+ stage=new Studio(canvas)
+ ARMORY.clips.find(c=>c.code==='Charm').name='结印送诀'
+ oldPose=new Float32Array(await Studio.unpack(ARMORY.pose))
+ newPose=new Float32Array(await Studio.unpack(RITUAL.pose))
+ stage.poses=newPose
+ stage.sway=new Float32Array(RITUAL.swing)
+ for(const [key,items]of [['looks',ARMORY.dress],['arms',equipList]]){
+  const groups={}
+  items.forEach((r,i)=>{
+   const label=r.role||r.kind
+   if(!groups[label]){
+    const group=document.createElement('optgroup');group.label=label
+    groups[label]=group;$(key).append(group)
+   }
+   const item=new Option((r.tier?r.tier+'　':'')+r.name+(key==='arms'&&!i?' C':''),String(i))
+   item.title=r.id;groups[label].append(item)
+  })
+ }
+ actions.forEach((m,i)=>{
+  const button=document.createElement('button')
+  button.textContent=m[0];button.onclick=()=>move(i)
+  $('moveList').append(button)
+ })
+ $('compare').onclick=()=>revision(!classic)
+ // 两种尺寸只换手中法器，镜头和当前动作继续共用。
+ for(const size of ['size03','size04'])$(size).onclick=()=>{
+  grand=size==='size04'
+  equip(look,weapon)
+ }
+ $('ritual').onclick=()=>{
+  if(classic)revision(false)
+  choose(look<14?15:look,weapon<18?21:weapon)
+  viewpoint(29,16);move(13)
+ }
+ $('looks').onchange=()=>choose(+$('looks').value,weapon)
+ $('arms').onchange=()=>choose(look,+$('arms').value)
+ $('back').onclick=()=>choose(look-1,weapon)
+ $('forward').onclick=()=>choose(look+1,weapon)
+ $('pair').onclick=()=>choose(look,ARMORY.pairs[look]-1)
+ $('play').onclick=()=>{if(!playing&&tick>=clip().duration)tick=0;pause(playing)}
+ $('cycle').onclick=()=>{automatic=!automatic;marked=performance.now();$('cycle').setAttribute('aria-pressed',String(automatic))}
+ $('seek').oninput=e=>seek(+e.target.value)
+ $('hit').onclick=()=>seek(clip().impact)
+ $('prev').onclick=()=>seek(Math.round(tick)-1)
+ $('next').onclick=()=>seek(Math.round(tick)+1)
+ $('reset').onclick=()=>viewpoint(mode===13?29:24,mode===13?16:15)
+ Array.from($('cams').children).forEach((b,i)=>b.onclick=()=>viewpoint(...[[0,8],[90,8],[180,12],[45,40.3]][i]))
+ let dragging=null
+ canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);dragging=[e.clientX,e.clientY,az,el]}
+ canvas.onpointermove=e=>{
+  if(!dragging)return
+  az=dragging[2]+(e.clientX-dragging[0])*.38
+  el=Math.min(83,Math.max(2,dragging[3]+(e.clientY-dragging[1])*.28));dirty=true
+ }
+ canvas.onpointerup=canvas.onpointercancel=()=>dragging=null
+ canvas.addEventListener('wheel',e=>{e.preventDefault();zoom=Math.min(3.4,Math.max(.44,zoom*Math.exp(-e.deltaY*.001)));dirty=true},{passive:false})
+ addEventListener('resize',()=>dirty=true)
+ addEventListener('keydown',e=>{
+  if(e.target.matches('input,select'))return
+  if(e.code==='Space'){e.preventDefault();$('play').click()}
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();$(e.key==='ArrowLeft'?'prev':'next').click()}
+ })
+ await equip(look,weapon)
+ move(13);requestAnimationFrame(loop)
+}
+boot().catch(problem)
+</script>
+</body></html>

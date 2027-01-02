@@ -1,0 +1,479 @@
+{
+ "blender": "5.0.0",
+ "sha256": "2bfa7b9b2a206796794e102227e5177f7a5486bdae63bbb597389c681e564dde",
+ "clips": [
+  {
+   "code": "Idle",
+   "name": "站立待机",
+   "start": 1,
+   "duration": 160,
+   "impact": null
+  },
+  {
+   "code": "Original",
+   "name": "普攻 · v02",
+   "start": 161,
+   "duration": 40,
+   "impact": 16
+  },
+  {
+   "code": "Reach",
+   "name": "普攻 · 展臂",
+   "start": 202,
+   "duration": 40,
+   "impact": 16
+  },
+  {
+   "code": "Run",
+   "name": "移动 · 走跑共用",
+   "start": 243,
+   "duration": 20,
+   "impact": null
+  },
+  {
+   "code": "Stop",
+   "name": "急停",
+   "start": 264,
+   "duration": 30,
+   "impact": null
+  },
+  {
+   "code": "Hit",
+   "name": "受击",
+   "start": 295,
+   "duration": 20,
+   "impact": null
+  },
+  {
+   "code": "Death",
+   "name": "倒地",
+   "start": 316,
+   "duration": 68,
+   "impact": null
+  },
+  {
+   "code": "Rise",
+   "name": "复活",
+   "start": 385,
+   "duration": 46,
+   "impact": null
+  },
+  {
+   "code": "Q",
+   "name": "Q · 前压斩",
+   "start": 432,
+   "duration": 45,
+   "impact": 20
+  },
+  {
+   "code": "E",
+   "name": "E · 旋身横扫",
+   "start": 478,
+   "duration": 55,
+   "impact": 24
+  },
+  {
+   "code": "Staff",
+   "name": "法杖 · 聚焰",
+   "start": 534,
+   "duration": 56,
+   "impact": 29
+  },
+  {
+   "code": "Charm",
+   "name": "道门 · 结印送诀",
+   "start": 591,
+   "duration": 56,
+   "impact": 29
+  },
+  {
+   "code": "Heavy",
+   "name": "双手 · 重斩",
+   "start": 648,
+   "duration": 61,
+   "impact": 26
+  }
+ ],
+ "frames": 709,
+ "weapons": {
+  "铁剑": {
+   "triangles": 786,
+   "lowest_mm": 109.282,
+   "frame": 365,
+   "below": 0
+  },
+  "铁壁战剑": {
+   "triangles": 1760,
+   "lowest_mm": 114.016,
+   "frame": 365,
+   "below": 0
+  },
+  "精钢战斧": {
+   "triangles": 2692,
+   "lowest_mm": 112.439,
+   "frame": 365,
+   "below": 0
+  },
+  "虎啸战斧": {
+   "triangles": 16476,
+   "lowest_mm": 95.803,
+   "frame": 365,
+   "below": 0
+  },
+  "裁决": {
+   "triangles": 4248,
+   "lowest_mm": 68.34,
+   "frame": 365,
+   "below": 0
+  },
+  "镇岳巨斧": {
+   "triangles": 1864,
+   "lowest_mm": 50.438,
+   "frame": 365,
+   "below": 0
+  },
+  "寒铁重斩": {
+   "triangles": 11544,
+   "lowest_mm": 53.64,
+   "frame": 365,
+   "below": 0
+  },
+  "赤霄战斧": {
+   "triangles": 22760,
+   "lowest_mm": 67.136,
+   "frame": 365,
+   "below": 0
+  },
+  "炼狱战斧": {
+   "triangles": 24524,
+   "lowest_mm": 8.745,
+   "frame": 308,
+   "below": 0
+  },
+  "榆木法杖": {
+   "triangles": 1400,
+   "lowest_mm": 99.689,
+   "frame": 365,
+   "below": 0
+  },
+  "星火法杖": {
+   "triangles": 1788,
+   "lowest_mm": 99.689,
+   "frame": 365,
+   "below": 0
+  },
+  "青铜法杖": {
+   "triangles": 1404,
+   "lowest_mm": 99.689,
+   "frame": 365,
+   "below": 0
+  },
+  "霜华法杖": {
+   "triangles": 2644,
+   "lowest_mm": 99.689,
+   "frame": 365,
+   "below": 0
+  },
+  "秘银法杖": {
+   "triangles": 1824,
+   "lowest_mm": 99.689,
+   "frame": 365,
+   "below": 0
+  },
+  "紫电法杖": {
+   "triangles": 1784,
+   "lowest_mm": 99.689,
+   "frame": 365,
+   "below": 0
+  },
+  "星陨法杖": {
+   "triangles": 2130,
+   "lowest_mm": 92.937,
+   "frame": 365,
+   "below": 0
+  },
+  "苍穹法杖": {
+   "triangles": 3588,
+   "lowest_mm": 94.204,
+   "frame": 365,
+   "below": 0
+  },
+  "天魔噬魂杖": {
+   "triangles": 3324,
+   "lowest_mm": 99.689,
+   "frame": 365,
+   "below": 0
+  },
+  "桃木敕令": {
+   "triangles": 4420,
+   "lowest_mm": 112.243,
+   "frame": 365,
+   "below": 0
+  },
+  "青囊药葫芦": {
+   "triangles": 6332,
+   "lowest_mm": 72.991,
+   "frame": 365,
+   "below": 0
+  },
+  "青竹拂尘": {
+   "triangles": 8388,
+   "lowest_mm": 108.711,
+   "frame": 365,
+   "below": 0
+  },
+  "灵鹤羽扇": {
+   "triangles": 7036,
+   "lowest_mm": 25.521,
+   "frame": 365,
+   "below": 0
+  },
+  "玄玉如意": {
+   "triangles": 5144,
+   "lowest_mm": 113.013,
+   "frame": 365,
+   "below": 0
+  },
+  "玄龟八卦镜": {
+   "triangles": 7680,
+   "lowest_mm": 46.062,
+   "frame": 365,
+   "below": 0
+  },
+  "紫霄雷铃": {
+   "triangles": 4820,
+   "lowest_mm": 43.933,
+   "frame": 365,
+   "below": 0
+  },
+  "太乙七星灯": {
+   "triangles": 7724,
+   "lowest_mm": 34.272,
+   "frame": 365,
+   "below": 0
+  },
+  "太虚阴阳仪": {
+   "triangles": 10028,
+   "lowest_mm": 19.802,
+   "frame": 365,
+   "below": 0
+  }
+ },
+ "outfits": {
+  "归营常服": {
+   "triangles": 25488,
+   "body_faces": 7315,
+   "body_low_mm": 4.283,
+   "min_mm": 0.35,
+   "c_blade_contact_samples": [],
+   "below": []
+  },
+  "铁壁重甲": {
+   "triangles": 25662,
+   "body_faces": 7664,
+   "body_low_mm": 4.283,
+   "min_mm": 0.288,
+   "c_blade_contact_samples": [],
+   "below": []
+  },
+  "战神战甲": {
+   "triangles": 51846,
+   "body_faces": 7012,
+   "body_low_mm": 4.283,
+   "min_mm": 0.288,
+   "c_blade_contact_samples": [],
+   "below": []
+  },
+  "布衣": {
+   "triangles": 20870,
+   "body_faces": 7664,
+   "body_low_mm": 4.283,
+   "min_mm": 0.35,
+   "c_blade_contact_samples": [],
+   "below": []
+  },
+  "皮甲": {
+   "triangles": 20779,
+   "body_faces": 7664,
+   "body_low_mm": 4.283,
+   "min_mm": 0.288,
+   "c_blade_contact_samples": [],
+   "below": []
+  },
+  "锁子甲": {
+   "triangles": 24936,
+   "body_faces": 7664,
+   "body_low_mm": 4.283,
+   "min_mm": 0.288,
+   "c_blade_contact_samples": [],
+   "below": []
+  },
+  "板甲": {
+   "triangles": 25454,
+   "body_faces": 7664,
+   "body_low_mm": 4.283,
+   "min_mm": 0.288,
+   "c_blade_contact_samples": [],
+   "below": []
+  },
+  "玄铁重甲": {
+   "triangles": 27548,
+   "body_faces": 7664,
+   "body_low_mm": 4.283,
+   "min_mm": 0.288,
+   "c_blade_contact_samples": [],
+   "below": []
+  },
+  "虎啸战甲": {
+   "triangles": 37315,
+   "body_faces": 7664,
+   "body_low_mm": 4.283,
+   "min_mm": 0.288,
+   "c_blade_contact_samples": [],
+   "below": []
+  },
+  "镇岳重甲": {
+   "triangles": 27232,
+   "body_faces": 7664,
+   "body_low_mm": 4.283,
+   "min_mm": 0.288,
+   "c_blade_contact_samples": [],
+   "below": []
+  },
+  "星火法袍": {
+   "triangles": 17286,
+   "body_faces": 7012,
+   "body_low_mm": 4.283,
+   "min_mm": 0.35,
+   "c_blade_contact_samples": [],
+   "below": []
+  },
+  "霜华法袍": {
+   "triangles": 26406,
+   "body_faces": 7012,
+   "body_low_mm": 4.283,
+   "min_mm": 0.35,
+   "c_blade_contact_samples": [],
+   "below": []
+  },
+  "紫电法袍": {
+   "triangles": 23746,
+   "body_faces": 7012,
+   "body_low_mm": 4.283,
+   "min_mm": 0.35,
+   "c_blade_contact_samples": [],
+   "below": []
+  },
+  "天魔神甲": {
+   "triangles": 28142,
+   "body_faces": 7012,
+   "body_low_mm": 4.283,
+   "min_mm": 0.35,
+   "c_blade_contact_samples": [],
+   "below": []
+  },
+  "青囊道袍": {
+   "triangles": 27254,
+   "body_faces": 7315,
+   "body_low_mm": 4.283,
+   "min_mm": 0.35,
+   "c_blade_contact_samples": [],
+   "below": []
+  },
+  "灵鹤道袍": {
+   "triangles": 27038,
+   "body_faces": 7012,
+   "body_low_mm": 4.283,
+   "min_mm": 0.35,
+   "c_blade_contact_samples": [],
+   "below": []
+  },
+  "玄龟道袍": {
+   "triangles": 26194,
+   "body_faces": 7012,
+   "body_low_mm": 4.283,
+   "min_mm": 0.35,
+   "c_blade_contact_samples": [],
+   "below": []
+  },
+  "太虚道袍": {
+   "triangles": 24886,
+   "body_faces": 7012,
+   "body_low_mm": 4.283,
+   "min_mm": 0.35,
+   "c_blade_contact_samples": [],
+   "below": []
+  }
+ },
+ "max_pose_delta": 0.0,
+ "visibility_errors": [],
+ "floor": {},
+ "checks": 12762,
+ "impact_elbow_degrees": {
+  "v02": 149.816,
+  "reach": 168.366,
+  "Q": 159.282,
+  "E": 172.156
+ },
+ "heavy_grip_center_max_error_mm": 0.042,
+ "blade_sample_frames": [
+  1,
+  81,
+  161,
+  175,
+  177,
+  179,
+  181,
+  201,
+  202,
+  216,
+  218,
+  220,
+  222,
+  242,
+  243,
+  253,
+  263,
+  264,
+  279,
+  294,
+  295,
+  305,
+  315,
+  316,
+  350,
+  384,
+  385,
+  408,
+  431,
+  432,
+  450,
+  452,
+  454,
+  477,
+  478,
+  500,
+  502,
+  504,
+  505,
+  533,
+  534,
+  561,
+  562,
+  563,
+  565,
+  590,
+  591,
+  618,
+  619,
+  620,
+  622,
+  647,
+  648,
+  672,
+  674,
+  676,
+  678,
+  709
+ ]
+}

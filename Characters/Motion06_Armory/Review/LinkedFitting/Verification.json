@@ -1,0 +1,84 @@
+{
+  "version": "Unity 2022.3.62f3c1",
+  "scene": "Assets/Game/Scenes/Maps/L_Wilderness.unity",
+  "deployed_checked": 130,
+  "new_guids_checked": 63,
+  "source": "2cd553e0d3e6bd8e514f7f7ecabb27cd905bf4e1a05c9df96638cec2c42d438e",
+  "asset_count": 52,
+  "bytes_total": 15833392,
+  "tests": {
+    "linked-edit": {
+      "total": "316",
+      "passed": "316",
+      "failed": "0",
+      "skipped": "0",
+      "start-time": "2027-01-01 18:20:06Z",
+      "end-time": "2027-01-01 18:20:33Z",
+      "duration": "27.3772076",
+      "xml_sha256": "770716e454d152d1cda01c6072a0fd6c12db87021078a70a1ab80499cee477bc",
+      "relevant": [
+        "FullBagSwapsAndResetOnlyFillsVacancies",
+        "InvalidDropAndFailedAppearanceNeverLoseTheSource",
+        "PairUsesEmptyThenLeftAndSupportsExplicitRight(0,RingL,RingR)",
+        "PairUsesEmptyThenLeftAndSupportsExplicitRight(38,BraceletL,BraceletR)"
+      ],
+      "process": "normal"
+    },
+    "linked-play": {
+      "total": "37",
+      "passed": "37",
+      "failed": "0",
+      "skipped": "0",
+      "start-time": "2027-01-01 18:20:47Z",
+      "end-time": "2027-01-01 18:20:52Z",
+      "duration": "5.1928338",
+      "xml_sha256": "b7422831b92bd44a91793540ded71e0bd0b23abf406327ccc61fef1758290d54",
+      "relevant": [
+        "LinkedFittingCoversCatalogAndMotionSwitches",
+        "LinkedFittingOnWilderness",
+        "LinkedFittingPreservesAllTenActions",
+        "WildernessHeroPlaysAllTenActions"
+      ],
+      "process": "normal"
+    },
+    "linked-film": {
+      "total": "1",
+      "passed": "1",
+      "failed": "0",
+      "skipped": "0",
+      "start-time": "2027-01-01 18:20:33Z",
+      "end-time": "2027-01-01 18:20:48Z",
+      "duration": "15.8051101",
+      "xml_sha256": "948d5e8f26aefa5f8f6bb427edd2ab3eac9f46d1d0a340bc5faa1e1a71c07b35",
+      "relevant": [
+        "Sample"
+      ],
+      "process": "normal"
+    },
+    "bag-tests": {
+      "total": "4",
+      "passed": "4",
+      "failed": "0",
+      "skipped": "0",
+      "start-time": "2027-01-01 18:14:43Z",
+      "end-time": "2027-01-01 18:14:43Z",
+      "duration": "0.0400889",
+      "xml_sha256": "b1b74321573f07cf11bca474a72d9720ee16425b2f4c156055b0d69446be6960",
+      "relevant": [
+        "FullBagSwapsAndResetOnlyFillsVacancies",
+        "InvalidDropAndFailedAppearanceNeverLoseTheSource",
+        "PairUsesEmptyThenLeftAndSupportsExplicitRight(0,RingL,RingR)",
+        "PairUsesEmptyThenLeftAndSupportsExplicitRight(38,BraceletL,BraceletR)"
+      ],
+      "process": "earlier targeted run had a native shutdown timeout after XML. Final complete suites exited normally."
+    }
+  },
+  "samples": 192,
+  "unique_items": 154,
+  "mesh_switches": 4860,
+  "clip_coverage": "Mesh binding and clock continuity during 10 actions, not per-triangle collision coverage.",
+  "fps": 25,
+  "frames": 590,
+  "video_sha256": "f43016df3170533614ed3bcc2cafaa6e94b36665e5ec35e2a26fbbf758b1484f",
+  "wrist_frames": 840
+}
